@@ -1,0 +1,37 @@
+{
+ "name": "3Bet-poker",
+ "short_name": "3Bet-poker",
+ "description": "Texas Hold'em entre amis et contre des robots, avec un coach. Jetons fictifs.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b0d10",
+ "theme_color": "#0b0d10",
+ "id": "/",
+ "categories": [
+  "games"
+ ],
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
