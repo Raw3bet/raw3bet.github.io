@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160405">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160616">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -624,6 +624,12 @@ body[data-cards=ce] .cd em,.cs-ce .cd em{left:0;right:0;bottom:6%;text-align:cen
 #invite.resume{background:linear-gradient(120deg,#f0c45c22,#ffffff08);border:1px solid #f0c45c66;padding:12px 14px;border-radius:14px;font-weight:600}
 #invite.resume .chip{margin-top:6px}#invite.resume .chip.rsm{background:var(--gold,#f0c45c);color:#1a1405;border-color:transparent}
 .pod:has(.tag) .lvb{opacity:0}
+/* noms des joueurs toujours lisibles, comme dans les grandes rooms */
+#game.multi .ms{z-index:2}#game.multi .potfly{z-index:1}
+#game.multi .ms .pod .plate{position:relative;z-index:8}
+#game.multi .ms .pod .nk{max-width:14ch;text-overflow:ellipsis}
+#game.multi .ms:not(.me) .pod .tag{top:auto;bottom:-14px;z-index:9}
+
 </style>
 </head>
 <body data-decor="vert">
