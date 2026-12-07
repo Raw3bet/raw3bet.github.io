@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207155336">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207155556">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -74,6 +74,8 @@ input[type=text]{min-height:46px;border-radius:10px;border:1px solid var(--line)
 .tools button,.tools summary{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:6px 14px;font-weight:600;list-style:none;display:flex;align-items:center}
 .tools details{position:relative}
 .menu{position:absolute;right:0;top:46px;z-index:20;width:min(320px,86vw);background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 20px 40px #000a}
+.menu{max-height:calc(100dvh - 70px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:760px){.menu{position:fixed;left:12px;right:12px;top:58px;width:auto;max-height:calc(100dvh - 72px);z-index:60}}
 .menu label{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;font-weight:600}
 .menu select,.menu input[type=text]{min-height:40px;border-radius:8px;border:1px solid var(--line);background:#0f1012;padding:4px 8px;max-width:60%}
 .menu input[type=checkbox]{width:22px;height:22px;accent-color:var(--gold)}
@@ -113,6 +115,7 @@ body:has(#game.on) #mytbl{display:none}.opr.mine{border:1px solid #5fcf8a88;back
 .vox{float:right;margin:-2px -2px 4px 8px;width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid rgba(240,196,92,.55);background:rgba(240,196,92,.12);color:inherit;font-size:17px;display:inline-grid;place-items:center;cursor:pointer;padding:0;flex:none}
 .vox:hover,.vox:focus-visible{background:rgba(240,196,92,.25)}.vox.on{background:var(--gold);border-color:var(--gold);animation:voxp 1s ease-in-out infinite}
 @keyframes voxp{0%,100%{box-shadow:0 0 0 0 rgba(240,196,92,.6)}50%{box-shadow:0 0 0 7px rgba(240,196,92,0)}}
+.vxh .vox{float:none;vertical-align:middle;margin:0 0 0 6px;width:32px;height:32px;min-height:32px;font-size:15px}
 .cch-h .vox{margin:0 0 0 auto;float:none}.ex-voxt{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin:4px 0 8px;font-size:13px;color:var(--soft)}.ex-voxt input{width:20px;height:20px;accent-color:var(--gold)}#mseats .ms .mc.up{z-index:6;transform:translateY(-20px)}#mseats .ms .mc.up .card{box-shadow:0 4px 14px rgba(0,0,0,.55)}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
 #share{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}#share.on{display:flex}
 .shc{width:100%;max-width:520px;background:linear-gradient(180deg,#1b2128,#12161b);border:1px solid rgba(255,255,255,.1);border-radius:22px 22px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.5);animation:shup .25s ease-out}
@@ -1344,7 +1347,7 @@ $('o-hide').onchange=()=>{me.hide=$('o-hide').checked;saveMe();applyHide();};
 $('o-hand').onchange=()=>{me.showHand=$('o-hand').checked;saveMe();render();};
 $('o-snd').onchange=()=>{me.sound=$('o-snd').checked;saveMe();sndIcon();if(me.sound)SND.play('k');};
 $('sndb').onclick=()=>{me.sound=me.sound===false;saveMe();syncOpts();if(me.sound)SND.play('k');};
-$('o-coach').onchange=()=>{me.coach=$('o-coach').checked;saveMe();render();};$('o-vox').onchange=()=>{me.voxAuto=$('o-vox').checked;saveMe();if(me.voxAuto)voxSay('Le coach vous lira ses conseils à voix haute.');else voxStop();};
+$('o-coach').onchange=()=>{me.coach=$('o-coach').checked;saveMe();render();};$('o-vox').onchange=()=>{me.voxAuto=$('o-vox').checked;if(me.voxAuto&&!me.coach){me.coach=true;$('o-coach').checked=true;render();}saveMe();if(me.voxAuto)voxSay('Le coach vous lira ses conseils à voix haute.');else voxStop();};
 $('emos').innerHTML=['Bonne chance','Bien joué','Joli coup','GG','Chanceux…','Tu bluffes ?','Je réfléchis','Ouch !','Nice hand','Allez, tapis !','Pas mal…','Respect'].map((e,i)=>`<button type="button" data-e="${i}">${e}</button>`).join('');
 const EMO=[...$('emos').children].map(b=>b.textContent);
 $('emos').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.e;showEmo(0,i);if(link)link.emo(i);else if(bot&&Math.random()<.4)setTimeout(()=>showEmo(1,[1,3,10,11][rint(4)]),900);};
@@ -1481,10 +1484,10 @@ function renderResult(){const s=G.s,el=$('result');if(!s||s.phase!=='done'||G.ov
   const cats=new Set([r.sd.v[0]>>20,r.sd.v[1]>>20]);box.push(`<div class="ladder" aria-label="Ordre des mains, de la plus faible à la plus forte">${CATN.map((n,i)=>`<span class="${cats.has(i)?'on':''}">${n}</span>`).join('')}</div>`);}
  else{const f=s.folded;box.push(`<p class="why">${f===m?'Vous vous êtes couché':esc(P[f].nick)+' se couche'} : ${f===m?esc(P[o].nick):'vous'} remporte${f===m?'':'z'} le pot <b>sans montrer les cartes</b>. <span class="note">Au poker, quand un joueur abandonne, l'autre gagne le pot sans abattage.</span></p>`);
   if(solo&&bot){const bh=bot.hs(bot.h).hole;if(bh){const bd=[4,5,6,7,8].map(k=>H.board[k]).filter(x=>x!==undefined);const b5=bd.length>=3?best5(bh.concat(bd)):null;box.push(`<div class="hand"><div class="mini">${bh.map(x=>cardEl(x)).join('')}</div><div><div class="who">Le robot avait (révélé pour l'entraînement)</div><div class="what">${b5?describe(b5.v,b5.five):'Main de départ'}</div></div></div>`);}}}
- if(solo&&me.coach){const L=sess.list.filter(x=>x.h===G.h);if(L.length)box.push(`<div class="note" style="margin:8px 0">Vos décisions dans cette main : ${L.map(x=>(x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗')+' '+STN[x.st].toLowerCase()).join(' · ')}</div>`);}
+ if(solo&&me.coach){const L=sess.list.filter(x=>x.h===G.h);if(L.length){box.push(`<div class="note vxh" style="margin:8px 0">Vos décisions dans cette main : ${L.map(x=>(x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗')+' '+STN[x.st].toLowerCase()).join(' · ')} ${voxHandBtn(L)}</div>`);setTimeout(()=>voxHand('s'+G.h+'-'+sess.dec,L),350);}}
  const auto=me.pause>0;box.push(`<div class="next"><button class="big b-gold" data-next="1">Main suivante${auto?` <span id="cd">(${me.pause})</span>`:''}</button></div>`);
  el.innerHTML=box.join('');let left=me.pause;const go=()=>{clearInterval(nextT);const H2=G.hs(G.h);if(!H2.sent.nx){H2.sent.nx=1;G.out({t:'nx',h:G.h});}const b=el.querySelector('[data-next]');if(b&&G.s.phase==='done'){b.disabled=true;b.textContent=link?'En attente de '+P[o].nick+'…':'…';}};
- el.querySelector('[data-next]').onclick=go;clearInterval(nextT);if(auto)nextT=setInterval(()=>{left--;const cd=$('cd');if(cd)cd.textContent='('+left+')';if(left<=0)go();},1000);}
+ el.querySelector('[data-next]').onclick=go;clearInterval(nextT);if(auto)nextT=setInterval(()=>{if(voxBusy())return;left--;const cd=$('cd');if(cd)cd.textContent='('+left+')';if(left<=0)go();},1000);}
 // ---- ligne compacte du coach (téléphone) ----
 function renderCline(){const el=$('cline');if(!solo||!me.coach||!G||!G.s||!myTurn()||!coachPol||coachKey!==G.s.h+'-'+G.s.n){el.hidden=true;return;}
  const i=coachPol.info,H=G.hs(G.h);let main='';if(H.hole){const bd=[4,5,6,7,8].map(k=>H.board[k]).filter(x=>x!==undefined);main=bd.length?describe(best5(H.hole.concat(bd)).v,best5(H.hole.concat(bd)).five):'top '+f1(RANKPCT[clsOf(H.hole)])+' %';}
@@ -1517,12 +1520,19 @@ function voxClean(t){return String(t).replace(/\b(10|[2-9TJQKA])\s?([♠♥♦�
  .replace(/\bvs\b/g,'contre').replace(/\b3-bet\b/gi,'3 bet').replace(/\bc-bet\b/gi,'c bet').replace(/\bAKs\b/g,'As Roi assortis').replace(/\bAKo\b/g,'As Roi dépareillés')
  .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}✓✗●○▶]/gu,' ').replace(/\s*\n+\s*/g,'. ').replace(/\s{2,}/g,' ').trim();}
 function voxStop(){if(VOX_OK)speechSynthesis.cancel();if(voxCur)voxCur.classList.remove('on');voxCur=null;}
-function voxSay(t,btn){if(!VOX_OK||!t)return;voxStop();const parts=voxClean(t).match(/[^.!?;:]+[.!?;:]?/g)||[];let k=0;if(btn){btn.classList.add('on');voxCur=btn;}
+function voxSay(t,btn){if(!VOX_OK||!t)return;voxStop();try{speechSynthesis.resume();}catch(e){}const parts=voxClean(t).match(/[^.!?;:]+[.!?;:]?/g)||[];let k=0;if(btn){btn.classList.add('on');voxCur=btn;}
  const next=()=>{if(k>=parts.length){if(btn&&voxCur===btn)voxStop();return;}const u=new SpeechSynthesisUtterance(parts[k++].trim());u.lang='fr-FR';const v=voxVoice();if(v)u.voice=v;u.rate=me.voxRate||1.03;u.pitch=1;u.onend=next;u.onerror=()=>{if(voxCur===btn)voxStop();};speechSynthesis.speak(u);};next();}
 function voxBtn(){return VOX_OK?'<button type="button" class="vox" aria-label="Écouter le coach" title="Écouter">🔊</button>':'';}
-function voxText(b){const box=b.closest('[data-vox]')||b.parentElement;const c=box.cloneNode(true);c.querySelectorAll('.vox,button,.ex-rule span,.note').forEach(e=>{if(e.matches('.ex-rule span'))e.textContent='À retenir : ';else e.remove();});return c.innerText;}
+function voxText(b){if(b.dataset&&b.dataset.t)return b.dataset.t;const box=b.closest('[data-vox]')||b.parentElement;const c=box.cloneNode(true);c.querySelectorAll('.vox,button,.ex-rule span,.note').forEach(e=>{if(e.matches('.ex-rule span'))e.textContent='À retenir : ';else e.remove();});return c.innerText;}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.vox');if(!b)return;e.preventDefault();e.stopPropagation();if(voxCur===b){voxStop();return;}voxSay(voxText(b),b);},true);
 function voxAuto(t){if(me.voxAuto&&VOX_OK)voxSay(t);}
+// fin de main : le coach lit ses verdicts sur les décisions de la main
+function voxHandTxt(L){return L.map(x=>STN[x.st]+' : '+(x.vd.lvl==='ok'?'bonne décision':x.vd.lvl==='mid'?'décision défendable':'à améliorer')+'. '+String(x.vd.why).replace(/<[^>]+>/g,' ')).join(' ');}
+let voxHK='';function voxHand(k,L){if(!L.length||voxHK===k)return;voxHK=k;voxAuto(voxHandTxt(L));}
+function voxHandBtn(L){return VOX_OK&&L.length?`<button type="button" class="vox" aria-label="Écouter le coach" title="Écouter" data-t="${voxHandTxt(L).replace(/"/g,'&quot;')}">🔊</button>`:'';}
+const voxBusy=()=>VOX_OK&&(speechSynthesis.speaking||speechSynthesis.pending);
+// téléphones (iPhone surtout) : la voix doit être « débloquée » par un premier toucher de l'écran
+let voxUnl=false;document.addEventListener('pointerdown',()=>{if(voxUnl||!VOX_OK||!me.voxAuto)return;voxUnl=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='fr-FR';speechSynthesis.speak(u);}catch(e){}},true);
 // ================= progression : bilan de partie, expérience, écussons =================
 const PROG_KEY='hu-prog';
 function progLoad(){try{const p=JSON.parse(localStorage.getItem(PROG_KEY));if(p&&typeof p.xp==='number')return Object.assign(progEmpty(),p);}catch(e){}return progEmpty();}
@@ -2323,7 +2333,7 @@ function mStart(fk){needNick();if(link){link.close();link=null;}G=null;bot=null;
  const sks=mSkills(N-1);
  const seats=[{name:me.nick||'Joueur',av:me.av,bot:false,stack:st,buy:1,out:false}];for(let i=1;i<N;i++)seats.push({name:FACES.name(ids[i-1]),av:ids[i-1],bot:true,sk:sks[i-1],stack:st,buy:1,out:false});
  MT={gid:Date.now().toString(36),fk,f,N,cash,seats,btn:rint(N),h:0,start:st,bl,hist:[],over:null,s:null};mResKey='';
- $('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=false;$('chat').hidden=true;$('emos').hidden=true;syncOpts();applyLook();mNewHand();}
+ $('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=false;$('o-voxl').hidden=false;$('chat').hidden=true;$('emos').hidden=true;syncOpts();applyLook();mNewHand();}
 // niveaux des robots : un seul niveau, ou un mélange (au moins un de chaque à partir de 3 robots)
 function mSkills(k){const m=me.skill||'exp';if(m!=='mix')return Array(k).fill(m);
  const base=['deb','reg','exp'],a=[];for(let i=0;i<k;i++)a.push(i<3&&k>=3?base[i]:base[rint(3)]);for(let i=a.length-1;i>0;i--){const j=rint(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
@@ -2337,7 +2347,7 @@ function mSaved(){try{const o=JSON.parse(localStorage.getItem('hu-mt'),(k,v)=>v&
 function mForget(){clearTimeout(mSaveT);try{localStorage.removeItem('hu-mt');}catch(e){}}
 function mResume(o){if(!o)return false;needNick();if(link){link.close();link=null;}G=null;bot=null;solo=true;
  MT=o.T;Object.assign(sess,{list:[]},o.sess||{});mResKey='';mCoachKey='';mLastKey='';const T=MT,s=T.s;
- $('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=false;$('chat').hidden=true;$('emos').hidden=true;syncOpts();applyLook();
+ $('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=false;$('o-voxl').hidden=false;$('chat').hidden=true;$('emos').hidden=true;syncOpts();applyLook();
  if(!s){mNewHand();return true;}
  sndSt=null;
  if(s.phase==='bet'){if(s.runout||s.toAct<0){mRender();mBotT=setTimeout(()=>{if(MT===T)mEndStreet();},900);}else mStep();}
@@ -2453,7 +2463,7 @@ function mStep(){mRender();const T=MT,s=T.s;if(s.phase!=='bet'||s.toAct<0)return
 const mMyTurn=()=>!!MT&&MT.s&&MT.s.phase==='bet'&&MT.s.toAct===0;
 let mCoachPol=null;
 function mHuman(a,to){if(!mMyTurn())return;const s=MT.s,Lh=mLegalFor(0);
- if((me.coach||MT.club)&&mCoachPol&&mCoachKey===s.h+'-'+s.n){const vd=verdict(mCoachPol,a,to);vd.st=s.street;coachVd=vd;if(!MT.club)try{voxAuto((vd.lvl==='ok'?'Bonne décision. ':vd.lvl==='mid'?'Défendable. ':'À améliorer. ')+String(vd.why).replace(/<[^>]+>/g,' '));}catch(e){}sess.dec++;if(vd.lvl==='ok')sess.good++;else if(vd.lvl==='mid')sess.good+=0.5;sess.list.push({gid:MT.gid,h:s.h,st:s.street,a,x:to,vd,hole:s.hole[0].slice(),board:s.board.slice(),ai:a==='c'&&(Lh.toCall>=MT.seats[0].stack||s.dealt.some(j=>j&&s.allin[j]&&!s.folded[j]))});}
+ if((me.coach||MT.club)&&mCoachPol&&mCoachKey===s.h+'-'+s.n){const vd=verdict(mCoachPol,a,to);vd.st=s.street;coachVd=vd;sess.dec++;if(vd.lvl==='ok')sess.good++;else if(vd.lvl==='mid')sess.good+=0.5;sess.list.push({gid:MT.gid,h:s.h,st:s.street,a,x:to,vd,hole:s.hole[0].slice(),board:s.board.slice(),ai:a==='c'&&(Lh.toCall>=MT.seats[0].stack||s.dealt.some(j=>j&&s.allin[j]&&!s.folded[j]))});}
  if(MT.view){clubSendAct(a,to);MT.s.toAct=-2;mRender();return;}mAct(0,a,to);}
 function mCoachCompute(){if(!(me.coach||(MT&&MT.club))||!mMyTurn())return;const s=MT.s,key=s.h+'-'+s.n;if(key===mCoachKey)return;mCoachKey=key;mCoachPol=null;hintOn=false;
  setTimeout(()=>{if(mCoachKey!==key||!mMyTurn())return;try{mCoachPol=policyM(mView(0));}catch(e){mCoachPol=null;}mRenderCoach();},20);}
@@ -2525,11 +2535,11 @@ function mRenderResult(){const T=MT,s=T.s,el=$('result');if(s.phase!=='done'||(T
  if(T.club&&s.vsh)for(const j of s.vsh)if(j!==0&&s.hole[j])box.push(`<div class="hand vsh"><div class="mini">${s.hole[j].map(x=>cardEl(x)).join('')}</div><div><div class="who">${nm(j)}</div><div class="what">montre ses cartes 👀</div></div></div>`);
  if(T.club&&!T.over&&s.dealt.includes(0)&&s.hole[0]&&!(r.sd&&r.shown.includes(0)))box.push((s.vsh||[]).includes(0)?'<p class="note vshok">✓ Vos cartes sont montrées à la table.</p>':`<button type="button" class="chip vshb" id="m-show">👁 Montrer mes cartes</button>`);
  if(s.elim.length)box.push(`<div class="note" style="margin:6px 0">Éliminé(s) : ${s.elim.map(j=>nm(j)+' ('+T.seats[j].place+'e)').join(', ')}</div>`);
- if(me.coach&&!T.club){const L=sess.list.filter(x=>x.h===s.h);if(L.length)box.push(`<div class="note" style="margin:8px 0">Vos décisions dans cette main : ${L.map(x=>(x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗')+' '+STN[x.st].toLowerCase()).join(' · ')}</div>`);}
+ if(me.coach&&!T.club){const L=sess.list.filter(x=>x.h===s.h&&x.gid===T.gid);if(L.length){box.push(`<div class="note vxh" style="margin:8px 0">Vos décisions dans cette main : ${L.map(x=>(x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗')+' '+STN[x.st].toLowerCase()).join(' · ')} ${voxHandBtn(L)}</div>`);setTimeout(()=>voxHand('m'+T.gid+'-'+s.h,L),350);}}
  {const x0=T.seats[0],full=T.cash?T.bl[1]*100:0;if(T.cash&&!x0.out&&!T.over&&x0.stack<full&&x0.stack>=T.bl[1])box.push(`<p class="note tup">${x0.top?'✓ Votre tapis sera rechargé à 100 BB à la prochaine main.':`Votre tapis est à ${f1(x0.stack/T.bl[1])} BB. <button class="chip" data-top="1">Recharger à 100 BB (+${fmt(full-x0.stack)} jetons)</button>`}</p>`);}
  const end=!!T.over,live=!!T.club&&!end,lp=live?(r.sd?6:4):me.pause;const auto=live||(me.pause>0&&!end&&!T.view);box.push(`<div class="next">${live?`<p class="note nxt" style="flex:1;margin:auto 0">Main suivante dans <b id="cd">${lp}</b> s…</p>`:''}${s.rid?`<button class="big b-dark rv" data-rid="${s.rid}">Revoir la main</button>`:''}<button class="big b-gold" data-next="1"${live||(T.view&&!end)?' hidden':''}>${end?'Voir le classement':'Main suivante'}${auto&&!live?` <span id="cd">(${me.pause})</span>`:''}</button></div>`);
  el.innerHTML=box.join('');if(live&&(!mNxAt||mNxAt.k!==T.gid+'-'+s.h))mNxAt={k:T.gid+'-'+s.h,at:Date.now()+lp*1000};let left=live?Math.max(0,Math.ceil((mNxAt.at-Date.now())/1000)):lp;{const c0=$('cd');if(live&&c0)c0.textContent=left;}const go=()=>{clearInterval(mNextT);if(end){T.showOver=true;if(T.view&&CL){CL.showOver=true;if(MT)MT.showOver=true;}mRender();return;}mContinue();};
- el.querySelector('[data-next]').onclick=go;{const sb=el.querySelector('#m-show');if(sb)sb.onclick=()=>{sb.disabled=true;sb.textContent='Envoi…';if(typeof clShowMine==='function')clShowMine();};}{const tb=el.querySelector('[data-top]');if(tb)tb.onclick=()=>{if(T.view&&typeof clSendA==='function'){clSendA({t:'tu',h:s.h});}else{T.seats[0].top=true;if(T.club&&T.club.host)clubPush();}tb.parentNode.textContent='✓ Votre tapis sera rechargé à 100 BB à la prochaine main.';};}clearInterval(mNextT);const rv=el.querySelector('.rv');if(rv)rv.onclick=()=>{if(!live){clearInterval(mNextT);const cd=$('cd');if(cd)cd.remove();}showReplay(handById(rv.dataset.rid));};if(auto)mNextT=setInterval(()=>{left=Math.max(0,left-1);const cd=$('cd');if(cd)cd.textContent=live?left:'('+left+')';if(left<=0){if(live&&T.view){clearInterval(mNextT);return;}go();}},1000);}
+ el.querySelector('[data-next]').onclick=go;{const sb=el.querySelector('#m-show');if(sb)sb.onclick=()=>{sb.disabled=true;sb.textContent='Envoi…';if(typeof clShowMine==='function')clShowMine();};}{const tb=el.querySelector('[data-top]');if(tb)tb.onclick=()=>{if(T.view&&typeof clSendA==='function'){clSendA({t:'tu',h:s.h});}else{T.seats[0].top=true;if(T.club&&T.club.host)clubPush();}tb.parentNode.textContent='✓ Votre tapis sera rechargé à 100 BB à la prochaine main.';};}clearInterval(mNextT);const rv=el.querySelector('.rv');if(rv)rv.onclick=()=>{if(!live){clearInterval(mNextT);const cd=$('cd');if(cd)cd.remove();}showReplay(handById(rv.dataset.rid));};if(auto)mNextT=setInterval(()=>{if(!live&&voxBusy())return;left=Math.max(0,left-1);const cd=$('cd');if(cd)cd.textContent=live?left:'('+left+')';if(left<=0){if(live&&T.view){clearInterval(mNextT);return;}go();}},1000);}
 function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coach||!T||!T.s||T.club){el.hidden=true;cl.hidden=true;return;}el.hidden=false;const s=T.s,h=s.hole[0];
  const parts=[`<h3>Coach <small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
  if(h&&!T.seats[0].out){const b5=best5(h.concat(s.board)),d=draws(h,s.board);
@@ -2618,7 +2628,7 @@ async function clResume(code){const o=clSaved(code);await clubEnter(code,true);c
  C.ep=ep0;C.resumeT=Date.now();C.started=true;C.open=!!o.open;C.bots=o.bots||0;o.ban.forEach(x=>C.ban.add(x));C.snapV=(o.v||0)+50;clubPres();
  MT=o.T;MT.club={host:true};Object.assign(sess,{list:[]},o.sess||{});mResKey='';mCoachKey='';mLastKey='';const T=MT,s=T.s;
  for(const x of T.seats)if(x.rem)x.away=true;// ils redeviennent présents dès que leur appli se manifeste
- $('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();
+ $('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('o-voxl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();
  clubPeers();if(s&&s.mp&&s.phase==='bet'){clVoidHand(T,"Main annulée : l'hôte a rechargé la page pendant une distribution sécurisée. Les mises sont rendues.");}else if(!s||s.phase!=='bet')mNewHand();else{s.turnAt=Date.now();if(s.runout||s.toAct<0){mRender();mBotT=setTimeout(()=>{if(MT===T)mEndStreet();},900);}else mStep();}clubPush();return true;}
 // ---- hôte de secours : si le créateur disparaît, le premier joueur présent (ordre des sièges) reprend la table ----
 // Il ne connaît pas les cartes cachées de la main en cours : cette main est annulée et chacun récupère ses mises.
@@ -2742,7 +2752,7 @@ function clubNewGame(){const C=CL;if(!C||!C.host)return;setTimeout(()=>{try{ctab
  const order=[0].concat(exShuffle(seats.slice(1).map((x,k)=>k+1)));const S=order.map(k=>seats[k]);
  C.started=true;clubPres();Object.assign(sess,{dec:0,good:0,hands:0,list:[]});
  MT={gid:Date.now().toString(36),fk:'club',f:{n:N,name:'Entre amis',paid:cash?[100]:N>=7?[50,30,20]:N>=4?[65,35]:[100]},N,cash,seats:S,btn:rint(N),h:0,start:st,bl,hist:[],over:null,s:null,club:{host:true},rules:clRules(),speed:me.speed,aoDone:false,ban:[...C.ban],gone:[]};
- mResKey='';$('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();mNewHand();}
+ mResKey='';$('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('o-voxl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();mNewHand();}
 // instantané envoyé à tous : sans le paquet, cartes cachées chiffrées pour chaque joueur
 let clPushT=null;
 function clubPush(){if(clPushT)return;clPushT=setTimeout(async()=>{clPushT=null;const C=CL,T=MT;if(!C||!C.host||!T||!T.club)return;const s=T.s;
@@ -2788,7 +2798,7 @@ async function clubSnap(m,peer){const C=CL;if(!m||typeof m.p!=='string'||typeof 
  const was=!!MT;MT=R;
  if(R.s&&R.s.phase==='done'&&!R.s.rid&&!R.seats[0].bot){try{const r=recHand(R,R.s,sess.list);if(r)R.s.rid=r.id;}catch(e){}}
  if(C.pend&&(!R.s||R.s.h!==C.pend.h||R.s.n!==C.pend.n))C.pend=null;if(C.pendOf&&!R.seats[0].offer)C.pendOf=null;
- if(!was||!$('game').classList.contains('on')){$('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();}
+ if(!was||!$('game').classList.contains('on')){$('cwait').hidden=true;$('lobby').style.display='none';$('game').classList.add('on','multi');$('o-coachl').hidden=true;$('o-voxl').hidden=true;$('chat').hidden=false;$('emos').hidden=true;syncOpts();applyLook();}
  mRender();}
 function clubWatchNote(){const w=$('cwait');if(w&&!MT){w.hidden=false;w.innerHTML='<p class="note">Une partie est déjà en cours à cette table : vous pourrez jouer à la prochaine partie lancée par son créateur.</p>';}}
 function clRot(T,k){const N=T.N,m=j=>j==null||j<0?j:(j-k+N)%N,ra=a=>a.map((x,j)=>a[(j+k)%N]);
