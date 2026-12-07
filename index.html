@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207161537">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207192519">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -151,6 +151,8 @@ button.rs-k{font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}button.
 .rs-exp>b{display:block;margin-bottom:3px}.rs-rule{margin-top:6px;padding-top:6px;border-top:1px dashed #333;color:var(--ink)}.rs-tip{font-size:12px;color:var(--soft);margin:0 0 6px}
 .gold>div{max-height:86svh;overflow-y:auto}.gold ol{list-style:none;padding:0;margin:8px 0}.gold li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #262a30;font-size:14px;line-height:1.4}.gold li span{font-size:22px;flex:0 0 30px;text-align:center}.gold li strong{color:var(--gold)}.gold .note{font-size:12.5px;margin:8px 0 12px}
 .goldb{font:600 12px Barlow,sans-serif;border:1px solid rgba(240,196,92,.5);background:rgba(240,196,92,.1);color:var(--gold);border-radius:999px;padding:3px 9px;margin-left:8px;vertical-align:middle;cursor:pointer;min-height:0}
+.f.money>span{display:block;font-weight:700}.mny{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:13.5px;color:var(--soft)}.mny input{width:96px;min-height:38px;border-radius:10px;border:1px solid var(--line);background:#0f1012;color:var(--ink);padding:4px 10px;font:600 16px Barlow,sans-serif}
+.mnysum{margin:6px 0 12px;padding:10px 12px;border-radius:12px;background:rgba(95,207,138,.08);border:1px solid rgba(95,207,138,.35);font-size:14px;line-height:1.45}
 .vxh .vox{float:none;vertical-align:middle;margin:0 0 0 6px;width:32px;height:32px;min-height:32px;font-size:15px}
 .cch-h .vox{margin:0 0 0 auto;float:none}.ex-voxt{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin:4px 0 8px;font-size:13px;color:var(--soft)}.ex-voxt input{width:20px;height:20px;accent-color:var(--gold)}#mseats .ms .mc.up{z-index:6;transform:translateY(-20px)}#mseats .ms .mc.up .card{box-shadow:0 4px 14px rgba(0,0,0,.55)}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
 #share{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}#share.on{display:flex}
@@ -2657,7 +2659,7 @@ function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coac
 function clubReport(T,again,onMenu){if(!T)return;T.reported=true;const s=T.s,x0=T.seats[0],cash=!!T.cash;
  if(!T.repCtx)T.repCtx={fmt:T.fk,club:true,mode:cash?'c':'t',skill:'exp',N:T.N||T.seats.length,place:x0.place||(T.over&&T.over.win?1:0),win:!!(T.over&&T.over.win),out:!!x0.out,itm:false,hands:s?s.h:0,gid:T.gid,abandon:!cash&&!T.over&&!x0.out,cashBB:cash?(x0.stack+(s&&s.phase!=='done'?s.contrib[0]:0)-(x0.buy||0)*T.bl[1]*100)/T.bl[1]:0};
  showReport(T.repCtx,sess.list.filter(x=>x.gid===T.gid),null,onMenu||(()=>{}));}
-window.__m={mSaved,mResume,get MT(){return MT},get sess(){return sess},mStart,mStep,mContinue,mStop,me,mView,policyM,mLegalFor,icmEV,icmNeed};
+window.__m={clLedger:(...a)=>clLedger(...a),clSettle:(...a)=>clSettle(...a),clLedgerHTML:(...a)=>clLedgerHTML(...a),clRules:()=>clRules(),mSaved,mResume,get MT(){return MT},get sess(){return sess},mStart,mStep,mContinue,mStop,me,mView,policyM,mLegalFor,icmEV,icmNeed};
 
 // ================= tables entre amis (2 à 10 joueurs) =================
 // Le créateur de la table fait tourner la partie (il distribue) ; chaque joueur reçoit ses cartes
@@ -2783,7 +2785,10 @@ function clubWaitUI(){const C=CL,w=$('cwait');if(!C||!w)return;w.hidden=false;$(
   <div class="f">Robots pour compléter la table<div class="chips" id="cbots"></div></div>
   <div class="f">Type de partie<div class="chips" id="cmode"></div></div>
   <div class="f">Temps pour jouer<div class="chips" id="ctm"></div></div>
-  <div class="f">Valeur fictive d'une cave<div class="chips" id="cprice"></div></div>
+  <div class="f money"><span>💶 Prix d'entrée par joueur</span><div class="chips" id="cprice"></div><label class="mny">Autre montant <input type="text" id="cpricei" inputmode="decimal" placeholder="ex. 7,50" value="${[5,10,20,50].includes(R.price)?'':String(R.price).replace('.',',')}"> €</label></div>
+  ${cash?'':`<div class="f">Jetons de départ<div class="chips" id="cstk"></div></div>`}
+  ${!cash&&R.rb!==0?`<div class="f money"><span>🔁 Prix d'une recave${R.ao?' (et de l\'add-on)':''}</span><div class="chips" id="crbp"></div><label class="mny">Autre montant <input type="text" id="crbpi" inputmode="decimal" placeholder="ex. 5" value="${R.rbp!=null&&![R.price,5,10,20].includes(R.rbp)?String(R.rbp).replace('.',','):''}"> €</label></div>`:''}
+  <div class="mnysum">${cash?`Une cave = <b>${clMoney(R.price)}</b> = ${fmt(me.bl[1]*100)} jetons. Chaque recave coûte aussi ${clMoney(R.price)}.`:`Entrée <b>${clMoney(R.price)}</b> = ${fmt(me.stack)} jetons${R.rb!==0?` · recave <b>${clMoney(clRbp(R))}</b> = ${fmt(me.stack)} jetons`:''}. À la fin, l'appli calcule exactement qui doit combien à qui.`}</div>
   ${cash?`<p class="note">Cash game : blindes ${me.bl[0]}/${me.bl[1]}, cave de ${fmt(me.bl[1]*100)} jetons. Un joueur à court de jetons se recave automatiquement ; chaque recave est comptée.</p>`:`<div class="f">Recaves (quand on n'a plus de jetons)<div class="chips" id="crb"></div></div>${R.rb!==0?`<div class="f">Recaves possibles pendant<div class="chips" id="crbl"></div></div><div class="f">Add-on à la fin des recaves<div class="chips" id="cao"></div></div>`:''}<p class="note">Tournoi : tapis de départ ${fmt(me.stack)} jetons, blindes qui montent toutes les ${me.speed} mains (section Réglages). Places payées : ${tot>=7?'3 (50/30/20 %)':tot>=4?'2 (65/35 %)':'1 (100 %)'}.</p>`}
   <p class="note">Vous distribuez les cartes : votre appareil mélange et chiffre les cartes de chaque joueur, eux seuls voient les leurs à l'écran. À la fin, le bilan montre qui est en positif et qui est en négatif.</p>
   <p class="note"><b>Important :</b> gardez cette page ouverte et l'écran allumé. Si vous passez dans une autre appli (pour envoyer le lien), revenez ensuite ici : vos amis ne peuvent entrer que quand vous êtes sur la page.</p>
@@ -2797,6 +2802,9 @@ function clubWaitUI(){const C=CL,w=$('cwait');if(!C||!w)return;w.hidden=false;$(
   ch('cmode',[['t','Tournoi'],['c','Cash game']],()=>me.mode==='c'?'c':'t',v=>me.mode=v);
   ch('ctm',[[15,'15 s'],[30,'30 s'],[60,'60 s']],()=>R.tm||30,v=>setR('tm',v));
   ch('cprice',[[5,'5 €'],[10,'10 €'],[20,'20 €'],[50,'50 €']],()=>R.price,v=>setR('price',v));
+  ch('crbp',[[null,'Même prix'],[5,'5 €'],[10,'10 €'],[20,'20 €']],()=>R.rbp==null||R.rbp===R.price?null:R.rbp,v=>setR('rbp',v));
+  ch('cstk',[[1500,'1 500'],[3000,'3 000'],[5000,'5 000'],[10000,'10 000']],()=>me.stack,v=>{me.stack=v;});
+  {const num=(id,k)=>{const i=$(id);if(!i)return;i.onchange=()=>{const v=Math.round(parseFloat(String(i.value).replace(',','.'))*100)/100;if(v>0&&v<100000){setR(k,v);saveMe();clubWaitUI();}};};num('cpricei','price');num('crbpi','rbp');}
   ch('crb',[[0,'Non'],[1,'1'],[2,'2'],[3,'3'],[-1,'Illimitées']],()=>R.rb,v=>setR('rb',v));
   ch('crbl',[[2,'2 niveaux'],[4,'4 niveaux'],[6,'6 niveaux']],()=>R.rbLv,v=>setR('rbLv',v));
   ch('cao',[[true,'Oui'],[false,'Non']],()=>R.ao,v=>setR('ao',v));
@@ -2915,7 +2923,8 @@ function clubChatIn(d,mine){if(d&&d.e!=null){if(!mine)memoIn(d);return;}const x=
  if(!mine&&ttsApi&&$('ttsOn')&&$('ttsOn').checked)ttsApi.speak(String(d.nick||'')+' : '+x).catch(()=>{});}
 async function clubHost(){needNick();const code=String(5000+Math.floor(Math.random()*5000));try{sessionStorage.setItem('hu-chost-'+code,'1');localStorage.setItem('hu-chost-'+code,'1');}catch(e){}location.hash='c-'+code;await clubEnter(code,true);}
 // ================= recaves, add-on et comptes (argent fictif) =================
-const CLR0={price:10,rb:2,rbLv:4,ao:true,tm:30};
+const CLR0={price:10,rbp:null,rb:2,rbLv:4,ao:true,tm:30};
+const clRbp=R=>R&&R.rbp!=null&&R.rbp>0?R.rbp:(R?R.price:10);
 const clRules=()=>Object.assign({},CLR0,me.clubR||{});
 const clRbOpen=(T,lv)=>!!(T.club&&!T.cash&&T.rules&&T.rules.rb!==0&&lv<T.rules.rbLv);
 // un joueur sans jetons pendant la période de recave : le robot se recave, le joueur choisit
@@ -2945,17 +2954,17 @@ function clubSendPendOf(){const C=CL;if(C&&C.pendOf)clSendA(C.pendOf);}
 const clMoney=v=>(Math.round(v*100)/100).toLocaleString('fr-FR',{minimumFractionDigits:Math.round(v*100)%100?2:0,maximumFractionDigits:2})+' €';
 function clLedger(T){const pr=T.rules?T.rules.price:10,s=T.s,rows=[];
  if(T.cash){const cave=T.bl[1]*100;T.seats.concat(T.gone||[]).forEach((x,j)=>{const chips=x.stack+(s&&s.phase!=='done'&&j<T.N&&s.contrib[j]?s.contrib[j]:0);const spent=x.buy*pr,val=chips/cave*pr;rows.push({j,name:x.name,bot:x.bot,caves:x.buy,spent,won:val,net:val-spent,info:fmt(chips)+' jetons'});});}
- else{let pool=0;const AL=T.seats.concat(T.gone||[]);AL.forEach(x=>pool+=(1+(x.rb||0)+(x.ao||0))*pr);
-  AL.forEach((x,j)=>{const caves=1+(x.rb||0)+(x.ao||0),spent=caves*pr,pl=x.out?x.place:T.over?1:null;const won=pl&&pl<=T.f.paid.length?pool*T.f.paid[pl-1]/100:0;
+ else{let pool=0;const rp=clRbp(T.rules);const AL=T.seats.concat(T.gone||[]);AL.forEach(x=>pool+=pr+((x.rb||0)+(x.ao||0))*rp);
+  AL.forEach((x,j)=>{const caves=1+(x.rb||0)+(x.ao||0),spent=pr+((x.rb||0)+(x.ao||0))*rp,pl=x.out?x.place:T.over?1:null;const won=pl&&pl<=T.f.paid.length?pool*T.f.paid[pl-1]/100:0;
    rows.push({j,name:x.name,bot:x.bot,caves,rb:x.rb||0,ao:x.ao||0,spent,won:T.over||x.out?won:null,net:T.over||x.out?won-spent:null,place:pl,info:x.out?pl+'e':T.over?'1er':fmt(x.stack)+' jetons'});});
   rows.pool=pool;}
  rows.sort((a,b)=>(b.net??-1e9)-(a.net??-1e9)||(a.place||99)-(b.place||99));return rows;}
 function clSettle(rows){const cr=rows.filter(r=>r.net>0.004).map(r=>({n:r.name,v:r.net})),db=rows.filter(r=>r.net<-0.004).map(r=>({n:r.name,v:-r.net})),out=[];
  cr.sort((a,b)=>b.v-a.v);db.sort((a,b)=>b.v-a.v);let i=0,k=0;while(i<db.length&&k<cr.length){const v=Math.min(db[i].v,cr[k].v);out.push([db[i].n,cr[k].n,v]);db[i].v-=v;cr[k].v-=v;if(db[i].v<0.005)i++;if(cr[k].v<0.005)k++;}return out;}
-function clLedgerHTML(T){const rows=clLedger(T),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),pr=T.rules?T.rules.price:10,fin=!!T.over;
+function clLedgerHTML(T){const caves2=r=>(r.rb||0)+(r.ao||0),rows=clLedger(T),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),pr=T.rules?T.rules.price:10,fin=!!T.over;
  const sg=v=>v==null?'—':`<b class="${v>0.004?'p':v<-0.004?'m':''}">${v>0.004?'+':''}${clMoney(v)}</b>`;
- let h=`<div class="lg"><p class="note">Argent fictif · une cave = ${clMoney(pr)}${T.cash?` = ${fmt(T.bl[1]*100)} jetons`:` = ${fmt(T.start)} jetons`}${rows.pool!=null?` · cagnotte ${clMoney(rows.pool)} (${T.f.paid.map((p,k)=>(k+1)+(k?'e':'er')+' '+p+' %').join(', ')})`:''}</p>
- <table><thead><tr><th>Joueur</th><th>${T.cash?'Caves':'Caves'}</th><th>Payé</th><th>${T.cash?'Jetons':'Place / gain'}</th><th>Résultat</th></tr></thead><tbody>${rows.map(r=>`<tr class="${r.j===0?'me':''}"><td>${esc(r.name)}${r.bot?' <small>robot</small>':''}${r.j===0?' <small>(vous)</small>':''}</td><td>${r.caves}${!T.cash&&(r.rb||r.ao)?`<small> (${r.rb?r.rb+' recave'+(r.rb>1?'s':''):''}${r.rb&&r.ao?', ':''}${r.ao?'add-on':''})</small>`:''}</td><td>${clMoney(r.spent)}</td><td>${T.cash?esc(r.info)+'<small> = '+clMoney(r.won)+'</small>':r.won==null?esc(r.info):esc(r.info)+(r.won?' · '+clMoney(r.won):'')}</td><td>${sg(r.net)}</td></tr>`).join('')}</tbody></table>`;
+ let h=`<div class="lg"><p class="note">Argent fictif · entrée ${clMoney(pr)}${T.cash?` = ${fmt(T.bl[1]*100)} jetons`:` = ${fmt(T.start)} jetons${clRbp(T.rules)!==pr?` · recave ${clMoney(clRbp(T.rules))}`:''}`}${rows.pool!=null?` · cagnotte ${clMoney(rows.pool)} (${T.f.paid.map((p,k)=>(k+1)+(k?'e':'er')+' '+p+' %').join(', ')})`:''}</p>
+ <table><thead><tr><th>Joueur</th><th>${T.cash?'Caves':'Caves'}</th><th>Payé</th><th>${T.cash?'Jetons':'Place / gain'}</th><th>Résultat</th></tr></thead><tbody>${rows.map(r=>`<tr class="${r.j===0?'me':''}"><td>${esc(r.name)}${r.bot?' <small>robot</small>':''}${r.j===0?' <small>(vous)</small>':''}</td><td>${r.caves}${!T.cash&&(r.rb||r.ao)?`<small> (${r.rb?r.rb+' recave'+(r.rb>1?'s':''):''}${r.rb&&r.ao?', ':''}${r.ao?'add-on':''})</small>`:''}</td><td>${clMoney(r.spent)}${!T.cash&&caves2(r)?`<small> (${clMoney(pr)} + ${caves2(r)} × ${clMoney(clRbp(T.rules))})</small>`:T.cash&&r.caves>1?`<small> (${r.caves} × ${clMoney(pr)})</small>`:''}</td><td>${T.cash?esc(r.info)+'<small> = '+clMoney(r.won)+'</small>':r.won==null?esc(r.info):esc(r.info)+(r.won?' · '+clMoney(r.won):'')}</td><td>${sg(r.net)}</td></tr>`).join('')}</tbody></table>`;
  if(fin||T.cash){const st=clSettle(rows.filter(r=>r.net!=null));if(st.length)h+=`<h4>${fin?'Qui doit combien à qui':'Si on s\'arrêtait maintenant'}</h4><ul class="lg-st">${st.map(([a,b,v])=>`<li><b>${esc(a)}</b> donne <b>${clMoney(v)}</b> à <b>${esc(b)}</b></li>`).join('')}</ul><p class="note">Pour rire : c'est de l'argent fictif.</p>`;}
  else h+='<p class="note">Les gains seront connus à la fin du tournoi.</p>';
  return h+'</div>';}
@@ -3241,6 +3250,19 @@ window.__club={get CL(){return CL},get MPX(){return MPX},clMpSend,clubEnter,club
  const on=id=>{const g=document.getElementById(id);return!!(g&&g.classList.contains('on'));};const inGame=()=>on('game')||on('report')||on('exo')||(typeof CL!=='undefined'&&!!CL);
  const go=()=>{try{sessionStorage.setItem('sa-upd','1');}catch(e){}location.reload();};
  async function srv(){try{const r=await fetch('version.json?v='+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(j&&j.b)return String(j.b);}}catch(e){}try{const r=await fetch('index.html?v='+Date.now(),{cache:'no-store'});if(r.ok){const m=(await r.text()).match(/<meta name="build" content="([0-9]+)"/);if(m)return m[1];}}catch(e){}return null;}
+ // barre de mise à jour visible à chaque ouverture
+ const CH=[{"b": "20261207190000", "d": "7 décembre", "i": ["🔄 Mises à jour visibles : barre de progression à l'ouverture et liste des nouveautés", "💶 Parties entre amis : prix d'entrée et de recave au choix (montant libre), comptes « qui doit combien à qui » détaillés", "🎓 Le coach explique chaque erreur en fin de main avec une règle « À retenir », et les mots techniques s'expliquent d'un toucher", "📌 Les 5 règles d'or du débutant"]}, {"b": "20261207160000", "d": "7 décembre", "i": ["⛶ Plein écran à l'horizontale", "🃏 Fin de main redessinée : le tableau reste visible", "🔊 Le coach lit ses conseils à voix haute en fin de main", "👤 Noms des joueurs toujours lisibles"]}, {"b": "20261207120000", "d": "7 décembre", "i": ["🪑 Créez votre table et asseyez-vous tout de suite, bandeau « Votre table » partout", "👁 Montrer ses cartes après un coup", "📤 Bouton Partager à un ami"]}];
+ function ubar(){let u=document.getElementById('saub');if(!u){u=document.createElement('div');u.id='saub';u.className='saub';u.innerHTML='<div class="saub-t"><span class="saub-i">⟳</span><span class="saub-x">Recherche de mises à jour…</span><b class="saub-p">0 %</b></div><div class="saub-b"><i></i></div>';document.body.appendChild(u);}return u;}
+ function uset(u,pc,txt,ok){u.querySelector('.saub-b i').style.width=pc+'%';u.querySelector('.saub-p').textContent=Math.round(pc)+' %';if(txt)u.querySelector('.saub-x').textContent=txt;if(ok){u.classList.add('ok');u.querySelector('.saub-i').textContent='✓';}}
+ const wait=ms=>new Promise(r=>setTimeout(r,ms));
+ let justUp=false;try{justUp=!!sessionStorage.getItem('sa-upd');}catch(e){}
+ async function boot(){if(justUp)return;const u=ubar();let pc=0;const tk=setInterval(()=>{pc=Math.min(70,pc+7);uset(u,pc);},90);
+  const v=navigator.onLine?await srv():null;await wait(500);clearInterval(tk);
+  if(v&&v>B&&!inGame()){uset(u,72,'Nouvelle version trouvée · mise à jour automatique…');for(let k=72;k<=100;k+=4){uset(u,k);await wait(70);}await wait(150);go();return;}
+  if(v&&v>B){uset(u,100,'Nouvelle version disponible',true);pend=true;nb();}else uset(u,100,v?'Appli à jour · version du '+fd(B):'Hors connexion · version du '+fd(B),true);
+  setTimeout(()=>{u.classList.add('out');setTimeout(()=>u.remove(),400);},1600);}
+ function notes(up){let seen='';try{seen=localStorage.getItem('sa-seen')||'';localStorage.setItem('sa-seen',B);}catch(e){}if(!seen)return up?CH.filter(c=>c.b<=B).slice(0,1):null;const L=CH.filter(c=>c.b>seen&&c.b<=B).slice(0,4);return L.length?L:null;}
+ function newsShow(L){const d=document.createElement('div');d.className='sanews';d.innerHTML='<div><div class="sanews-h"><span>✨</span><div><small>Mise à jour installée</small><h3>Les nouveautés</h3></div></div>'+L.map(c=>'<div class="sanews-v"><small>'+c.d+'</small><ul>'+c.i.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>').join('')+'<button type="button" class="big b-gold">Super, on joue !</button></div>';d.onclick=e=>{if(e.target===d||e.target.tagName==='BUTTON')d.remove();};document.body.appendChild(d);}
  async function chk(){if(busy||!navigator.onLine)return;busy=true;const v=await srv();busy=false;if(v&&v>B){if(inGame()){pend=true;nb();}else go();}}
  const fd=b=>{const d=new Date(Date.UTC(+b.slice(0,4),+b.slice(4,6)-1,+b.slice(6,8),+b.slice(8,10),+b.slice(10,12)));return d.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})+' à '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});};
  async function force(btn){if(btn){btn.disabled=true;btn.textContent='Recherche…';}const v=await srv();
@@ -3251,10 +3273,17 @@ window.__club={get CL(){return CL},get MPX(){return MPX},clMpSend,clubEnter,club
  window.saForce=force;
  function nb(){if(document.getElementById('saupb'))return;const n=document.createElement('div');n.id='saupb';n.className='saupb';n.innerHTML='<span>✨ Nouvelle version disponible</span><button type="button">Mettre à jour</button><i title="Plus tard">✕</i>';n.querySelector('button').onclick=e=>force(e.target);n.querySelector('i').onclick=()=>n.remove();document.body.appendChild(n);}
  {const L=document.getElementById('lobby');if(L){const f=document.createElement('div');f.className='saver';f.innerHTML='<span>Version du '+fd(B)+'</span><button type="button" class="chip">🔄 Mettre à jour</button>';f.querySelector('button').onclick=e=>force(e.target);L.appendChild(f);}}
- setTimeout(chk,2500);setInterval(()=>{if(pend&&!inGame())go();},3000);setInterval(chk,10*60*1000);
+ setTimeout(boot,300);setInterval(()=>{if(pend&&!inGame())go();},3000);setInterval(chk,10*60*1000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk();});
- try{if(sessionStorage.getItem('sa-upd')){sessionStorage.removeItem('sa-upd');const n=document.createElement('div');n.className='saupd';n.textContent='✓ Appli mise à jour';document.body.appendChild(n);setTimeout(()=>n.remove(),3500);}}catch(e){}})();</script>
-<style>.saver{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;margin:22px auto 8px;padding:10px;font-size:.85rem;color:var(--soft)}.saver .chip{min-height:38px;padding:6px 14px}.saupb{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top));transform:translateX(-50%);z-index:210;display:flex;align-items:center;gap:10px;background:#1b2230;border:1px solid var(--gold);color:var(--ink);padding:8px 10px 8px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.5);font-weight:700;font-size:14px;white-space:nowrap}.saupb button{background:var(--gold);color:#1b1408;border:0;border-radius:999px;padding:8px 14px;font-weight:800;min-height:36px}.saupb i{font-style:normal;opacity:.6;padding:4px 6px;cursor:pointer}</style>
+ try{const up=sessionStorage.getItem('sa-upd');if(up){sessionStorage.removeItem('sa-upd');const u=ubar();uset(u,100,'Mise à jour installée · version du '+fd(B),true);setTimeout(()=>{u.classList.add('out');setTimeout(()=>u.remove(),400);},2200);}const L=notes(up);if(L)setTimeout(()=>newsShow(L),up?700:1900);}catch(e){}})();</script>
+<style>.saub{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top));transform:translateX(-50%);z-index:220;width:min(420px,92vw);background:#151a22;border:1px solid rgba(240,196,92,.45);border-radius:14px;padding:10px 14px 12px;box-shadow:0 10px 30px rgba(0,0,0,.55);animation:shdn .3s ease-out;transition:opacity .35s,transform .35s}
+.saub.out{opacity:0;transform:translate(-50%,-20px)}.saub-t{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--ink)}.saub-x{flex:1}.saub-p{color:var(--gold);font-variant-numeric:tabular-nums}
+.saub-i{display:inline-block;color:var(--gold);animation:saspin 1s linear infinite}.saub.ok .saub-i{animation:none;color:#5fcf8a}.saub-b{margin-top:8px;height:6px;border-radius:99px;background:#262c36;overflow:hidden}.saub-b i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#c9962f,#f0c45c);transition:width .12s linear}.saub.ok .saub-b i{background:linear-gradient(90deg,#3fae6c,#5fcf8a)}
+@keyframes saspin{to{transform:rotate(360deg)}}@keyframes shdn{from{opacity:0;transform:translate(-50%,-16px)}}
+.sanews{position:fixed;inset:0;z-index:230;background:rgba(5,6,8,.72);display:grid;place-items:center;padding:18px}.sanews>div{width:min(440px,100%);max-height:86svh;overflow-y:auto;background:var(--panel);border:1px solid var(--gold);border-radius:20px;padding:18px 18px 16px;box-shadow:0 20px 60px #000c;animation:up .25s ease-out}
+.sanews-h{display:flex;gap:12px;align-items:center;margin-bottom:6px}.sanews-h span{font-size:34px}.sanews-h small{color:#5fcf8a;font-weight:700;text-transform:uppercase;letter-spacing:.6px;font-size:11px}.sanews-h h3{margin:0;font:700 26px 'Barlow Condensed',sans-serif}
+.sanews-v small{color:var(--soft);font-size:12px}.sanews-v ul{margin:4px 0 12px;padding-left:20px}.sanews-v li{margin:5px 0;font-size:14.5px;line-height:1.4}.sanews .big{width:100%;margin-top:4px}
+.saver{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 12px;margin:22px auto 8px;padding:10px;font-size:.85rem;color:var(--soft)}.saver .chip{min-height:38px;padding:6px 14px}.saupb{position:fixed;left:50%;top:calc(10px + env(safe-area-inset-top));transform:translateX(-50%);z-index:210;display:flex;align-items:center;gap:10px;background:#1b2230;border:1px solid var(--gold);color:var(--ink);padding:8px 10px 8px 16px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.5);font-weight:700;font-size:14px;white-space:nowrap}.saupb button{background:var(--gold);color:#1b1408;border:0;border-radius:999px;padding:8px 14px;font-weight:800;min-height:36px}.saupb i{font-style:normal;opacity:.6;padding:4px 6px;cursor:pointer}</style>
 <style>.saupd{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:200;background:#1f3a2a;color:#d9f5e3;border:1px solid #5fcf8a;padding:10px 18px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.4);animation:shup .3s ease-out}</style>
 <script>(function(){const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const bar=document.getElementById('sabar');if(st||!bar)return;bar.hidden=false;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
  document.getElementById('sainst').onclick=async()=>{const I=window.saInstall;if(I){I.prompt();try{const r=await I.userChoice;if(r.outcome==='accepted')bar.hidden=true;}catch(e){}window.saInstall=null;}else{document.getElementById(ios?'saios':'saand').hidden=false;}};})();</script>
