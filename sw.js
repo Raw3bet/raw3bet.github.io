@@ -1,5 +1,5 @@
 // Poker Club : fonctionne aussi hors connexion (contre les robots). Toujours la dernière version quand internet est là.
-const C='raw3bet-v5';
+const C='raw3bet-v6';
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(['./','index.html','manifest.webmanifest','icon.png']).catch(()=>{})));});
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
