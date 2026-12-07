@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207153306">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -729,7 +729,7 @@ function saRoom(){if(!SA_MQ)SA_MQ=saMqtt();const mq=SA_MQ,meId=Math.random().toS
    presence:async p=>{pres=Object.assign({},pres,p);post({k:'p',p:pres});},onPeers:f=>{pl.push(f);setTimeout(fire,0);return()=>{};},peers:all,connected:()=>mq.ok,
    leave:async()=>{alive=false;clearInterval(iv);post({k:'x'});mq.unsub(topic);}};}};}
 // appli installable
-if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{});});}).catch(()=>{}));
 window.saInstall=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.saInstall=e;const b=document.getElementById('sainst');if(b)b.hidden=false;});
 
 // 7-card evaluator: cards 0..51, rank = c>>2 (0=2 .. 12=A), suit = c&3
@@ -3049,6 +3049,14 @@ cloudInit();
 window.__club={get CL(){return CL},get MPX(){return MPX},clMpSend,clubEnter,clubNewGame,clCid,clKick,clLedger,get LOB(){return LOB}};window.__hu={get G(){return G},act,myTurn,legal,get bot(){return bot}};
 }
 </script>
+<script>(function(){const me=document.querySelector('meta[name=build]');if(!me)return;const B=me.content;let busy=false,pend=false;
+ const on=id=>{const g=document.getElementById(id);return!!(g&&g.classList.contains('on'));};const inGame=()=>on('game')||on('report')||on('exo')||(typeof CL!=='undefined'&&!!CL);
+ const go=()=>{try{sessionStorage.setItem('sa-upd','1');}catch(e){}location.reload();};
+ async function chk(){if(busy||!navigator.onLine)return;busy=true;try{const r=await fetch('index.html?v='+Date.now(),{cache:'no-store'});if(r.ok){const m=(await r.text()).match(/<meta name="build" content="([0-9]+)"/);if(m&&m[1]>B){if(inGame())pend=true;else go();}}}catch(e){}busy=false;}
+ setTimeout(chk,2500);setInterval(()=>{if(pend&&!inGame())go();},3000);setInterval(chk,10*60*1000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk();});
+ try{if(sessionStorage.getItem('sa-upd')){sessionStorage.removeItem('sa-upd');const n=document.createElement('div');n.className='saupd';n.textContent='✓ Appli mise à jour';document.body.appendChild(n);setTimeout(()=>n.remove(),3500);}}catch(e){}})();</script>
+<style>.saupd{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:200;background:#1f3a2a;color:#d9f5e3;border:1px solid #5fcf8a;padding:10px 18px;border-radius:999px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.4);animation:shup .3s ease-out}</style>
 <script>(function(){const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const bar=document.getElementById('sabar');if(st||!bar)return;bar.hidden=false;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
  document.getElementById('sainst').onclick=async()=>{const I=window.saInstall;if(I){I.prompt();try{const r=await I.userChoice;if(r.outcome==='accepted')bar.hidden=true;}catch(e){}window.saInstall=null;}else{document.getElementById(ios?'saios':'saand').hidden=false;}};})();</script>
 <style>.sabar{margin:10px 0;padding:8px 8px 8px 14px;border-radius:14px;background:rgba(232,193,90,.08);border:1px solid rgba(232,193,90,.3);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:.92rem}.sabar .sat{flex:1;min-width:0}.sabar .chip{min-height:38px;padding:6px 14px}.sabar small{flex-basis:100%;color:var(--soft)}</style>
