@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207154548">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207154856">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -93,7 +93,11 @@ h1 .r3{color:#e0262b;text-shadow:0 0 18px rgba(224,38,43,.35)}h1 small{display:b
 .hubt .hi{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--ac) 22%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 45%,transparent)}
 .hubt .hx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.hubt b{font:700 18px/1.1 'Barlow Condensed',sans-serif;letter-spacing:.01em}.hubt small{font-size:13px;line-height:1.3;color:var(--soft)}
 .hc{color:var(--ac,var(--gold));font-size:26px;line-height:1;opacity:.8}
-.h-amis{--ac:#e8c15a}.h-solo{--ac:#2fbf7a}.h-quiz{--ac:#4aa3ff}.h-prog{--ac:#b07cff}.h-calc{--ac:#3cc8b4}#mseats .ms .mc.up{z-index:6;transform:translateY(-20px)}#mseats .ms .mc.up .card{box-shadow:0 4px 14px rgba(0,0,0,.55)}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
+.h-amis{--ac:#e8c15a}.h-solo{--ac:#2fbf7a}.h-quiz{--ac:#4aa3ff}.h-prog{--ac:#b07cff}.h-calc{--ac:#3cc8b4}
+.vox{float:right;margin:-2px -2px 4px 8px;width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid rgba(240,196,92,.55);background:rgba(240,196,92,.12);color:inherit;font-size:17px;display:inline-grid;place-items:center;cursor:pointer;padding:0;flex:none}
+.vox:hover,.vox:focus-visible{background:rgba(240,196,92,.25)}.vox.on{background:var(--gold);border-color:var(--gold);animation:voxp 1s ease-in-out infinite}
+@keyframes voxp{0%,100%{box-shadow:0 0 0 0 rgba(240,196,92,.6)}50%{box-shadow:0 0 0 7px rgba(240,196,92,0)}}
+.cch-h .vox{margin:0 0 0 auto;float:none}.ex-voxt{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin:4px 0 8px;font-size:13px;color:var(--soft)}.ex-voxt input{width:20px;height:20px;accent-color:var(--gold)}#mseats .ms .mc.up{z-index:6;transform:translateY(-20px)}#mseats .ms .mc.up .card{box-shadow:0 4px 14px rgba(0,0,0,.55)}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
 #share{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}#share.on{display:flex}
 .shc{width:100%;max-width:520px;background:linear-gradient(180deg,#1b2128,#12161b);border:1px solid rgba(255,255,255,.1);border-radius:22px 22px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.5);animation:shup .25s ease-out}
 @keyframes shup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
@@ -639,6 +643,7 @@ body[data-cards=ce] .cd em,.cs-ce .cd em{left:0;right:0;bottom:6%;text-align:cen
    
    <label>Pause après la main<select id="o-pause"><option value="8">8 s</option><option value="15">15 s</option><option value="0">Jusqu'au clic</option></select></label>
    <label id="o-coachl">Coach (solo)<input type="checkbox" id="o-coach"></label>
+   <label id="o-voxl">🔊 Coach à voix haute<input type="checkbox" id="o-vox"></label>
    <label id="o-handl">Ma combinaison (solo)<input type="checkbox" id="o-hand"></label>
    <label>Cacher mes cartes (appuyer pour voir)<input type="checkbox" id="o-hide"></label>
    <label>Sons<input type="checkbox" id="o-snd"></label>
@@ -1302,7 +1307,7 @@ function quitReport(){if(MT&&MT.club&&!MT.reported&&MT.s&&MT.s.h>=3){if(CL&&CL.h
   showReport({fmt:'hu',mode:cash?'c':'t',skill:botSk,N:2,abandon:!cash,hands:G.h,cashBB:cash?(G.stack[m]-((G.reb&&G.reb[m])||0)*bb*100-bb*100)/bb:0},sess.list,null,()=>$('quit').click());return true;}
  return false;}
 $('quit').onclick=()=>{if(quitReport())return;if(CL){if(CL.host&&MT&&MT.club&&!MT.over&&!MT.qok&&!confirm('Quitter la partie ? Elle sera terminée pour tous les joueurs.'))return;if(CL.host)clForget(CL.code);else try{localStorage.removeItem('hu-clast');}catch(e){}clubLeave();}if(MT)mStop();if(link){link.close();link=null;}G=null;bot=null;solo=false;$('game').classList.remove('on');$('lobby').style.display='';progUI();history.replaceState(null,'',location.pathname+location.search);$('wait').hidden=true;};
-function showTable(){$('lobby').style.display='none';$('game').classList.add('on');$('o-coachl').hidden=!solo;$('chat').hidden=!link;syncOpts();applyLook();render();}
+function showTable(){$('lobby').style.display='none';$('game').classList.add('on');$('o-coachl').hidden=!solo;$('o-voxl').hidden=!solo;$('chat').hidden=!link;syncOpts();applyLook();render();}
 // options en jeu
 $('o-decor').innerHTML=DEC.map(d=>`<option value="${d[0]}">${d[3]}</option>`).join('');
 $('chatf').onsubmit=e=>{e.preventDefault();sendChat($('chatin').value);$('chatin').value='';dictBase='';};
@@ -1312,7 +1317,7 @@ $('mic').onclick=()=>{if(!dictApi)return;if(listening){dictApi.stop().then(()=>{
 (async()=>{if(!(window.claude&&claude.use))return;try{dictApi=await claude.use('dictation');}catch(e){}
  if(dictApi){$('mic').hidden=false;dictApi.onPartial(({text})=>{$('chatin').value=dictBase+text;});dictApi.onFinal(({text})=>{dictBase+=text+' ';$('chatin').value=dictBase;});dictApi.onState(({state})=>{listening=state==='listening';$('mic').classList.toggle('on',listening);});}
  try{ttsApi=await claude.use('tts');}catch(e){}if(ttsApi)$('ttsl').hidden=false;})();
-var syncOpts=()=>{$('o-hide').checked=!!me.hide;applyHide();const gu=!!(link&&!link.host);$('o-decor').value=(gu&&link.hostDec)||me.decor;$('o-decor').disabled=gu;$('o-decnote').hidden=!gu;$('o-four').checked=!!me.four;$('o-bb').checked=!!me.inBB;$('o-cards').value=me.cards||'jb';$('o-frc').checked=!!me.frc;$('o-pause').value=String(me.pause);$('o-coach').checked=!!me.coach;$('o-hand').checked=me.showHand!==false;$('o-snd').checked=me.sound!==false;$('o-handl').hidden=!solo;sndIcon();};syncOpts();
+var syncOpts=()=>{$('o-hide').checked=!!me.hide;applyHide();const gu=!!(link&&!link.host);$('o-decor').value=(gu&&link.hostDec)||me.decor;$('o-decor').disabled=gu;$('o-decnote').hidden=!gu;$('o-four').checked=!!me.four;$('o-bb').checked=!!me.inBB;$('o-cards').value=me.cards||'jb';$('o-frc').checked=!!me.frc;$('o-pause').value=String(me.pause);$('o-coach').checked=!!me.coach;if($('o-vox'))$('o-vox').checked=!!me.voxAuto;$('o-hand').checked=me.showHand!==false;$('o-snd').checked=me.sound!==false;$('o-handl').hidden=!solo;sndIcon();};syncOpts();
 $('o-decor').onchange=()=>{me.decor=$('o-decor').value;saveMe();applyLook();};
 $('o-cards').onchange=()=>{me.cards=$('o-cards').value;saveMe();applyLook();};
 $('o-frc').onchange=()=>{me.frc=$('o-frc').checked;saveMe();if(MT)mRender();else if(G)render(G);};
@@ -1323,7 +1328,7 @@ $('o-hide').onchange=()=>{me.hide=$('o-hide').checked;saveMe();applyHide();};
 $('o-hand').onchange=()=>{me.showHand=$('o-hand').checked;saveMe();render();};
 $('o-snd').onchange=()=>{me.sound=$('o-snd').checked;saveMe();sndIcon();if(me.sound)SND.play('k');};
 $('sndb').onclick=()=>{me.sound=me.sound===false;saveMe();syncOpts();if(me.sound)SND.play('k');};
-$('o-coach').onchange=()=>{me.coach=$('o-coach').checked;saveMe();render();};
+$('o-coach').onchange=()=>{me.coach=$('o-coach').checked;saveMe();render();};$('o-vox').onchange=()=>{me.voxAuto=$('o-vox').checked;saveMe();if(me.voxAuto)voxSay('Le coach vous lira ses conseils à voix haute.');else voxStop();};
 $('emos').innerHTML=['Bonne chance','Bien joué','Joli coup','GG','Chanceux…','Tu bluffes ?','Je réfléchis','Ouch !','Nice hand','Allez, tapis !','Pas mal…','Respect'].map((e,i)=>`<button type="button" data-e="${i}">${e}</button>`).join('');
 const EMO=[...$('emos').children].map(b=>b.textContent);
 $('emos').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.e;showEmo(0,i);if(link)link.emo(i);else if(bot&&Math.random()<.4)setTimeout(()=>showEmo(1,[1,3,10,11][rint(4)]),900);};
@@ -1485,6 +1490,23 @@ function renderCoach(){const el=$('coach');renderCline();if(!solo||!me.coach||!G
  else if(myTurn())parts.push('<div class="note">Le coach calcule…</div>');
  if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}"><b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre décision '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
  el.innerHTML=parts.join('');const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;renderCoach();};}
+// ---- coach vocal : la voix du téléphone lit les conseils (aucune installation, fonctionne hors connexion) ----
+const VOX_OK=typeof speechSynthesis!=='undefined'&&typeof SpeechSynthesisUtterance!=='undefined';let voxCur=null,voxV=null;
+function voxVoice(){if(!VOX_OK)return null;if(voxV)return voxV;const L=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));if(!L.length)return null;
+ const sc=v=>(/fr[-_]FR/i.test(v.lang)?4:0)+(/natural|neural|premium|enhanced|google|amélie|audrey|thomas|denise|henri/i.test(v.name)?3:0)+(v.localService?1:0);voxV=L.sort((a,b)=>sc(b)-sc(a))[0];return voxV;}
+if(VOX_OK&&speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',()=>{voxV=null;});
+const VOX_R={A:'As',K:'Roi',Q:'Dame',J:'Valet',T:'10'},VOX_S={'♠':'pique','♥':'cœur','♦':'carreau','♣':'trèfle'};
+function voxClean(t){return String(t).replace(/\b(10|[2-9TJQKA])\s?([♠♥♦♣])/g,(m,r,s)=>(VOX_R[r]||r)+' de '+VOX_S[s]).replace(/[♠♥♦♣]/g,m=>' '+VOX_S[m]+' ')
+ .replace(/(\d)\s?BB\b/g,'$1 grosses blindes').replace(/\bBB\b/g,'grosse blinde').replace(/(\d),(\d)/g,'$1 virgule $2').replace(/\s?%/g,' pour cent').replace(/≈/g,'environ ').replace(/×/g,' fois ').replace(/÷/g,' divisé par ').replace(/→/g,', ')
+ .replace(/\bvs\b/g,'contre').replace(/\b3-bet\b/gi,'3 bet').replace(/\bc-bet\b/gi,'c bet').replace(/\bAKs\b/g,'As Roi assortis').replace(/\bAKo\b/g,'As Roi dépareillés')
+ .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{FE0F}\u{200D}✓✗●○▶]/gu,' ').replace(/\s*\n+\s*/g,'. ').replace(/\s{2,}/g,' ').trim();}
+function voxStop(){if(VOX_OK)speechSynthesis.cancel();if(voxCur)voxCur.classList.remove('on');voxCur=null;}
+function voxSay(t,btn){if(!VOX_OK||!t)return;voxStop();const parts=voxClean(t).match(/[^.!?;:]+[.!?;:]?/g)||[];let k=0;if(btn){btn.classList.add('on');voxCur=btn;}
+ const next=()=>{if(k>=parts.length){if(btn&&voxCur===btn)voxStop();return;}const u=new SpeechSynthesisUtterance(parts[k++].trim());u.lang='fr-FR';const v=voxVoice();if(v)u.voice=v;u.rate=me.voxRate||1.03;u.pitch=1;u.onend=next;u.onerror=()=>{if(voxCur===btn)voxStop();};speechSynthesis.speak(u);};next();}
+function voxBtn(){return VOX_OK?'<button type="button" class="vox" aria-label="Écouter le coach" title="Écouter">🔊</button>':'';}
+function voxText(b){const box=b.closest('[data-vox]')||b.parentElement;const c=box.cloneNode(true);c.querySelectorAll('.vox,button,.ex-rule span,.note').forEach(e=>{if(e.matches('.ex-rule span'))e.textContent='À retenir : ';else e.remove();});return c.innerText;}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.vox');if(!b)return;e.preventDefault();e.stopPropagation();if(voxCur===b){voxStop();return;}voxSay(voxText(b),b);},true);
+function voxAuto(t){if(me.voxAuto&&VOX_OK)voxSay(t);}
 // ================= progression : bilan de partie, expérience, écussons =================
 const PROG_KEY='hu-prog';
 function progLoad(){try{const p=JSON.parse(localStorage.getItem(PROG_KEY));if(p&&typeof p.xp==='number')return Object.assign(progEmpty(),p);}catch(e){}return progEmpty();}
@@ -1751,7 +1773,7 @@ function coachHTML(p,short){const A=coachAdvice(p),T=id=>EXO_THEMES.find(t=>t.id
  const fr=A.fresh.length?`<p>👏 Bravo pour votre réussite au quiz « ${T(A.fresh[0]).t} » ! Maintenant, mettez-le en pratique : jouez une partie contre les robots, je vous dirai si c'est acquis.</p>`:'';
  const tips=A.gaps.map(g=>`<li><b>${T(g.th).ic} ${T(g.th).t}</b> <span>Pourquoi : ${g.whys.slice(0,2).join(' ; ')}.</span><button type="button" class="chip cch-go" data-th="${g.th}">Faire ce quiz</button>${g.th==='ouv'?'<button type="button" class="chip cch-grid">🃏 Voir ma grille</button>':''}</li>`).join('');
  const solo=A.played<30?`<p class="note">${A.played<10?'Jouez aussi une partie contre les robots (coach activé)':'Encore quelques parties contre les robots'} : votre profil de joueur et mes conseils deviendront plus précis.</p>`:'';
- return`<div class="cch"><div class="cch-h"><span aria-hidden="true">🧑‍🏫</span><b>Le mot du coach</b></div><p>${open}</p>${fr}${tips?`<p>${A.good.length?'Pour passer un cap, je vous conseille :':'Pour progresser vite, je vous conseille :'}</p><ol>${tips}</ol>`:'<p>Rien à signaler : continuez comme ça, et testez-vous contre des robots plus forts !</p>'}${short?'':solo}<p class="cch-enc">${['Chaque erreur repérée est un progrès : courage !','Les meilleurs joueurs sont passés par là. Vous êtes sur la bonne voie.','Un thème à la fois : la régularité fait la différence.'][Math.floor(Date.now()/864e5)%3]}</p></div>`;}
+ return`<div class="cch" data-vox><div class="cch-h"><span aria-hidden="true">🧑‍🏫</span><b>Le mot du coach</b>${voxBtn()}</div><p>${open}</p>${fr}${tips?`<p>${A.good.length?'Pour passer un cap, je vous conseille :':'Pour progresser vite, je vous conseille :'}</p><ol>${tips}</ol>`:'<p>Rien à signaler : continuez comme ça, et testez-vous contre des robots plus forts !</p>'}${short?'':solo}<p class="cch-enc">${['Chaque erreur repérée est un progrès : courage !','Les meilleurs joueurs sont passés par là. Vous êtes sur la bonne voie.','Un thème à la fois : la régularité fait la différence.'][Math.floor(Date.now()/864e5)%3]}</p></div>`;}
 function coachBind(el){el.querySelectorAll('.cch-go').forEach(b=>b.onclick=()=>{exoOpen();exoStart(b.dataset.th);});el.querySelectorAll('.cch-grid,.st-grid').forEach(b=>b.onclick=e=>{e.preventDefault();calcGrid(null,true);});}
 
 // ================= mode exercices =================
@@ -1863,7 +1885,7 @@ function exoSave(th,score){const p=progLoad();p.exo=p.exo||{};const e=p.exo[th]=
 let EX=null;
 function exoOpen(){let el=$('exo');if(!el){el=document.createElement('div');el.id='exo';el.setAttribute('role','dialog');el.setAttribute('aria-label','Exercices');document.body.appendChild(el);}
  el.classList.add('on');exoMenu();}
-function exoClose(){const el=$('exo');if(el)el.classList.remove('on');EX=null;progUI();}
+function exoClose(){voxStop();const el=$('exo');if(el)el.classList.remove('on');EX=null;progUI();}
 const LEXIQUE=[['BB','grosse blinde : la mise obligatoire qui sert d\'unité. « 20 BB » = 20 grosses blindes de tapis.'],['Outs','les cartes encore dans le paquet qui complètent votre main.'],['Équité / chances','votre pourcentage de chances de gagner le coup si toutes les cartes sont distribuées.'],['Cote du pot','ce que vous payez comparé à ce que vous pouvez gagner. Payer 10 pour un pot de 40 : il faut gagner au moins 20 % du temps.'],['Range (éventail)','l\'ensemble des mains qu\'un joueur peut avoir dans une situation, pas une seule main précise.'],['Top 20 %','les 20 % meilleures mains de départ sur les 169 possibles (paires hautes, As-Roi…).'],['Position','votre place par rapport au bouton. Parler en dernier (bouton) est un gros avantage.'],['VPIP','% des mains où vous mettez de l\'argent volontairement avant le flop. Norme : 18 à 28 %.'],['PFR','% des mains où vous relancez avant le flop. Norme : 14 à 22 %.'],['3-bet','relancer quelqu\'un qui a déjà relancé.'],['C-bet','miser au flop après avoir été le dernier à relancer avant le flop.'],['AF (agressivité)','nombre de mises et relances divisé par le nombre de fois où vous payez. Au-dessus de 2 : agressif.'],['WTSD / W$SD','% de mains allant jusqu\'à l\'abattage / % d\'abattages gagnés.'],['Contrôle du pot','ne pas gonfler le pot avec une main moyenne : on checke plutôt que de miser.'],['Relance de valeur','miser parce que des mains moins bonnes que la vôtre vont payer.'],['Bluff / semi-bluff','miser avec une main faible pour faire coucher / avec un tirage qui peut encore s\'améliorer.'],['Nash','stratégie de tapis « inattaquable » calculée par ordinateur, pour les petits tapis (moins de 15 BB).'],['ICM','en tournoi, la valeur de vos jetons en argent réel : perdre ses jetons coûte plus que gagner ne rapporte, donc on joue un peu plus serré.']];
 function lexHTML(){return`<details class="lex"><summary>📖 Lexique : les mots du poker expliqués</summary><dl>${LEXIQUE.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></details>`;}
 const EXO_BAL={};function exBal(k,v){const b=EXO_BAL[k]||(EXO_BAL[k]=[0,0]),i=v?1:0;if(b[i]>b[1-i]&&Math.random()<0.85)return false;b[i]++;return true;}
@@ -1872,10 +1894,10 @@ function exoMenu(){const el=$('exo'),p=progLoad(),ex=p.exo||{};EX=null;
  const weak=EXO_THEMES.filter(t=>ex[t.id]&&ex[t.id].n).sort((a,b)=>ex[a.id].ok/ex[a.id].n-ex[b.id].ok/ex[b.id].n)[0];
  el.innerHTML=`<div class="rp-card exc"><div class="rpl-h"><div><small>Entraînement ciblé</small><h2>Exercices</h2></div><button class="x" id="ex-x" aria-label="Fermer">✕</button></div>
  <p class="note">Séries de ${EXO_N} questions, avec l'explication et le principe à retenir après chaque réponse. Les situations changent à chaque fois. ●○○ = facile, ●●● = avancé.</p>
- ${coachHTML(p,1)}
+ ${typeof VOX_OK!=='undefined'&&VOX_OK?`<label class="ex-voxt">🔊 Lire les explications à voix haute<input type="checkbox" id="ex-vox"${me.voxAuto?' checked':''}></label>`:''}${coachHTML(p,1)}
  <button type="button" class="ex-th ex-mix" data-th="mix"><span class="ex-ic" aria-hidden="true">🎲</span><span class="ex-tt"><b>Mélange</b><small>${weak?`Un peu de tout, avec plus de questions sur votre point faible : ${weak.t.toLowerCase()}.`:'Un peu de tout, pour faire le tour des thèmes.'}</small></span></button>
  <div class="ex-list">${EXO_THEMES.map(card).join('')}</div><button type="button" class="ex-th" id="ex-calc"><span class="ex-ic" aria-hidden="true">🧮</span><span class="ex-tt"><b>Calculateur</b><small>Testez vos mains : chances de gagner, outs, cote du pot, mains à jouer selon la place.</small></span></button>${lexHTML()}</div>`;
- $('ex-x').onclick=exoClose;$('ex-calc').onclick=()=>calcOpen();coachBind(el);el.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>exoStart(b.dataset.th));el.scrollTop=0;}
+ $('ex-x').onclick=exoClose;{const xv=$('ex-vox');if(xv)xv.onchange=()=>{me.voxAuto=xv.checked;saveMe();if(me.voxAuto)voxSay('Le coach vous lira les explications à voix haute.');else voxStop();};}$('ex-calc').onclick=()=>calcOpen();coachBind(el);el.querySelectorAll('[data-th]').forEach(b=>b.onclick=()=>exoStart(b.dataset.th));el.scrollTop=0;}
 function exoStart(th){const p=progLoad(),ex=p.exo||{};let seq;
  if(th==='mix'){const w=EXO_THEMES.map(t=>{const e=ex[t.id];return e&&e.n?1.4-e.ok/e.n:1;});seq=[];for(let i=0;i<EXO_N;i++){let x=Math.random()*w.reduce((a,b)=>a+b,0),k=0;while(x>w[k]){x-=w[k];k++;}seq.push(EXO_THEMES[Math.min(k,EXO_THEMES.length-1)].id);}}
  else seq=Array(EXO_N).fill(th);
@@ -1891,8 +1913,9 @@ function exoAnswer(k){if(EX.ans!=null)return;const q=EX.q,ok=!!q.opts[k].ok;EX.a
  SND.play(ok?'win':'lose');const el=$('exo');
  el.querySelectorAll('.ex-o').forEach((b,j)=>{b.disabled=true;if(q.opts[j].ok)b.classList.add('ok');else if(j===k)b.classList.add('ko');});
  const last=EX.i===EXO_N-1;
- $('ex-fb').innerHTML=`<div class="ex-fb ${ok?'ok':'ko'}"><b>${ok?exPick(['Bonne réponse !','Exactement !','Bien vu !','Parfait !']):'Pas tout à fait.'}</b><p>${q.ex}</p><div class="ex-rule"><span>À retenir</span>${q.rule}</div>${q.calc?'<button type="button" class="rv-btn" id="ex-cc">🧮 Vérifier au calculateur</button>':''}</div><button class="big b-gold" id="ex-n">${last?'Voir mon résultat':'Question suivante'}</button>`;
- $('ex-n').onclick=()=>{if(last)exoEnd();else{EX.i++;exoQ();}};if($('ex-cc'))$('ex-cc').onclick=()=>calcOpen(Object.assign({focus:'none'},JSON.parse(JSON.stringify(q.calc))));$('ex-n').focus({preventScroll:true});
+ setTimeout(()=>{const f=document.querySelector('#ex-fb [data-vox] .vox');if(f&&me.voxAuto)voxSay(voxText(f),f);},60);
+ $('ex-fb').innerHTML=`<div class="ex-fb ${ok?'ok':'ko'}" data-vox>${voxBtn()}<b>${ok?exPick(['Bonne réponse !','Exactement !','Bien vu !','Parfait !']):'Pas tout à fait.'}</b><p>${q.ex}</p><div class="ex-rule"><span>À retenir</span>${q.rule}</div>${q.calc?'<button type="button" class="rv-btn" id="ex-cc">🧮 Vérifier au calculateur</button>':''}</div><button class="big b-gold" id="ex-n">${last?'Voir mon résultat':'Question suivante'}</button>`;
+ $('ex-n').onclick=()=>{voxStop();if(last)exoEnd();else{EX.i++;exoQ();}};if($('ex-cc'))$('ex-cc').onclick=()=>calcOpen(Object.assign({focus:'none'},JSON.parse(JSON.stringify(q.calc))));$('ex-n').focus({preventScroll:true});
  setTimeout(()=>{const f=$('ex-fb');if(f)f.scrollIntoView({behavior:'smooth',block:'nearest'});},60);}
 function exoEnd(){const el=$('exo'),s=EX.score,R=exoSave(EX.th==='mix'?'mix':EX.th,s),T=EXO_THEMES.find(t=>t.id===EX.th);
  const msg=s===EXO_N?'Sans faute, bravo !':s>=8?'Très bien, le principe est acquis.':s>=6?'Pas mal ! Relisez les explications des erreurs et recommencez.':'Ce thème demande encore du travail : refaites une série, les explications vont vous aider.';
@@ -2414,7 +2437,7 @@ function mStep(){mRender();const T=MT,s=T.s;if(s.phase!=='bet'||s.toAct<0)return
 const mMyTurn=()=>!!MT&&MT.s&&MT.s.phase==='bet'&&MT.s.toAct===0;
 let mCoachPol=null;
 function mHuman(a,to){if(!mMyTurn())return;const s=MT.s,Lh=mLegalFor(0);
- if((me.coach||MT.club)&&mCoachPol&&mCoachKey===s.h+'-'+s.n){const vd=verdict(mCoachPol,a,to);vd.st=s.street;coachVd=vd;sess.dec++;if(vd.lvl==='ok')sess.good++;else if(vd.lvl==='mid')sess.good+=0.5;sess.list.push({gid:MT.gid,h:s.h,st:s.street,a,x:to,vd,hole:s.hole[0].slice(),board:s.board.slice(),ai:a==='c'&&(Lh.toCall>=MT.seats[0].stack||s.dealt.some(j=>j&&s.allin[j]&&!s.folded[j]))});}
+ if((me.coach||MT.club)&&mCoachPol&&mCoachKey===s.h+'-'+s.n){const vd=verdict(mCoachPol,a,to);vd.st=s.street;coachVd=vd;if(!MT.club)try{voxAuto((vd.lvl==='ok'?'Bonne décision. ':vd.lvl==='mid'?'Défendable. ':'À améliorer. ')+String(vd.why).replace(/<[^>]+>/g,' '));}catch(e){}sess.dec++;if(vd.lvl==='ok')sess.good++;else if(vd.lvl==='mid')sess.good+=0.5;sess.list.push({gid:MT.gid,h:s.h,st:s.street,a,x:to,vd,hole:s.hole[0].slice(),board:s.board.slice(),ai:a==='c'&&(Lh.toCall>=MT.seats[0].stack||s.dealt.some(j=>j&&s.allin[j]&&!s.folded[j]))});}
  if(MT.view){clubSendAct(a,to);MT.s.toAct=-2;mRender();return;}mAct(0,a,to);}
 function mCoachCompute(){if(!(me.coach||(MT&&MT.club))||!mMyTurn())return;const s=MT.s,key=s.h+'-'+s.n;if(key===mCoachKey)return;mCoachKey=key;mCoachPol=null;hintOn=false;
  setTimeout(()=>{if(mCoachKey!==key||!mMyTurn())return;try{mCoachPol=policyM(mView(0));}catch(e){mCoachPol=null;}mRenderCoach();},20);}
@@ -2501,11 +2524,11 @@ function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coac
   if(i.eq!=null)parts.push(`<div class="note" style="margin-top:8px">Vos chances contre les mains probables ${i.n>2?'des '+(i.n-1)+' adversaires':'de l\'adversaire'} : <b style="color:var(--ink)">${pc(i.eq)}</b>${i.n>2?` <span class="note">(part équitable à ${i.n} : ${pc(1/i.n)})</span>`:''}</div><div class="meter"><i style="width:${Math.round(i.eq*100)}%"></i>${i.toCall>0?`<u style="left:${Math.round((i.need!=null?i.need:i.req)*100)}%" title="Seuil pour payer"></u>`:''}</div>`);
   if(i.push!=null)parts.push(`<div class="note">Tapis court : avec ${f1(i.eff)} BB, on fait tapis avec environ le top ${f1(i.push)} % des mains (approximation de Nash${i.icmRP?', resserrée par l\'ICM':''}).</div>`);
   else if(i.open!=null)parts.push(`<div class="note">Ouverture conseillée à cette position : top ${f1(i.open)} % des mains.</div>`);
-  if(hintOn){const b=mCoachPol.opts[0];parts.push(`<div class="vd ok"><b>Un expert jouerait : ${label(b)}</b>${b.why}${mCoachPol.opts[1]?` <span class="note">(parfois : ${label(mCoachPol.opts[1])})</span>`:''}</div>`);}
+  if(hintOn){const b=mCoachPol.opts[0];parts.push(`<div class="vd ok" data-vox>${voxBtn()}<b>Un expert jouerait : ${label(b)}</b>${b.why}${mCoachPol.opts[1]?` <span class="note">(parfois : ${label(mCoachPol.opts[1])})</span>`:''}</div>`);}
   else parts.push(`<button class="hint" id="hint">Que ferait un expert ?</button>`);
   const main=h?(s.board.length?describe(best5(h.concat(s.board)).v,best5(h.concat(s.board)).five):'top '+f1(RANKPCT[clsOf(h)])+' %'):'';
   line=[`<b>${main}</b>`];if(i.eq!=null)line.push(`chances <b>${pc(i.eq)}</b>`);if(i.toCall>0)line.push(`il faut <b>${pc(coachThr(i))}</b>`);}
- if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}"><b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre dernière décision, '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
+ if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}" data-vox>${voxBtn()}<b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre dernière décision, '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
  el.innerHTML=parts.join('');const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;mRenderCoach();};
  if(line){cl.hidden=false;cl.innerHTML=`<span>${line.join(' · ')}</span><button type="button" id="clbtn">${hintOn?'Expert : '+label(mCoachPol.opts[0]):'Conseil'}</button>`;$('clbtn').onclick=()=>{const o=mCoachPol&&mCoachPol.opts[0],sl=$('slider');if(o&&o.a==='r'&&sl&&o.to){sl.value=o.to;if(sl.oninput)sl.oninput();}if(!hintOn){hintOn=true;mRenderCoach();}else $('coach').scrollIntoView({behavior:'smooth',block:'start'});};}else cl.hidden=true;}
 function clubReport(T,again,onMenu){if(!T)return;T.reported=true;const s=T.s,x0=T.seats[0],cash=!!T.cash;
