@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160115">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160405">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -405,7 +405,10 @@ details.log ol{margin:6px 0 0;padding-left:20px;font-size:14px;color:var(--soft)
 #c0{position:relative}.lvl .lbs{background:none;border:0;padding:0;display:inline-flex;gap:4px;flex-wrap:wrap}.lvl .lbs .chip{min-height:30px;padding:3px 10px}.tmr.bank{border-color:#6fb3ff;color:#9fd0ff;min-width:34px}.tup{margin:8px 0}.tup .chip{margin-left:6px}#game.multi.elim #acts,#game.multi.elim #cline{display:none!important}.ava{position:relative}.tmr{position:absolute;z-index:7;right:-8px;top:-8px;min-width:22px;height:22px;border-radius:11px;background:#111;border:2px solid var(--gold);color:var(--gold);font:800 11px/18px Barlow;font-style:normal;text-align:center;padding:0 3px}.tmr:empty{display:none}.tmr.low{border-color:#e5484d;color:#fff;background:#e5484d}.sitout{position:absolute;z-index:7;left:50%;top:-7px;transform:translateX(-50%);background:#333;color:#ccc;font:700 9px/1 Barlow;font-style:normal;padding:2px 5px;border-radius:4px;text-transform:uppercase}.cnote{position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:60;max-width:min(92vw,460px);background:#3a1d0b;border:1px solid #f0a35b;color:#ffe2c4;border-radius:12px;padding:10px 14px;font:600 14px/1.35 Barlow;box-shadow:0 6px 20px #000a;text-align:center}.linkbtn{display:block;margin:10px auto 0;background:none;border:0;color:#9aa5ae;font:500 13px/1.3 Barlow;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px;text-align:center}.linkbtn:disabled{opacity:.4}@media (orientation:portrait){#game.multi .msg{margin-top:44px}#game.multi .ms.me .mh{bottom:-27px}}#game.multi .ms.me .mc{z-index:3}
 @media (max-width:760px),(max-height:520px){.mh{bottom:-6px;padding:2px 7px 2px 6px;gap:4px}.mh b{font-size:10.5px}.mh i{font-size:9.5px}.mh::before{width:5px;height:5px}}
 @media (orientation:landscape) and (max-height:520px){#game.multi .ms.me .mh{left:auto;right:calc(100% + 6px);bottom:3px;transform:none;flex-direction:column;align-items:flex-end;gap:0;padding:3px 7px}#game.multi .ms.me .mh::before{display:none}#game.multi .ms.me .mh i::before{content:''}#game.multi .ms.me .mh{animation:none}}
-.sndb{display:inline-grid;place-items:center;padding:0 10px}.sndb.off{opacity:.55}
+.sndb{display:inline-grid;place-items:center;padding:0 10px}.fsb{font-size:18px;line-height:1}
+.fsmsg{position:fixed;inset:0;z-index:300;display:grid;place-items:center;background:rgba(5,6,8,.86);padding:24px;text-align:center;color:var(--ink)}
+.fsmsg div{max-width:320px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 18px}.fsmsg .ph{font-size:46px;display:inline-block;animation:fsrot 1.6s ease-in-out infinite}
+.fsmsg p{margin:10px 0 14px;font-size:15px;line-height:1.4}@keyframes fsrot{0%,20%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}.sndb.off{opacity:.55}
 .tagl{margin:-4px 0 10px;font:700 clamp(16px,2.4vw,21px)/1.25 Barlow;color:var(--gold);letter-spacing:.01em}
 
 /* ---- styles de cartes ---- */
@@ -482,6 +485,7 @@ body[data-cards=ce] .cd em,.cs-ce .cd em{left:0;right:0;bottom:6%;text-align:cen
 #game.multi .mbet{position:absolute;transform:translate(-50%,-50%);font-size:13px;min-height:20px;padding:0 8px 0 3px}
 #game.multi .board .cd{width:clamp(36px,5.4vw,60px)}
 @media(max-width:760px) and (orientation:portrait){#game.multi .mseats{--mcw:24px;--mav:32px;--mhw:40px}#game.multi .ms .plate{min-width:56px;padding:1px 5px}#game.multi .ms .nk{font-size:10.5px;max-width:9ch}#game.multi .ms .st{font-size:13px}#game.multi .board .cd{width:34px}}
+@media(orientation:landscape) and (max-height:520px){#mseats .ms .mc.up{transform:translateY(-6px)}#mseats .ms.tp{margin-top:24px}}
 @media(orientation:landscape) and (max-height:520px){#game.multi .mseats{--mcw:26px;--mav:32px;--mhw:38px}#game.multi .ms .plate{min-width:56px;padding:1px 6px}#game.multi .ms .nk{font-size:10.5px}#game.multi .ms .st{font-size:13px}#game.on.multi .board .cd{width:clamp(30px,5vw,48px)}}
 @media(orientation:landscape) and (max-height:380px){#game.multi .mseats{--mcw:20px;--mav:24px;--mhw:30px}#game.multi .ms .plate{min-width:44px;padding:0 4px;margin-top:-4px}#game.multi .ms .nk{font-size:9.5px;max-width:8ch}#game.multi .ms .st{font-size:11.5px}#game.multi .ms .tag{font-size:8px;padding:2px 4px}#game.multi .mbet{font-size:11px;min-height:16px}#game.on.multi .board .cd{width:clamp(26px,4.6vw,40px)}}
 
@@ -693,7 +697,7 @@ body[data-cards=ce] .cd em,.cs-ce .cd em{left:0;right:0;bottom:6%;text-align:cen
    <label id="o-handl">Ma combinaison (solo)<input type="checkbox" id="o-hand"></label>
    <label>Cacher mes cartes (appuyer pour voir)<input type="checkbox" id="o-hide"></label>
    <label>Sons<input type="checkbox" id="o-snd"></label>
-  </div></details><button id="sndb" class="sndb" title="Sons" aria-label="Couper ou remettre le son"></button><button id="quit">Quitter</button></div></div></div>
+  </div></details><button id="fsb" class="sndb fsb" type="button" title="Plein écran" aria-label="Plein écran à l'horizontale">⛶</button><button id="sndb" class="sndb" title="Sons" aria-label="Couper ou remettre le son"></button><button id="quit">Quitter</button></div></div></div>
  <div class="tbl"><button class="peekb" id="peekb" type="button" aria-label="Maintenir appuyé pour voir mes cartes">👁<span>Voir</span></button><div class="felt">
   <div class="seat" id="s1"><div class="cards" id="c1"></div><div class="pod" id="p1"><div class="ava"></div><div class="plate"><span class="nk"></span><span class="st"></span></div><div class="bub"></div></div></div>
   <div class="betph"><div class="bet" id="b1" hidden></div></div>
@@ -1536,6 +1540,18 @@ function renderCoach(){const el=$('coach');renderCline();if(!solo||!me.coach||!G
  else if(myTurn())parts.push('<div class="note">Le coach calcule…</div>');
  if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}"><b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre décision '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
  el.innerHTML=parts.join('');const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;renderCoach();};}
+
+// ---- plein écran à l'horizontale ----
+function fsOn(){return!!(document.fullscreenElement||document.webkitFullscreenElement);}
+function fsMsg(t){const d=document.createElement('div');d.className='fsmsg';d.innerHTML=`<div><span class="ph">📱</span><p>${t}</p><button class="big b-gold" type="button">OK</button></div>`;d.onclick=()=>d.remove();document.body.appendChild(d);}
+async function fsToggle(){const de=document.documentElement;
+ if(fsOn()){try{screen.orientation&&screen.orientation.unlock&&screen.orientation.unlock();}catch(e){}try{await(document.exitFullscreen||document.webkitExitFullscreen).call(document);}catch(e){}return;}
+ const rq=de.requestFullscreen||de.webkitRequestFullscreen;let ok=false;
+ if(rq){try{await rq.call(de,{navigationUI:'hide'});ok=fsOn();}catch(e){}}
+ let locked=false;if(ok&&screen.orientation&&screen.orientation.lock){try{await screen.orientation.lock('landscape');locked=true;}catch(e){}}
+ if(!ok)fsMsg(/iphone|ipod/i.test(navigator.userAgent)?'Sur iPhone, le plein écran passe par l\'appli installée (bouton « Installer » sur l\'accueil). <b>Tournez ensuite votre téléphone à l\'horizontale</b> : la table s\'adapte toute seule.':'Le plein écran n\'est pas autorisé ici. Ouvrez le jeu dans le navigateur ou dans l\'appli installée, puis réessayez. <b>Tournez votre téléphone à l\'horizontale</b> : la table s\'adapte toute seule.');
+ else if(!locked&&innerHeight>innerWidth)fsMsg('<b>Tournez votre téléphone à l\'horizontale</b> pour la meilleure vue de la table.');}
+{const fb=document.getElementById('fsb');if(fb){fb.onclick=fsToggle;const up=()=>{fb.textContent=fsOn()?'✕':'⛶';fb.title=fsOn()?'Quitter le plein écran':'Plein écran';};document.addEventListener('fullscreenchange',up);document.addEventListener('webkitfullscreenchange',up);}}
 // ---- coach vocal : la voix du téléphone lit les conseils (aucune installation, fonctionne hors connexion) ----
 const VOX_OK=typeof speechSynthesis!=='undefined'&&typeof SpeechSynthesisUtterance!=='undefined';let voxCur=null,voxV=null;
 function voxVoice(){if(!VOX_OK)return null;if(voxV)return voxV;const L=speechSynthesis.getVoices().filter(v=>/^fr/i.test(v.lang));if(!L.length)return null;
@@ -2517,7 +2533,7 @@ function mRender(){const T=MT;if(!T||!$('game').classList.contains('on'))return;
   const turn=s.phase==='bet'&&s.toAct===j;
   const pill=j===0&&s.hole[0]&&!s.folded[0]&&!x.out&&me.showHand!==false?handPill(s.hole[0],s.board,s.h):'';
   const dd=dealt&&cards&&!x.out?an('d'+s.h+'-'+j,((j-s.btn-1+2*N)%N)*70,450):null;
-  html+=`<div class="ms${j===0?' me':''}${fold?' fold':''}${x.out?' out':''}" data-j="${j}" style="left:${px}%;top:${py}%"><div class="mc${dd!=null?' dl':''}${showC&&j!==0?' up':''}" style="${dd!=null?off(50,48,px,py)+';animation-delay:'+dd+'ms':''}">${cards}${pill}</div><div class="pod${turn?' turn':''}${win?' win':''}"><div class="ava">${turn&&T.club&&!x.bot&&s.turnAt?`<i class="tmr" data-t="${s.turnAt}" data-l="${(T.rules&&T.rules.tm)||60}" data-b="${x.tb==null?MTB:x.tb}"></i>`:''}${T.cash&&T.club&&x.away&&x.rem&&!x.out?'<i class="sitout">absent</i>':''}${FACES.svg(x.av)}${x.sk?`<b class="lvb lv-${x.sk}" title="${SKN[x.sk]}">${SKS[x.sk]}</b>`:''}</div><div class="plate"><span class="nk"></span><span class="st">${x.out?(x.place?x.place+'e':'—'):s.allin[j]&&s.phase!=='done'?'TAPIS':mAmt(x.stack,s.bb)}</span></div>${tag?`<div class="tag">${tag}</div>`:''}${s.btn===j?'<div class="dealer" title="Bouton">D</div>':''}</div></div>`;
+  html+=`<div class="ms${j===0?' me':''}${py<14?' tp':''}${fold?' fold':''}${x.out?' out':''}" data-j="${j}" style="left:${px}%;top:${py}%"><div class="mc${dd!=null?' dl':''}${showC&&j!==0?' up':''}" style="${dd!=null?off(50,48,px,py)+';animation-delay:'+dd+'ms':''}">${cards}${pill}</div><div class="pod${turn?' turn':''}${win?' win':''}"><div class="ava">${turn&&T.club&&!x.bot&&s.turnAt?`<i class="tmr" data-t="${s.turnAt}" data-l="${(T.rules&&T.rules.tm)||60}" data-b="${x.tb==null?MTB:x.tb}"></i>`:''}${T.cash&&T.club&&x.away&&x.rem&&!x.out?'<i class="sitout">absent</i>':''}${FACES.svg(x.av)}${x.sk?`<b class="lvb lv-${x.sk}" title="${SKN[x.sk]}">${SKS[x.sk]}</b>`:''}</div><div class="plate"><span class="nk"></span><span class="st">${x.out?(x.place?x.place+'e':'—'):s.allin[j]&&s.phase!=='done'?'TAPIS':mAmt(x.stack,s.bb)}</span></div>${tag?`<div class="tag">${tag}</div>`:''}${s.btn===j?'<div class="dealer" title="Bouton">D</div>':''}</div></div>`;
   if(s.bet[j]>0&&s.phase!=='done'){const[bx,by]=mSeatXY(j,N,0.6),ba=an('c'+s.h+'-'+s.street+'-'+j+'-'+s.bet[j],0,380);html+=`<div class="bet mbet${ba!=null?' cin':''}" style="left:${bx}%;top:${by}%;${ba!=null?off(px,py,bx,by)+';animation-delay:'+ba+'ms':''}"><span class="stackc"><i></i><i></i><i></i></span>${fmt(s.bet[j])}</div>`;}}
  if(s.phase==='done'){const ws=[...new Set(s.res.pots.flatMap(p=>p.win))];for(const w of ws){const[wx,wy]=mSeatXY(w,N,1),pa=an('w'+s.h+'-'+w,350,750);if(pa!=null)html+=`<div class="potfly" style="left:${wx}%;top:${wy}%;${off(50,36,wx,wy)};animation-delay:${pa}ms"><span class="stackc"><i></i><i></i><i></i></span></div>`;}}
  $('game').classList.toggle('elim',!!(T.seats[0].out&&!T.over));const ms=$('mseats');ms.innerHTML=html;if(T.club&&typeof clTick==='function')clTick();[...ms.querySelectorAll('.ms .nk')].forEach((el,j)=>el.textContent=T.seats[j].name);
