@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160616">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207160911">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -2505,7 +2505,7 @@ function mView(i){const T=MT,s=T.s,L=mLegalFor(i),boards={1:s.board.slice(0,3),2
   log:s.log,k:Math.max(0,s.need.size-1),lvl,limpers:s.street===0&&lvl===0?pre.filter(e=>e.a==='c'&&e.p!==i).length:0,raiser,callers,opps,n:live.length+1,eff,
   hu:s.dealt.length===2,isBB:i===s.bbS,sbAmt:i===s.sbS?s.sb:0,pos:s.pos[i],late,inPos:late,ip,simple:false,heroSeat:0,pfAggr:lastR&&lastR.p===i,firstBet:lvl===0,
   bubble:!T.cash&&al>paid&&al<=paid+1,seat:i,con:s.contrib[i],icm:!T.cash&&paid>1&&al>1&&!(T.club&&typeof clRbOpen==='function'&&T.rules&&T.rules.rb!==0&&clRbOpen(T,Math.floor(T.h/(T.speed||me.speed))))?(()=>{const A=mAlive();return{seats:A,tot:A.map(j=>T.seats[j].stack+s.contrib[j]),con:A.map(j=>s.contrib[j]),pay:T.f.paid.map(x=>x/100)};})():null,stats:i===0||(T.seats[i].sk!=='exp'&&T.seats[i].sk!=='pro')?null:{foldRate:mStats.faced>=6?mStats.folds/mStats.faced:0.45}};}
-function mStep(){mRender();const T=MT,s=T.s;if(s.phase!=='bet'||s.toAct<0)return;clearTimeout(mBotT);/* ne pas annuler le déroulé d'un tapis */const i=s.toAct;if(!T.seats[i].bot){if(T.club&&(T.seats[i].rem||(i===0&&T.club.host))){const x=T.seats[i];if(x.tb==null)x.tb=MTB;mBotT=setTimeout(()=>{if(MT===T&&T.s===s&&s.toAct===i&&s.phase==='bet'){const L=mLegalFor(i);mAct(i,L.toCall?'f':'k');}},x.away?800:(((T.rules&&T.rules.tm)||60)+x.tb)*1000+1500);}return;}
+function mStep(){mRender();const T=MT,s=T&&T.s;if(!s||s.phase!=='bet'||s.toAct<0)return;clearTimeout(mBotT);/* ne pas annuler le déroulé d'un tapis */const i=s.toAct;if(!T.seats[i].bot){if(T.club&&(T.seats[i].rem||(i===0&&T.club.host))){const x=T.seats[i];if(x.tb==null)x.tb=MTB;mBotT=setTimeout(()=>{if(MT===T&&T.s===s&&s.toAct===i&&s.phase==='bet'){const L=mLegalFor(i);mAct(i,L.toCall?'f':'k');}},x.away?800:(((T.rules&&T.rules.tm)||60)+x.tb)*1000+1500);}return;}
  const fast=s.folded[0]||T.seats[0].out;mBotT=setTimeout(()=>{if(MT!==T||T.s!==s||s.toAct!==i||s.phase!=='bet')return;
   let o;try{const v=mView(i);v.simple=T.seats[i].sk==='reg'||T.seats[i].sk==='old';v.pro=T.seats[i].sk==='pro';o=skillPick(T.seats[i].sk||'exp',()=>policyM(v),()=>novicePol(mNovCtx(v)));}catch(e){window.__merr=(window.__merr||0)+1;window.__merrMsg=e.message+' '+(e.stack||'').split('\n')[1];o={a:'k'};}mAct(i,o.a,o.to);},window.__mfast?1:fast?260+Math.random()*200:650+Math.random()*750);}
 // ---------- côté joueur ----------
