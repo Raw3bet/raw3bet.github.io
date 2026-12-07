@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207154856">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207155336">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -94,6 +94,22 @@ h1 .r3{color:#e0262b;text-shadow:0 0 18px rgba(224,38,43,.35)}h1 small{display:b
 .hubt .hx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.hubt b{font:700 18px/1.1 'Barlow Condensed',sans-serif;letter-spacing:.01em}.hubt small{font-size:13px;line-height:1.3;color:var(--soft)}
 .hc{color:var(--ac,var(--gold));font-size:26px;line-height:1;opacity:.8}
 .h-amis{--ac:#e8c15a}.h-solo{--ac:#2fbf7a}.h-quiz{--ac:#4aa3ff}.h-prog{--ac:#b07cff}.h-calc{--ac:#3cc8b4}
+#ctab{position:fixed;inset:0;z-index:75;display:none;background:radial-gradient(120% 80% at 50% 0%,#1a222b,#0b0d10);overflow:auto}#ctab.on{display:block}
+.ctw{max-width:560px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 14px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;min-height:100%}
+.cth{display:flex;align-items:flex-start;gap:10px}.cth>div{flex:1}.cth small{color:var(--soft);font-size:13px}.cth h2{margin:2px 0 0;font:800 26px/1.1 'Barlow Condensed',sans-serif}
+.ctf{position:relative;width:min(100%,62vh);aspect-ratio:.78;margin:14px auto 10px;border-radius:46%/38%;background:radial-gradient(ellipse at 50% 40%,#22835a,#0f4a30 70%,#0a3322);border:7px solid #3a2a12;box-shadow:0 0 0 3px #e8c15a66,inset 0 0 40px rgba(0,0,0,.45),0 18px 40px rgba(0,0,0,.5)}
+.cts{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;width:74px;text-align:center;background:none;border:0;color:inherit;font:inherit;padding:0}
+.cts .cav{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;overflow:hidden;background:#0b0d10;box-shadow:0 0 0 2px #e8c15a,0 6px 14px rgba(0,0,0,.45);font-size:26px}.cts .cav svg{width:100%;height:100%}
+.cts b{font-size:12.5px;line-height:1.1;max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(0,0,0,.55);padding:2px 6px;border-radius:8px}.cts small{font-size:11px;color:#f0d98a}
+.cts.me .cav{box-shadow:0 0 0 3px #5fcf8a,0 6px 14px rgba(0,0,0,.45)}
+.cts.free{cursor:pointer;opacity:.75}.cts.free .cav{background:rgba(0,0,0,.22);box-shadow:none;border:2px dashed rgba(255,255,255,.45);color:#fff;font-size:24px;font-weight:300}.cts.free:hover,.cts.free:focus-visible{opacity:1}
+.ctc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58%;text-align:center;display:flex;flex-direction:column;gap:6px}.ctc b{font:800 21px/1.15 'Barlow Condensed',sans-serif;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.5)}.ctc small{font-size:12.5px;color:#d6efe1;line-height:1.3}
+.ctb{display:flex;flex-direction:column;gap:10px;align-items:stretch;margin-top:auto}.ctr{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.ctr .chip{min-height:44px}.ctb .linkbtn{align-self:center}.ctn{text-align:center;font-size:12.5px;margin:0}
+#mytbl{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;width:min(94vw,520px);display:flex;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:16px;background:linear-gradient(160deg,#1d3a2b,#12241b);border:1px solid #5fcf8a77;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#mytbl[hidden]{display:none}#mytbl .mtx{flex:1;min-width:0;display:flex;flex-direction:column}#mytbl .mtx b{font-size:15px}#mytbl .mtx small{font-size:12.5px;color:#cfe8da;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mtd{width:11px;height:11px;border-radius:50%;background:#f0c45c;flex:none;animation:voxp 1.6s infinite}.mtd.ok{background:#5fcf8a}
+body:has(#game.on) #mytbl{display:none}.opr.mine{border:1px solid #5fcf8a88;background:rgba(95,207,138,.08);border-radius:14px}
+
 .vox{float:right;margin:-2px -2px 4px 8px;width:38px;height:38px;min-height:38px;border-radius:50%;border:1px solid rgba(240,196,92,.55);background:rgba(240,196,92,.12);color:inherit;font-size:17px;display:inline-grid;place-items:center;cursor:pointer;padding:0;flex:none}
 .vox:hover,.vox:focus-visible{background:rgba(240,196,92,.25)}.vox.on{background:var(--gold);border-color:var(--gold);animation:voxp 1s ease-in-out infinite}
 @keyframes voxp{0%,100%{box-shadow:0 0 0 0 rgba(240,196,92,.6)}50%{box-shadow:0 0 0 7px rgba(240,196,92,0)}}
@@ -1287,17 +1303,17 @@ $('bot').onclick=()=>{if(MF[me.fmt||'hu']){mStart(me.fmt||'hu');return;}if(MT)mS
 // ---- partager l'appli à un ami ----
 const SHARE_URL=/github\.io$/.test(location.hostname)?location.origin+location.pathname.replace(/index\.html$/,''):'https://raw3bet.github.io/';
 const SHARE_TXT="Viens jouer au poker avec moi sur 3Bet-poker 🃏♠️ Gratuit, en jetons fictifs, entre amis ou contre des robots, avec un coach pour progresser.";
-function shareOpen(){let el=$('share');if(!el){el=document.createElement('div');el.id='share';el.setAttribute('role','dialog');el.setAttribute('aria-label','Partager l\'appli');document.body.appendChild(el);}
- const u=encodeURIComponent(SHARE_URL),t=encodeURIComponent(SHARE_TXT),tu=encodeURIComponent(SHARE_TXT+' '+SHARE_URL),sub=encodeURIComponent('Une partie de poker ?');
+function shareOpen(url0,txt0){const SU=typeof url0==='string'?url0:SHARE_URL,ST=typeof txt0==='string'?txt0:SHARE_TXT;let el=$('share');if(!el){el=document.createElement('div');el.id='share';el.setAttribute('role','dialog');el.setAttribute('aria-label','Partager l\'appli');document.body.appendChild(el);}
+ const u=encodeURIComponent(SU),t=encodeURIComponent(ST),tu=encodeURIComponent(ST+' '+SU),sub=encodeURIComponent('Une partie de poker ?');
  const O=[['WhatsApp','#25d366','💬',`https://wa.me/?text=${tu}`],['SMS','#34a853','✉️',`sms:?&body=${tu}`],['E-mail','#4a8cff','📧',`mailto:?subject=${sub}&body=${tu}`],['Messenger','#0084ff','⚡',`fb-messenger://share/?link=${u}`],['Telegram','#29a9eb','✈️',`https://t.me/share/url?url=${u}&text=${t}`],['Facebook','#1877f2','f',`https://www.facebook.com/sharer/sharer.php?u=${u}`],['X','#111','𝕏',`https://twitter.com/intent/tweet?text=${t}&url=${u}`]];
  const nat=!!navigator.share;
  el.innerHTML=`<div class="shc"><div class="shg"></div><div class="shh"><img src="${(document.querySelector('link[rel=apple-touch-icon]')||document.querySelector('link[rel=icon]')||{}).href||''}" alt="" onerror="this.remove()"><div><b>Partager 3Bet-poker</b><small>Invitez vos amis à vous rejoindre</small></div><button class="x" id="sh-x" aria-label="Fermer">✕</button></div>
  <div class="shl">${O.map(o=>`<a class="sho" href="${o[3]}" target="_blank" rel="noopener"><i style="background:${o[1]}">${o[2]}</i>${o[0]}</a>`).join('')}<button class="sho" id="sh-more" type="button"><i style="background:#5b6470">${nat?'⋯':'🔗'}</i>${nat?'Autres…':'Copier'}</button></div>
- <div class="shk"><span>${SHARE_URL.replace(/^https?:\/\//,'')}</span><button type="button" id="sh-copy">Copier le lien</button></div>
+ <div class="shk"><span>${SU.replace(/^https?:\/\//,'')}</span><button type="button" id="sh-copy">Copier le lien</button></div>
  <p class="shn">Pour jouer ensemble : créez une partie dans « Jouer avec des amis » puis envoyez le code de la table.</p></div>`;
  el.classList.add('on');const close=()=>el.classList.remove('on');$('sh-x').onclick=close;el.onclick=e=>{if(e.target===el)close();};
- const copy=async b=>{try{await navigator.clipboard.writeText(SHARE_URL);}catch(e){const i=document.createElement('textarea');i.value=SHARE_URL;document.body.appendChild(i);i.select();try{document.execCommand('copy');}catch(_){}i.remove();}const o=b.innerHTML;b.textContent='✓ Copié';setTimeout(()=>b.innerHTML=o,1600);};
- $('sh-copy').onclick=e=>copy(e.currentTarget);$('sh-more').onclick=async e=>{if(nat){try{await navigator.share({title:'3Bet-poker',text:SHARE_TXT,url:SHARE_URL});}catch(_){}}else copy($('sh-copy'));};}
+ const copy=async b=>{try{await navigator.clipboard.writeText(SU);}catch(e){const i=document.createElement('textarea');i.value=SU;document.body.appendChild(i);i.select();try{document.execCommand('copy');}catch(_){}i.remove();}const o=b.innerHTML;b.textContent='✓ Copié';setTimeout(()=>b.innerHTML=o,1600);};
+ $('sh-copy').onclick=e=>copy(e.currentTarget);$('sh-more').onclick=async e=>{if(nat){try{await navigator.share({title:'3Bet-poker',text:ST,url:SU});}catch(_){}}else copy($('sh-copy'));};}
 // bilan quand on quitte une partie solo en cours (cash game ou tournoi abandonné)
 function quitReport(){if(MT&&MT.club&&!MT.reported&&MT.s&&MT.s.h>=3){if(CL&&CL.host&&!MT.over&&!confirm('Quitter la partie ? Elle sera terminée pour tous les joueurs.'))return true;MT.qok=true;clubReport(MT,false,()=>$('quit').click());return true;}
  if(!solo||!me.coach)return false;
@@ -2580,7 +2596,7 @@ async function clDec(pk,e){if(!e)return null;if(e.plain)return e.plain;const key
 async function clubEnter(code,isHost){if(link){link.close();link=null;}if(MT)mStop();if(CL)clubLeave(true);mForget();solo=false;G=null;bot=null;
  CL={code,host:isHost,trust:(()=>{try{return JSON.parse(sessionStorage.getItem('hu-trust-'+code)||'null');}catch(e){return null;}})(),ep:0,peers:[],aes:new Map(),keys:await clKeys(),snapV:0,last:null,pend:null,ban:new Set(),rcSeen:new Set(),rcFail:new Set(),retired:new Set(),rj:!isHost&&(()=>{try{const st=JSON.parse(localStorage.getItem('hu-sec-'+code)||'null');return!!(st&&Date.now()-st.t<12*3600e3);}catch(e){return false;}})(),rc:null,open:!!me.clubOpen,bots:CL&&CL.bots!=null?CL.bots:0,started:false,showOver:false};
  const room=await getRoom();if(!room){const w=$('netwarn');w.hidden=false;w.textContent="Pas de connexion au serveur de jeu. Vérifiez votre connexion internet puis réessayez.";CL=null;return;}
- const C=CL;C.t0=Date.now();try{C.r=await room.join('c-'+code);}catch(e){C.err=(e&&e.code)||'x';CL=C;clubWaitUI();return;}
+ const C=CL;C.t0=Date.now();C.tabOn=true;try{C.r=await room.join('c-'+code);}catch(e){C.err=(e&&e.code)||'x';CL=C;clubWaitUI();return;}
  C.r.on('s',m=>{if(!m.sameTab&&!C.host&&CL===C)clubSnap(m.data,m.peer);});
  C.r.on('a',m=>{if(!m.sameTab&&C.host&&CL===C)clubAct(m.data);});
  C.r.on('mp',m=>{if(!m.sameTab&&CL===C)clMpIn(m.data);});
@@ -2634,7 +2650,7 @@ function clWatch(){const C=CL,T=MT;if(!C||!C.host||!T||!T.club||T.over)return;co
 function clTick(){for(const e of document.querySelectorAll('#mseats .tmr')){const el=(Date.now()-+e.dataset.t)/1000,L=+e.dataset.l,B=+(e.dataset.b||0);let r=Math.ceil(L-el),bank=false;if(r<=0&&B>0){r=Math.ceil(L+B-el);bank=true;}r=Math.max(0,r);
  e.textContent=bank?'⏳'+r:r;e.title=bank?'Réserve de temps':'Temps pour jouer';e.classList.toggle('low',!bank&&r<=10||bank&&r<=10);e.classList.toggle('bank',bank);}}
 function clubPres(){if(!CL||!CL.r)return;CL.r.presence({app:'club1',host:CL.host,cid:clCid,nick:me.nick||'Joueur',av:me.av,pk:CL.keys?CL.keys.pk:null,spk:CL.keys?CL.keys.spk:null,mp:CL.keys&&CL.keys.sk&&window.BigInt?1:undefined,rj:CL.rj?1:undefined,rc:CL.rc||undefined,started:CL.started,ep:CL.host?CL.ep||0:0,sep:CL.host?undefined:CL.sep||0,ban:CL.host?[...CL.ban]:undefined,sit:CL.host?undefined:1}).catch(e=>{if(e&&e.code==='not_permitted'){CL.err='not_permitted';netProblem();if(!CL.host)clubWaitUI();}});}
-function clubLeave(silent){const C=CL;if(!C)return;clearInterval(C.iv);C.pic&&C.pic.stop();setTimeout(lobbySoon,0);try{C.r&&C.r.leave&&C.r.leave();}catch(e){}CL=null;clHostNote();if(!silent)$('cwait').hidden=true;}
+function clubLeave(silent){const C=CL;if(!C)return;setTimeout(()=>{try{ctabUI();}catch(e){}},0);clearInterval(C.iv);C.pic&&C.pic.stop();setTimeout(lobbySoon,0);try{C.r&&C.r.leave&&C.r.leave();}catch(e){}CL=null;clHostNote();if(!silent)$('cwait').hidden=true;}
 const clHuman=()=>{const C=CL,list=[{cid:clCid,nick:me.nick||'Joueur',av:me.av,pk:C.keys?C.keys.pk:null,spk:C.keys?C.keys.spk:null,me:1}];const seen=new Set([clCid]);
  for(const p of C.peers){const pr=p.presence;if(pr.host||!pr.cid||seen.has(pr.cid)||(C.ban&&C.ban.has(pr.cid)))continue;seen.add(pr.cid);let nk=String(pr.nick||'Joueur').slice(0,16);for(let q=2;list.some(o=>o.nick===nk);q++)nk=String(pr.nick||'Joueur').slice(0,13)+' '+q;list.push({cid:pr.cid,nick:nk,av:avOk(pr.av)?pr.av:'a0',pk:pr.pk,spk:pr.spk,peer:p.peer});}return list;};
 function clubPeers(){const C=CL;if(!C)return;clRejoin();
@@ -2678,11 +2694,47 @@ function clubWaitUI(){const C=CL,w=$('cwait');if(!C||!w)return;w.hidden=false;$(
   ch('crbl',[[2,'2 niveaux'],[4,'4 niveaux'],[6,'6 niveaux']],()=>R.rbLv,v=>setR('rbLv',v));
   ch('cao',[[true,'Oui'],[false,'Non']],()=>R.ao,v=>setR('ao',v));
   $('ccopy').onclick=()=>{try{navigator.clipboard.writeText(url).then(()=>{$('ccopy').textContent='Copié !';},()=>$('clink').select());}catch(e){$('clink').select();}};
-  $('cstart').onclick=()=>clubNewGame();}
+  $('cstart').onclick=()=>clubNewGame();w.insertAdjacentHTML('afterbegin','<button type="button" class="big b-gold" id="cseat" style="margin-bottom:10px">🪑 Voir ma table</button>');$('cseat').onclick=()=>{C.tabOn=true;ctabUI();};ctabUI();}
  else{if(C.watch){clubWatchNote(C.watch);return;}const late=Date.now()-(C.t0||0)>8000;const st=C.err==='not_permitted'?'<b>Accès en lecture seule.</b> Votre compte peut voir cette page mais pas jouer en ligne. Le créateur doit vous inviter par e-mail avec le droit « Éditeur » (menu Partager), puis rouvrez le lien.':C.err?'<b>Impossible de se connecter à la table.</b> Vérifiez votre connexion internet, puis rouvrez le lien.':C.hostHere?'✅ Connecté à la table. En attente du lancement de la partie par son créateur…':late?'<b>Le créateur de la table n\'est pas sur la page.</b> Il doit garder la page du poker ouverte, écran allumé, sur l\'écran « Envoyez le lien à vos amis ». Dès qu\'il revient, vous êtes connecté automatiquement.':'Connexion à la table…';
+  C.stTxt=st;setTimeout(ctabUI,0);
   w.innerHTML=`<p class="note">${st}</p><div class="cpl">${clHuman().length?'':''}</div><p class="note">Le créateur de la table distribue les cartes depuis son appareil ; vos cartes vous arrivent chiffrées.</p>`;}}
+
+// ---- la table d'attente : on est assis tout de suite, les amis apparaissent à leur place ----
+const ctEsc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function ctUrl(){const C=CL;return(BASE.startsWith('http')?BASE:location.href.split('#')[0])+'#c-'+C.code;}
+function ctPlayers(){const C=CL;if(!C)return[];const H=clHuman().map(h=>({nick:h.nick,av:h.av,me:!!h.me}));
+ if(C.host){for(let k=0;k<C.bots&&H.length<10;k++)H.push({nick:'Robot',bot:1});return H;}
+ const hp=C.peers.find(p=>p.presence&&p.presence.host);if(hp)H.splice(1,0,{nick:String(hp.presence.nick||'Hôte').slice(0,16),av:avOk(hp.presence.av)?hp.presence.av:'a0',host:1});return H;}
+function ctStarted(){return!!(MT&&MT.club)||$('game').classList.contains('on');}
+function ctabUI(){const C=CL;let el=$('ctab');const bar=$('mytbl');
+ if(!C||ctStarted()||C.watch){if(el)el.classList.remove('on');if(bar)bar.hidden=true;return;}
+ const P=ctPlayers(),n=P.length,hum=P.filter(p=>!p.bot).length,hostNm=C.host?'':(P.find(p=>p.host)||{}).nick;
+ const okConn=C.host||P.some(p=>p.host);
+ const stat=C.host?(n>=2?`${n} joueurs à la table · prêt à lancer`:'En attente de joueurs…'):(C.err||!okConn?(C.stTxt||'Connexion à la table…'):`En attente que ${hostNm||'le créateur'} lance la partie`);
+ // bandeau « Ma table » partout dans l'appli
+ if(!bar){const b=document.createElement('div');b.id='mytbl';b.setAttribute('role','status');document.body.appendChild(b);}
+ const B=$('mytbl');B.hidden=!!C.tabOn;B.innerHTML=`<span class="mtd ${okConn?'ok':''}"></span><span class="mtx"><b>${C.host?'Votre table':'Table'} ${C.code}</b><small>${stat.replace(/<[^>]+>/g,'')}</small></span><button type="button" class="chip rsm" id="mt-go">Voir la table</button>`;
+ $('mt-go').onclick=()=>{C.tabOn=true;ctabUI();};
+ if(!C.tabOn){if(el)el.classList.remove('on');return;}
+ if(!el){el=document.createElement('div');el.id='ctab';el.setAttribute('role','dialog');el.setAttribute('aria-label','Votre table');document.body.appendChild(el);}
+ const S=10,pos=k=>{const a=Math.PI/2+2*Math.PI*k/S;return[50+44*Math.cos(a),50+43*Math.sin(a)];};
+ const seats=[];for(let k=0;k<S;k++){const p=P[k],[x,y]=pos(k);seats.push(p?`<div class="cts${p.me?' me':''}" style="left:${x}%;top:${y}%"><span class="cav">${p.bot?'🤖':FACES.svg(p.av)}</span><b>${ctEsc(p.nick)}</b>${p.me?'<small>vous</small>':p.host?'<small>hôte</small>':''}</div>`:`<button type="button" class="cts free" style="left:${x}%;top:${y}%"><span class="cav">+</span><small>Inviter</small></button>`);}
+ el.innerHTML=`<div class="ctw"><div class="cth"><div><small>${C.open?'🌍 Table ouverte à tous':'🔒 Table privée'} · code <b>${C.code}</b></small><h2>${C.host?'Votre table':'Table de '+ctEsc(hostNm||'votre ami')}</h2></div><button class="x" id="ct-x" aria-label="Réduire">✕</button></div>
+ <div class="ctf">${seats.join('')}<div class="ctc"><b>${stat}</b><small>${C.host?(n>=2?'Lancez quand vous voulez : ceux qui arrivent après s\'assoient à la main suivante (cash game).':'Invitez vos amis, ou ajoutez un robot pour jouer en attendant.'):'Vos cartes arriveront chiffrées : vous seul les verrez.'}</small></div></div>
+ <div class="ctb">${C.host?`<button type="button" class="big b-gold" id="ct-go" ${n>=2?'':'disabled'}>${n>=2?'▶ Lancer la partie ('+n+' joueurs)':'En attente d\'un 2ᵉ joueur…'}</button>
+  <div class="ctr"><button type="button" class="chip" id="ct-inv">📤 Inviter</button><button type="button" class="chip" id="ct-bot" ${n>=10?'disabled':''}>🤖 + Robot</button>${C.bots?'<button type="button" class="chip" id="ct-botm">🤖 − Robot</button>':''}<button type="button" class="chip" id="ct-set">⚙ Réglages</button></div>`
+  :`<div class="ctr"><button type="button" class="chip" id="ct-inv">📤 Inviter un ami</button></div>`}
+  <button type="button" class="linkbtn" id="ct-q">${C.host?'Fermer la table':'Quitter la table'}</button>
+  <p class="note ctn">${C.host?'Gardez l\'appli ouverte : c\'est votre téléphone qui distribue les cartes. Vous pouvez aller ailleurs dans l\'appli, le bandeau « Votre table » vous ramène ici.':'Vous pouvez aller ailleurs dans l\'appli : le bandeau en bas vous ramène à la table.'}</p></div>`;
+ el.classList.add('on');
+ $('ct-x').onclick=()=>{C.tabOn=false;ctabUI();};
+ const inv=()=>shareOpen(ctUrl(),`Viens jouer au poker avec moi sur 3Bet-poker 🃏 Ma table t'attend (code ${C.code}) :`);
+ $('ct-inv').onclick=inv;el.querySelectorAll('.cts.free').forEach(b=>b.onclick=inv);
+ $('ct-q').onclick=()=>{if(!confirm(C.host?'Fermer votre table ? Les joueurs assis seront renvoyés.':'Quitter cette table ?'))return;if(C.host)clForget(C.code);else try{localStorage.removeItem('hu-clast');}catch(e){}clubLeave();try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}const w=$('cwait');if(w)w.hidden=true;ctabUI();if(typeof openUI==='function')openUI();};
+ if(C.host){$('ct-go').onclick=()=>{C.tabOn=false;clubNewGame();};$('ct-bot').onclick=()=>{if(clHuman().length+C.bots<10){C.bots++;clubWaitUI();}};if($('ct-botm'))$('ct-botm').onclick=()=>{C.bots=Math.max(0,C.bots-1);clubWaitUI();};
+  $('ct-set').onclick=()=>{C.tabOn=false;ctabUI();showView('ch-amis');setTimeout(()=>{const w=$('cwait');if(w)w.scrollIntoView({block:'start',behavior:'smooth'});},200);};}}
 // ---- partie (côté créateur) ----
-function clubNewGame(){const C=CL;if(!C||!C.host)return;needNick();const H=clHuman(),N=Math.min(10,H.length+C.bots);if(N<2)return;
+function clubNewGame(){const C=CL;if(!C||!C.host)return;setTimeout(()=>{try{ctabUI();}catch(e){}},50);needNick();const H=clHuman(),N=Math.min(10,H.length+C.bots);if(N<2)return;
  const cash=me.mode==='c',bl=cash?me.bl:MLV[0],st=cash?bl[1]*100:me.stack;
  const ids=FACES.ids.filter(x=>!H.some(h=>h.av===x));const sks=mSkills(N-H.length);
  const seats=H.map(h=>({name:h.nick,av:h.av,bot:false,rem:h.me?null:h.cid,pk:h.pk,spk:h.spk,stack:st,buy:1,out:false}));
@@ -2846,9 +2898,11 @@ function lobbyInfo(){const C=CL;if(!C||!C.host||!C.open)return null;const T=MT&&
 let lobT=null;function lobbySoon(){clearTimeout(lobT);lobT=setTimeout(lobbySync,400);}
 function lobbySync(){if(!LOB.r)return;const i=lobbyInfo(),k=JSON.stringify(i||{});if(k===LOB.sent)return;LOB.sent=k;LOB.r.presence(i||{app:''}).catch(()=>{});}
 function openUI(){const n=$('open-n'),el=$('open-l');const L=LOB.tables.filter(t=>t.joinable);if(n){n.textContent=L.length?String(L.length):'';n.hidden=!L.length;}if(!el)return;
- if(!LOB.r){el.innerHTML='<p class="note">Connexion à la liste des tables…</p>';return;}
- if(!L.length){el.innerHTML='<p class="note">Aucune table ouverte pour le moment. Créez la vôtre dans « Créer une partie » en choisissant <b>Ouverte</b> : tous les joueurs de l\'appli pourront s\'y asseoir.</p>';return;}
- el.innerHTML='';for(const t of L.sort((a,b)=>(b.n||0)-(a.n||0))){const d=document.createElement('div');d.className='opr';const bl=Array.isArray(t.bl)?t.bl.map(v=>fmt(+v||0)).join('/'):'';
+ const mine=CL?`<div class="opr mine"><span class="cav">${FACES.svg(avOk(me.av)?me.av:'a0')}</span><span class="opx"><b>${CL.host?'Votre table':'Votre place'} · code ${CL.code}</b><small>${ctStarted()?'Partie en cours':CL.host?(CL.open?'🌍 Ouverte : visible par tous les joueurs':'🔒 Privée : visible seulement par vous'):'En attente du lancement'}</small></span><button class="chip rsm" id="op-mine">Voir</button></div>`:'';
+ setTimeout(()=>{const b=$('op-mine');if(b)b.onclick=()=>{if(ctStarted()){$('lobby').style.display='none';$('game').classList.add('on');}else{CL.tabOn=true;ctabUI();}};},0);
+ if(!LOB.r){el.innerHTML=mine+'<p class="note">Connexion à la liste des tables…</p>';return;}
+ if(!L.length){el.innerHTML=mine+'<p class="note">'+(mine?'Aucune autre table ouverte pour le moment.':'Aucune table ouverte pour le moment.')+'</p>'+(mine?'':'<p class="note" hidden>');if(mine)return;el.innerHTML='<p class="note">Aucune table ouverte pour le moment. Créez la vôtre dans « Créer une partie » en choisissant <b>Ouverte</b> : tous les joueurs de l\'appli pourront s\'y asseoir.</p>';return;}
+ el.innerHTML=mine;for(const t of L.sort((a,b)=>(b.n||0)-(a.n||0))){const d=document.createElement('div');d.className='opr';const bl=Array.isArray(t.bl)?t.bl.map(v=>fmt(+v||0)).join('/'):'';
   d.innerHTML=`<span class="cav">${FACES.svg(avOk(t.av)?t.av:'a0')}</span><span class="opx"><b></b><small></small></span><button class="chip rsm"></button>`;
   d.querySelector('b').textContent='Table de '+String(t.name||'Joueur').slice(0,16);
   d.querySelector('small').textContent=`${t.cash?'Cash game':'Tournoi'}${bl?' · blindes '+bl:''} · ${Math.min(10,+t.n||0)}/10 joueurs · ${t.started?'en cours':'en attente'}`;
