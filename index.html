@@ -93,7 +93,7 @@ h1 .r3{color:#e0262b;text-shadow:0 0 18px rgba(224,38,43,.35)}h1 small{display:b
 .hubt .hi{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:color-mix(in srgb,var(--ac) 22%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ac) 45%,transparent)}
 .hubt .hx{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.hubt b{font:700 18px/1.1 'Barlow Condensed',sans-serif;letter-spacing:.01em}.hubt small{font-size:13px;line-height:1.3;color:var(--soft)}
 .hc{color:var(--ac,var(--gold));font-size:26px;line-height:1;opacity:.8}
-.h-amis{--ac:#e8c15a}.h-solo{--ac:#2fbf7a}.h-quiz{--ac:#4aa3ff}.h-prog{--ac:#b07cff}.h-calc{--ac:#3cc8b4}.h-share{--ac:#ff8a5c}
+.h-amis{--ac:#e8c15a}.h-solo{--ac:#2fbf7a}.h-quiz{--ac:#4aa3ff}.h-prog{--ac:#b07cff}.h-calc{--ac:#3cc8b4}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
 #share{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}#share.on{display:flex}
 .shc{width:100%;max-width:520px;background:linear-gradient(180deg,#1b2128,#12161b);border:1px solid rgba(255,255,255,.1);border-radius:22px 22px 0 0;padding:10px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -10px 40px rgba(0,0,0,.5);animation:shup .25s ease-out}
 @keyframes shup{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
@@ -2086,7 +2086,7 @@ function boardUI(err){const box=$('cboard');if(!box)return;box.hidden=!CLD.db;if
 const MF={hu:{n:2,name:'Tête-à-tête',paid:[100]},x3:{n:3,name:'Expresso',paid:[100]},m6:{n:6,name:'6 max',paid:[65,35]},m10:{n:10,name:'Table de 10',paid:[50,30,20]}};
 const MLV=[[10,20],[15,30],[20,40],[30,60],[40,80],[50,100],[60,120],[80,160],[100,200],[120,240],[150,300],[200,400],[250,500],[300,600],[400,800],[500,1000],[600,1200],[800,1600],[1000,2000],[1500,3000],[2000,4000]];
 const MPOS_FR={BTN:'bouton',SB:'petite blinde',BB:'grosse blinde',UTG:'premier de parole (UTG)','UTG+1':'UTG+1','UTG+2':'UTG+2',MP:'milieu de table',LJ:'lojack',HJ:'hijack',CO:'cutoff'};
-let MT=null,mBotT=null,mNextT=null,mResKey='',mCoachKey='',mLastKey='';
+let mNxAt=null,MT=null,mBotT=null,mNextT=null,mResKey='',mCoachKey='',mLastKey='';
 const mStats={faced:0,folds:0,ag:0,pa:0};
 
 // ---------- cerveau multi-joueurs ----------
@@ -2421,7 +2421,7 @@ function mRender(){const T=MT;if(!T||!$('game').classList.contains('on'))return;
  const an=(key,delay=0,dur=650)=>{const now=performance.now();let t=AN.get(key);if(t==null){t=now;AN.set(key,t);}const el=now-t;return el>delay+dur?null:Math.round(delay-el);};
  const off=(ax,ay,bx,by)=>`--dx:${Math.round((ax-bx)/100*msW)}px;--dy:${Math.round((ay-by)/100*msH)}px`;
  let html='';for(let j=0;j<N;j++){const x=T.seats[j],[px,py]=mSeatXY(j,N,1),dealt=s.dealt.includes(j),fold=s.folded[j]&&dealt;
-  const showC=j===0?s.hole[0]:sd&&s.res.shown.includes(j)?s.hole[j]:null;
+  const showC=j===0?s.hole[0]:(sd&&s.res.shown.includes(j))||(s.vsh&&s.vsh.includes(j))?s.hole[j]:null;
   const cards=x.out?'':j===0&&s.hole[0]?s.hole[0].map(c=>cardEl(c,cls(c))).join(''):showC?showC.map(c=>cardEl(c,cls(c))).join(''):dealt&&!s.folded[j]?cardEl(null)+cardEl(null):'';
   const last=s.phase!=='done'?s.log.filter(e=>e.p===j&&e.st===s.street).slice(-1)[0]:null,tag=last?tagOf(last,s.bb):'';
   const win=s.phase==='done'&&s.res.pots.some(p=>p.win.includes(j)&&!p.solo||(!s.res.sd&&p.win.includes(j)));
@@ -2456,7 +2456,7 @@ function mRender(){const T=MT;if(!T||!$('game').classList.contains('on'))return;
  $('hist').innerHTML='';for(const h of T.hist.slice(0,40)){const li=document.createElement('li');li.textContent=h;$('hist').appendChild(li);}
  mRenderResult();mCoachCompute();mRenderCoach();}
 function mRenderResult(){const T=MT,s=T.s,el=$('result');if(s.phase!=='done'||(T.over&&!T.over.win&&false)){el.hidden=true;clearInterval(mNextT);return;}
- const key='m'+s.h;if(mResKey===key&&!el.hidden)return;mResKey=key;el.hidden=false;const sd2=$('side2');if(sd2&&sd2.scrollHeight>sd2.clientHeight)sd2.scrollTop=0;
+ const key='m'+s.h+'-'+(s.vsh||[]).length;if(mResKey===key&&!el.hidden)return;mResKey=key;el.hidden=false;const sd2=$('side2');if(sd2&&sd2.scrollHeight>sd2.clientHeight)sd2.scrollTop=0;
  const r=s.res,esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nm=j=>j===0?'Vous':esc(T.seats[j].name),box=[];
  const p0=r.pots[0];box.push(`<h3>${p0.win.length>1?'Pot partagé':(p0.win[0]===0?'Vous gagnez':nm(p0.win[0])+' gagne')} ${fmt(r.T)} jetons</h3>`);
  try{box.push(funNote(T,s));funBig(T,s);memoAfterHand(T,s);const mw=(r.pots.filter(p=>!p.solo)[0]||p0).win;if(T.over&&T.over.win&&!T.cash&&!T.over.ended)setTimeout(()=>funRain(1),300);else if(mw.length===1&&mw[0]===0&&r.T>=40*s.bb)setTimeout(()=>funRain(0),200);}catch(e){}
@@ -2470,12 +2470,14 @@ function mRenderResult(){const T=MT,s=T.s,el=$('result');if(s.phase!=='done'||(T
   const cats=new Set(order.map(j=>r.sc[j]>>20));box.push(`<div class="ladder" aria-label="Ordre des mains, de la plus faible à la plus forte">${CATN.map((n2,i)=>`<span class="${cats.has(i)?'on':''}">${n2}</span>`).join('')}</div>`);}
  else{const w=r.w;box.push(`<p class="why">${w===0?'Tous vos adversaires se sont couchés : vous remportez le pot':'Tout le monde s\'est couché : '+nm(w)+' remporte le pot'} <b>sans montrer les cartes</b>.</p>`);
   if(w!==0&&!T.club&&s.hole[w]){const bd=s.board,b5=bd.length>=3?best5(s.hole[w].concat(bd)):null;box.push(`<div class="hand"><div class="mini">${s.hole[w].map(x=>cardEl(x)).join('')}</div><div><div class="who">${nm(w)} avait (révélé pour l'entraînement)</div><div class="what">${b5?describe(b5.v,b5.five):'Main de départ'}</div></div></div>`);}}
+ if(T.club&&s.vsh)for(const j of s.vsh)if(j!==0&&s.hole[j])box.push(`<div class="hand vsh"><div class="mini">${s.hole[j].map(x=>cardEl(x)).join('')}</div><div><div class="who">${nm(j)}</div><div class="what">montre ses cartes 👀</div></div></div>`);
+ if(T.club&&!T.over&&s.dealt.includes(0)&&s.hole[0]&&!(r.sd&&r.shown.includes(0)))box.push((s.vsh||[]).includes(0)?'<p class="note vshok">✓ Vos cartes sont montrées à la table.</p>':`<button type="button" class="chip vshb" id="m-show">👁 Montrer mes cartes</button>`);
  if(s.elim.length)box.push(`<div class="note" style="margin:6px 0">Éliminé(s) : ${s.elim.map(j=>nm(j)+' ('+T.seats[j].place+'e)').join(', ')}</div>`);
  if(me.coach&&!T.club){const L=sess.list.filter(x=>x.h===s.h);if(L.length)box.push(`<div class="note" style="margin:8px 0">Vos décisions dans cette main : ${L.map(x=>(x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗')+' '+STN[x.st].toLowerCase()).join(' · ')}</div>`);}
  {const x0=T.seats[0],full=T.cash?T.bl[1]*100:0;if(T.cash&&!x0.out&&!T.over&&x0.stack<full&&x0.stack>=T.bl[1])box.push(`<p class="note tup">${x0.top?'✓ Votre tapis sera rechargé à 100 BB à la prochaine main.':`Votre tapis est à ${f1(x0.stack/T.bl[1])} BB. <button class="chip" data-top="1">Recharger à 100 BB (+${fmt(full-x0.stack)} jetons)</button>`}</p>`);}
- const end=!!T.over,live=!!T.club&&!end,lp=live?(r.sd?5:3):me.pause;const auto=live||(me.pause>0&&!end&&!T.view);box.push(`<div class="next">${live?`<p class="note nxt" style="flex:1;margin:auto 0">Main suivante dans <b id="cd">${lp}</b> s…</p>`:''}${s.rid?`<button class="big b-dark rv" data-rid="${s.rid}">Revoir la main</button>`:''}<button class="big b-gold" data-next="1"${live||(T.view&&!end)?' hidden':''}>${end?'Voir le classement':'Main suivante'}${auto&&!live?` <span id="cd">(${me.pause})</span>`:''}</button></div>`);
- el.innerHTML=box.join('');let left=lp;const go=()=>{clearInterval(mNextT);if(end){T.showOver=true;if(T.view&&CL){CL.showOver=true;if(MT)MT.showOver=true;}mRender();return;}mContinue();};
- el.querySelector('[data-next]').onclick=go;{const tb=el.querySelector('[data-top]');if(tb)tb.onclick=()=>{if(T.view&&typeof clSendA==='function'){clSendA({t:'tu',h:s.h});}else{T.seats[0].top=true;if(T.club&&T.club.host)clubPush();}tb.parentNode.textContent='✓ Votre tapis sera rechargé à 100 BB à la prochaine main.';};}clearInterval(mNextT);const rv=el.querySelector('.rv');if(rv)rv.onclick=()=>{if(!live){clearInterval(mNextT);const cd=$('cd');if(cd)cd.remove();}showReplay(handById(rv.dataset.rid));};if(auto)mNextT=setInterval(()=>{left=Math.max(0,left-1);const cd=$('cd');if(cd)cd.textContent=live?left:'('+left+')';if(left<=0){if(live&&T.view){clearInterval(mNextT);return;}go();}},1000);}
+ const end=!!T.over,live=!!T.club&&!end,lp=live?(r.sd?6:4):me.pause;const auto=live||(me.pause>0&&!end&&!T.view);box.push(`<div class="next">${live?`<p class="note nxt" style="flex:1;margin:auto 0">Main suivante dans <b id="cd">${lp}</b> s…</p>`:''}${s.rid?`<button class="big b-dark rv" data-rid="${s.rid}">Revoir la main</button>`:''}<button class="big b-gold" data-next="1"${live||(T.view&&!end)?' hidden':''}>${end?'Voir le classement':'Main suivante'}${auto&&!live?` <span id="cd">(${me.pause})</span>`:''}</button></div>`);
+ el.innerHTML=box.join('');if(live&&(!mNxAt||mNxAt.k!==T.gid+'-'+s.h))mNxAt={k:T.gid+'-'+s.h,at:Date.now()+lp*1000};let left=live?Math.max(0,Math.ceil((mNxAt.at-Date.now())/1000)):lp;{const c0=$('cd');if(live&&c0)c0.textContent=left;}const go=()=>{clearInterval(mNextT);if(end){T.showOver=true;if(T.view&&CL){CL.showOver=true;if(MT)MT.showOver=true;}mRender();return;}mContinue();};
+ el.querySelector('[data-next]').onclick=go;{const sb=el.querySelector('#m-show');if(sb)sb.onclick=()=>{sb.disabled=true;sb.textContent='Envoi…';if(typeof clShowMine==='function')clShowMine();};}{const tb=el.querySelector('[data-top]');if(tb)tb.onclick=()=>{if(T.view&&typeof clSendA==='function'){clSendA({t:'tu',h:s.h});}else{T.seats[0].top=true;if(T.club&&T.club.host)clubPush();}tb.parentNode.textContent='✓ Votre tapis sera rechargé à 100 BB à la prochaine main.';};}clearInterval(mNextT);const rv=el.querySelector('.rv');if(rv)rv.onclick=()=>{if(!live){clearInterval(mNextT);const cd=$('cd');if(cd)cd.remove();}showReplay(handById(rv.dataset.rid));};if(auto)mNextT=setInterval(()=>{left=Math.max(0,left-1);const cd=$('cd');if(cd)cd.textContent=live?left:'('+left+')';if(left<=0){if(live&&T.view){clearInterval(mNextT);return;}go();}},1000);}
 function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coach||!T||!T.s||T.club){el.hidden=true;cl.hidden=true;return;}el.hidden=false;const s=T.s,h=s.hole[0];
  const parts=[`<h3>Coach <small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
  if(h&&!T.seats[0].out){const b5=best5(h.concat(s.board)),d=draws(h,s.board);
@@ -2660,7 +2662,7 @@ function clubPush(){if(clPushT)return;clPushT=setTimeout(async()=>{clPushT=null;
  for(const x of T.seats){if(x.bot||x.kick)continue;if(x.rem===null&&C.keys){x.pk=C.keys.pk;x.spk=C.keys.spk;}if(!x.sec&&!x.sh)x.sec=clRand();if(x.sec&&(!x.sh||x.shOf!==x.sec)){x.sh=await clSha(x.sec);x.shOf=x.sec;}
   if(x.rem===null&&x.sec){try{localStorage.setItem('hu-hsec-'+C.code,JSON.stringify({sec:x.sec,cid:clCid,t:Date.now()}));}catch(e){}}}
  if(CL!==C||MT!==T)return;
- const shown=s&&s.res&&s.res.sd?new Set(s.res.shown):new Set();
+ const shown=s&&s.res&&s.res.sd?new Set(s.res.shown):new Set();if(s&&s.vsh)for(const j of s.vsh)if(s.hole[j])shown.add(j);
  const cp=JSON.parse(JSON.stringify(T,(k,v)=>v instanceof Set?{__set:[...v]}:(k==='deck'||k==='sec'||k==='shOf')?undefined:v));
  const enc={};if(s){cp.s.hole=s.hole.map((h,j)=>h&&shown.has(j)?h:null);
   await Promise.all(T.seats.map(async(x,j)=>{if(x.rem&&x.pk&&!x.kick){enc[x.rem]=await clEnc(x.pk,{h:s.hole[j]&&!shown.has(j)?s.hole[j]:null,k:s.h,sec:x.sec||undefined});}}));}
@@ -2671,7 +2673,7 @@ function clubPush(){if(clPushT)return;clPushT=setTimeout(async()=>{clPushT=null;
 // chaque action arrive chiffrée avec la clé du joueur : personne ne peut jouer à la place d'un autre
 async function clubAct(m){const T=MT;if(!T||!T.club||!m||!m.cid||!m.e)return;const x=T.seats.find(q=>q.rem===m.cid&&!q.kick);if(!x)return;
  let d=null;if(x.pk){if(m.e.plain)return;try{d=await clDec(x.pk,m.e);}catch(e){d=null;}}else d=m.e.plain;if(!d||MT!==T||x.rem!==m.cid)return;d.cid=m.cid;
- if(d.t==='of'){const i=T.seats.indexOf(x);if(i>=0&&x.offer&&d.h===(T.s?T.s.h:0))clOfferAns(i,!!d.yes);return;}if(d.t==='tu'){if(T.cash&&!x.out&&T.s&&d.h===T.s.h){x.top=true;clubPush();}return;}const s=T.s;if(!s||s.phase!=='bet')return;const i=T.seats.indexOf(x);
+ if(d.t==='of'){const i=T.seats.indexOf(x);if(i>=0&&x.offer&&d.h===(T.s?T.s.h:0))clOfferAns(i,!!d.yes);return;}if(d.t==='tu'){if(T.cash&&!x.out&&T.s&&d.h===T.s.h){x.top=true;clubPush();}return;}if(d.t==='sh'){const i=T.seats.indexOf(x);if(i>=0&&T.s&&T.s.h===d.h&&T.s.phase==='done')clShowReq(T,T.s,i);return;}const s=T.s;if(!s||s.phase!=='bet')return;const i=T.seats.indexOf(x);
  if(i<0||s.toAct!==i||s.h!==d.h||s.n!==d.n)return;T.seats[i].away=false;mAct(i,['f','k','c','r'].includes(d.a)?d.a:'k',+d.to||0);}
 // ---- côté invité : appliquer l'instantané en se plaçant au siège du bas ----
 // qui croire comme hôte ? Celui qu'on suit déjà (même clé), ou, s'il a disparu, un joueur assis à la table (clé connue) avec une époque plus récente
@@ -2705,7 +2707,7 @@ function clRot(T,k){const N=T.N,m=j=>j==null||j<0?j:(j-k+N)%N,ra=a=>a.map((x,j)=
  T.seats=ra(T.seats);T.btn=m(T.btn);const s=T.s;
  if(s){for(const f of['bet','contrib','folded','allin','hole','startStack'])if(s[f])s[f]=ra(s[f]);
   s.btn=m(s.btn);s.sbS=m(s.sbS);s.bbS=m(s.bbS);s.toAct=m(s.toAct);s.dealt=s.dealt.map(m);s.need=new Set([...(s.need||[])].map(m));
-  const pos={};for(const j in s.pos)pos[m(+j)]=s.pos[j];s.pos=pos;s.log=s.log.map(e=>Object.assign({},e,{p:m(e.p)}));if(s.elim)s.elim=s.elim.map(m);
+  const pos={};for(const j in s.pos)pos[m(+j)]=s.pos[j];s.pos=pos;s.log=s.log.map(e=>Object.assign({},e,{p:m(e.p)}));if(s.elim)s.elim=s.elim.map(m);if(s.vsh)s.vsh=s.vsh.map(m);
   if(s.res){const r=s.res;r.pots=r.pots.map(p=>Object.assign({},p,{el:p.el.map(m),win:p.win.map(m)}));if(r.sc){const sc={};for(const j in r.sc)sc[m(+j)]=r.sc[j];r.sc=sc;}if(r.shown)r.shown=r.shown.map(m);if(r.w!=null)r.w=m(r.w);}}
  if(T.over)T.over=Object.assign({},T.over,{place:T.over.ended?0:T.seats[0].place||1,win:!T.over.ended&&!T.seats[0].out,lost:!!T.seats[0].out});return T;}
 function clubSendAct(a,to){const s=MT.s;if(MPX&&MPX.h===s.h){MPX.acted.add(s.street);const x=MT.seats[0],tc=Math.max(0,s.cur-s.bet[0]);if((a==='c'&&tc>=x.stack)||(a==='r'&&(to||0)>=x.stack+s.bet[0]))MPX.allin=true;}CL.pend={cid:clCid,h:s.h,n:s.n,a,to:to||0};clubSendPend();}
@@ -2906,6 +2908,15 @@ function clMpAbort(T,s,tag){if(MT!==T||T.s!==s)return;const X=MPX;const late=new
  if(X)for(const c of X.pl.slice(1)){const miss=tag==='deal'?X.ok.get(c)!==1:tag==='sd'?false:!(X.bk[c]&&clMpBd(X,+tag.slice(1)).every(p=>X.bk[c][p]!=null));if(miss)late.add(c);}
  const names=[];for(const x of T.seats)if(x.rem&&late.has(x.rem)){x.mpFail=(x.mpFail||0)+1;names.push(x.name);}
  clVoidHand(T,`Main annulée${names.length?' : '+names.join(', ')+' ne répond'+(names.length>1?'ent':'')+' pas':''} (distribution sécurisée). Les mises sont rendues.`);}
+// montrer ses cartes après la main (bluff…) : la clé secrète du joueur permet à tous de vérifier les cartes
+function clShowReq(T,s,i,tries){if(MT!==T||T.s!==s||!s.dealt.includes(i))return;s.vsh=s.vsh||[];if(s.vsh.includes(i))return;
+ if(!s.hole[i]&&s.mp){const X=MPX;if(X&&X.g===T.gid&&X.h===s.h){const q=X.items[s.dealt.indexOf(i)],D2=clMpDeck(X.rk[X.pl.length-1]);if(q&&D2&&X.sk[q.rc]&&q.p.every(p=>X.sk[q.rc][p]!=null)){try{s.hole[i]=q.p.map(p=>clMpOpen(X,D2,p,X.pl.filter(c=>c!==q.rc).map(c=>big(X.hk[c][p])).concat([big(X.sk[q.rc][p])])));}catch(e){s.hole[i]=null;}}}}
+ if(!s.hole[i]){if((tries||0)<12)setTimeout(()=>clShowReq(T,s,i,(tries||0)+1),300);return;}
+ s.vsh.push(i);mResKey='';mRender();clubPush();}
+function clShowMine(){const T=MT;if(!T||!T.club||!T.s||T.s.phase!=='done')return;const s=T.s;
+ if(T.club.host){clShowReq(T,s,0);return;}
+ const X=MPX;if(X&&X.h===s.h&&!X.pub.has('sd')){const it=X.items.find(it=>it.rc===clCid);if(it){X.pub.add('sd');const v={};for(const p of it.p)v[p]=mpHex(X.ck[p].d);clMpSend({g:X.g,h:X.h,k:'sk',v});}}
+ clSendA({t:'sh',h:s.h});}
 function clVoidHand(T,msg){const s=T.s;if(s&&s.phase!=='done')T.seats.forEach((x,j)=>{x.stack+=(s.contrib&&s.contrib[j])||0;});T.s=null;(T.hist=T.hist||[]).unshift(msg);clearTimeout(mBotT);clubPush();
  setTimeout(()=>{if(MT===T&&!T.s)mNewHand();if(MT===T&&!T.s)clubPush();},1500);}
 
