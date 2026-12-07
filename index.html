@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207161136">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261207161537">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -142,6 +142,15 @@ body:has(#game.on) #mytbl{display:none}.opr.mine{border:1px solid #5fcf8a88;back
  .rs-why{font-size:13px;margin-bottom:6px}.rs-co{flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none;margin-bottom:4px}.rs-co::-webkit-scrollbar{display:none}
  .rs-k{font-size:11.5px;padding:2px 7px;white-space:nowrap}.rs-cl{font-size:10.5px;letter-spacing:.5px}.rs-co .vox{width:30px;height:30px;min-height:30px;flex:0 0 auto}.rs-more{font-size:12.5px;margin:0}
  .result .next .big{min-height:46px}.result .rv{padding-inline:12px!important;font-size:15px}}
+.lxw{all:unset;cursor:pointer;border-bottom:1.5px dotted rgba(240,196,92,.8);color:inherit;font:inherit}
+.lxpop{position:fixed;inset:0;z-index:320;background:rgba(5,6,8,.6);display:flex;align-items:flex-end;justify-content:center;padding:16px}
+.lxpop>div{max-width:460px;width:100%;background:var(--panel);border:1px solid var(--gold);border-radius:18px;padding:16px 18px;box-shadow:0 -10px 40px #000a;animation:up .2s ease-out}
+.lxpop b{font:700 20px 'Barlow Condensed',sans-serif;color:var(--gold)}.lxpop p{margin:6px 0 12px;font-size:15px;line-height:1.45}.lxpop .chip{min-height:40px;padding:6px 18px}
+button.rs-k{font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}button.rs-k.on{box-shadow:0 0 0 2px currentColor inset}
+.rs-exp{margin:0 0 8px;padding:9px 11px;border-radius:12px;font-size:13.5px;line-height:1.4;background:#0f1012;border-left:3px solid #2f6b50}.rs-exp.mid{border-left-color:#c9a243}.rs-exp.bad{border-left-color:#e05555}
+.rs-exp>b{display:block;margin-bottom:3px}.rs-rule{margin-top:6px;padding-top:6px;border-top:1px dashed #333;color:var(--ink)}.rs-tip{font-size:12px;color:var(--soft);margin:0 0 6px}
+.gold>div{max-height:86svh;overflow-y:auto}.gold ol{list-style:none;padding:0;margin:8px 0}.gold li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #262a30;font-size:14px;line-height:1.4}.gold li span{font-size:22px;flex:0 0 30px;text-align:center}.gold li strong{color:var(--gold)}.gold .note{font-size:12.5px;margin:8px 0 12px}
+.goldb{font:600 12px Barlow,sans-serif;border:1px solid rgba(240,196,92,.5);background:rgba(240,196,92,.1);color:var(--gold);border-radius:999px;padding:3px 9px;margin-left:8px;vertical-align:middle;cursor:pointer;min-height:0}
 .vxh .vox{float:none;vertical-align:middle;margin:0 0 0 6px;width:32px;height:32px;min-height:32px;font-size:15px}
 .cch-h .vox{margin:0 0 0 auto;float:none}.ex-voxt{display:flex;align-items:center;gap:8px;justify-content:flex-end;margin:4px 0 8px;font-size:13px;color:var(--soft)}.ex-voxt input{width:20px;height:20px;accent-color:var(--gold)}#mseats .ms .mc.up{z-index:6;transform:translateY(-20px)}#mseats .ms .mc.up .card{box-shadow:0 4px 14px rgba(0,0,0,.55)}.vshb{margin:8px auto 2px;display:block;min-height:42px;padding:8px 18px;font-weight:700}.hand.vsh{border-color:rgba(240,196,92,.5)}.h-share{--ac:#ff8a5c}
 #share{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.6);backdrop-filter:blur(3px)}#share.on{display:flex}
@@ -996,7 +1005,7 @@ function policy(v){const toCall=Math.max(0,Math.min(v.betO-v.bet,v.stack)),T=v.p
   else{out.push(F(canR&&v.st<3?0.95:1,`Équité ${pc(eq)}, il faut ${pc(req)} : on se couche.`));if(canR&&v.st<3)out.push(R(v.betO*3,0.05,'Bluff-relance très rare.'));}}
  return fin(out,info);}
 const pc=x=>Math.round(x*100)+' %',f1=x=>(Math.round(x*10)/10).toLocaleString('fr-FR');
-function fin(o,info){const t=o.reduce((a,b)=>a+b.p,0)||1;o.forEach(x=>x.p/=t);o.sort((a,b)=>b.p-a.p);return{opts:o,info};}
+function fin(o,info){if(info&&info.toCall===0)for(const x of o)if(x.a==='f'){x.a='k';x.why='Rien à payer : on parle (check), sans jamais se coucher gratuitement.';}const t=o.reduce((a,b)=>a+b.p,0)||1;o.forEach(x=>x.p/=t);o.sort((a,b)=>b.p-a.p);return{opts:o,info};}
 function pick(pol){let r=Math.random();for(const o of pol.opts){r-=o.p;if(r<=0)return o;}return pol.opts[0];}
 // verdict du coach sur l'action du joueur
 function verdict(pol,a,to){const kind=x=>x==='k'||x==='c'?'c':x;const same=pol.opts.filter(o=>kind(o.a)===kind(a)&&(a!=='r'||Math.abs(Math.log((to||1)/(o.to||1)))<0.8||o.allin&&to>=o.to));
@@ -1008,9 +1017,10 @@ function verdict(pol,a,to){const kind=x=>x==='k'||x==='c'?'c':x;const same=pol.o
    lvl=loss<0.03?'ok':loss<0.1?'mid':'bad';
    if(lvl==='bad'&&a==='f')why=`Se coucher coûte ici environ ${Math.round(loss*100)} % du pot en moyenne : ${i.eq!=null?pc(i.eq)+' de chances contre ses mains probables, ':''}c'est suffisant pour continuer.`;
    if(lvl==='bad'&&a==='c'&&i.eq!=null){const nd=Math.max(i.need!=null?i.need:i.req,i.adj||0);why=i.eq<nd?`Il fallait environ ${pc(nd)} de chances pour payer, vous n'aviez que ${pc(i.eq)} : à long terme, ce call perd environ ${Math.round(loss*100)} % du pot.`:`Payer ici perd environ ${Math.round(loss*100)} % du pot en moyenne : face à cette mise, ses mains sont plus fortes que la moyenne, donc vos ${pc(i.eq)} de chances sont trop optimistes.`;}}}
- else if(i.eq!=null&&i.toCall>0){const nd=i.need!=null?i.need:i.req,icm=i.need!=null&&i.need>i.req+0.005;if(a==='f'&&i.eq>nd+0.05&&best.a!=='f'&&best.a!=='k'){lvl='bad';why=`Vous aviez ${pc(i.eq)} de chances contre ses mains probables, il en fallait ${pc(nd)}${icm?' (avec l\'ICM)':''} pour payer : se coucher est trop prudent.`;}
+ else if(i.eq!=null&&i.toCall>0){const nd=Math.max(i.need!=null?i.need:i.req,i.adj||0),icm=i.need!=null&&i.need>i.req+0.005;if(a==='f'&&i.eq>nd+0.05&&best.a!=='f'&&best.a!=='k'){lvl='bad';why=`Vous aviez ${pc(i.eq)} de chances contre ses mains probables, il en fallait ${pc(nd)}${icm?' (avec l\'ICM)':''} pour payer : se coucher est trop prudent.`;}
   if(a==='c'&&i.eq<nd-0.06&&lvl!=='ok'){lvl='bad';why=`Il fallait ${pc(nd)} d'équité pour payer${icm?' (avec l\'ICM : '+pc(i.req)+' en jetons seulement)':''}, vous n'aviez que ${pc(i.eq)} : à long terme, ce call ${icm?'perd de l\'argent':'perd des jetons'}.`;}}
- if(lvl==='bad'&&!i.evs&&a!=='f'&&best.a!=='f'&&kind(best.a)!==kind(a))lvl='mid';
+ if(a==='c'&&i.eq!=null&&i.toCall>0){const nd=Math.max(i.need!=null?i.need:i.req,i.adj||0);if(i.eq<0.6*nd&&nd-i.eq>0.08&&best.a!=='c'){lvl='bad';if(!why)why=`Il fallait environ ${pc(nd)} de chances pour payer, vous n'en aviez que ${pc(i.eq)} : ce call perd des jetons à long terme.`;}}
+ if(lvl==='bad'&&!i.evs&&a!=='f'&&best.a!=='f'&&kind(best.a)!==kind(a)&&!(a==='c'&&i.eq!=null&&i.eq<0.6*Math.max(i.req||0,i.need||0,i.adj||0)))lvl='mid';
  if(!why&&lvl!=='ok')why='Un expert jouerait plutôt : '+label(best)+'. '+best.why;
  if(!why)why=same[0]?same[0].why:best.why;
  return{lvl,why,best};}
@@ -1334,7 +1344,7 @@ $('board-me').onchange=()=>{me.board=$('board-me').checked;saveMe();CLD.lastBoar
 $('nick').addEventListener('change',()=>cloudDirty());
 $('join').onclick=()=>{const raw=$('joincode').value.replace(/\s+/g,'').toLowerCase();if(/^\d{4}$/.test(raw)){needNick();if(raw[0]>='5'){location.hash='c-'+raw;clubEnter(raw,false);}else{location.hash='t-'+raw;$('wait').hidden=true;enter(raw,false);}return;}const cm=raw.match(/(?:^|#|\b)c-([a-z0-9]{4,10})$/);if(cm){needNick();location.hash='c-'+cm[1];clubEnter(cm[1],false);return;}const c=raw.replace(/^.*#?t-/,'');if(!/^[a-z0-9]{4,10}$/.test(c)){$('joincode').focus();return;}needNick();location.hash='t-'+c;$('wait').hidden=true;enter(c,false);};
 $('copy').onclick=()=>{const v=$('link').value;try{navigator.clipboard.writeText(v).then(()=>{$('copy').textContent='Copié !';},()=>{$('link').select();});}catch(e){$('link').select();}};
-$('bot').onclick=()=>{if(MF[me.fmt||'hu']){mStart(me.fmt||'hu');return;}if(MT)mStop();mForget();needNick();if(link){link.close();link=null;}history.replaceState(null,'',location.pathname+location.search);solo=true;
+$('bot').onclick=()=>{if(!me.goldSeen)setTimeout(()=>goldShow(true),700);if(MF[me.fmt||'hu']){mStart(me.fmt||'hu');return;}if(MT)mStop();mForget();needNick();if(link){link.close();link=null;}history.replaceState(null,'',location.pathname+location.search);solo=true;
  Object.assign(sess,{dec:0,good:0,hands:0,list:[]});
  botSk=me.skill==='mix'?['deb','reg','exp'][rint(3)]:(me.skill||'exp');
  const c=Object.assign(cfgFromMe(),{b0:rint(2)});let g0,g1;g0=new Game(0,m=>setTimeout(()=>g1.recv(0,m),30),render);
@@ -1534,9 +1544,9 @@ function renderCline(){const el=$('cline');if(!solo||!me.coach||!G||!G.s||!myTur
  $('clbtn').onclick=()=>{if(!hintOn){hintOn=true;renderCoach();}else $('coach').scrollIntoView({behavior:'smooth',block:'start'});};}
 // ---- panneau du coach ----
 function renderCoach(){const el=$('coach');renderCline();if(!solo||!me.coach||!G||!G.s){el.hidden=true;return;}el.hidden=false;const s=G.s,H=G.hs(G.h);
- const parts=[`<h3>Coach <small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
+ const parts=[`<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Règles d'or</button><small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
  if(H.hole){const bd=[4,5,6,7,8].map(k=>H.board[k]).filter(x=>x!==undefined);const b5=best5(H.hole.concat(bd));
-  const d=draws(H.hole,bd);parts.push(`<dl class="kv"><dt>Votre main</dt><dd>${bd.length?describe(b5.v,b5.five):'Main de départ : top '+f1(RANKPCT[clsOf(H.hole)])+' %'}</dd>${d.outs?`<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(bd.length===3?4:2))} %</dd>`:''}</dl>`);}
+  const d=draws(H.hole,bd);parts.push(`<dl class="kv"><dt>Votre main</dt><dd>${bd.length?describe(b5.v,b5.five):'Main de départ : top '+f1(RANKPCT[clsOf(H.hole)])+' %'}</dd>${d.outs?`<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(bd.length===3&&!(coachPol&&coachPol.info.toCall>0)?4:2))} %${bd.length===3?(coachPol&&coachPol.info.toCall>0?' pour la prochaine carte (on paie une carte à la fois : ×2)':' en allant jusqu\'à la river (×4)'):''}</dd>`:''}</dl>`);}
  if(myTurn()&&coachPol&&coachKey===s.h+'-'+s.n){const i=coachPol.info;
   if(i.toCall>0)parts.push(`<dl class="kv" style="margin-top:6px"><dt>Cote du pot</dt><dd>payer ${fmt(i.toCall)} pour un pot de ${fmt(i.T+i.toCall)} → il faut <span style="white-space:nowrap">${pc(i.req)}</span></dd></dl>`);
   if(i.eq!=null)parts.push(`<div class="note" style="margin-top:8px">Vos chances contre les mains probables du robot : <b style="color:var(--ink)">${pc(i.eq)}</b></div><div class="meter"><i style="width:${Math.round(i.eq*100)}%"></i>${i.toCall>0?`<u style="left:${Math.round(i.req*100)}%" title="Seuil pour payer"></u>`:''}</div>`);
@@ -1545,7 +1555,7 @@ function renderCoach(){const el=$('coach');renderCline();if(!solo||!me.coach||!G
   else parts.push(`<button class="hint" id="hint">Que ferait un expert ?</button>`);}
  else if(myTurn())parts.push('<div class="note">Le coach calcule…</div>');
  if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}"><b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre décision '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
- el.innerHTML=parts.join('');const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;renderCoach();};}
+ el.innerHTML=lexify(parts.join(''));const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;renderCoach();};}
 
 // ---- plein écran à l'horizontale ----
 function fsOn(){return!!(document.fullscreenElement||document.webkitFullscreenElement);}
@@ -1576,7 +1586,31 @@ function voxText(b){if(b.dataset&&b.dataset.t)return b.dataset.t;const box=b.clo
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.vox');if(!b)return;e.preventDefault();e.stopPropagation();if(voxCur===b){voxStop();return;}voxSay(voxText(b),b);},true);
 function voxAuto(t){if(me.voxAuto&&VOX_OK)voxSay(t);}
 // fin de main : le coach lit ses verdicts sur les décisions de la main
-function voxHandTxt(L){return L.map(x=>STN[x.st]+' : '+(x.vd.lvl==='ok'?'bonne décision':x.vd.lvl==='mid'?'décision défendable':'à améliorer')+'. '+String(x.vd.why).replace(/<[^>]+>/g,' ')).join(' ');}
+// ---- les 5 règles d'or du débutant (aide-mémoire, montré avant la 1re partie) ----
+const GOLD=[['🃏','Jouez peu de mains','Environ 1 main sur 4 : les paires, As avec une grosse carte, deux figures. Regardez le « top x % » au-dessus des boutons : au-delà de 25 %, jetez (au bouton, jusqu\'à 40 %).'],
+ ['⬆️','Entrez en relançant','Si votre main est bonne, relancez au lieu de suivre : vous gagnez souvent le pot tout de suite, et sinon vous avez l\'initiative.'],
+ ['🎯','Misez quand vous touchez','Paire du haut ou mieux : misez environ ½ à ¾ du pot. Vous n\'avez rien et l\'adversaire mise : couchez-vous sans regret.'],
+ ['⚖️','Comparez deux chiffres','Payez seulement si vos « chances » dépassent le « il faut x % » affiché par le coach. C\'est la règle qui fait gagner sur la durée.'],
+ ['🌊','Les tirages','Avec 8 outs ou plus (couleur, quinte par les deux bouts), suivre une petite mise est rentable. Comptez : outs × 2 ≈ % pour la carte suivante.']];
+function goldShow(first){me.goldSeen=1;try{saveMe();}catch(e){}let d=document.getElementById('gold');if(d)d.remove();d=document.createElement('div');d.id='gold';d.className='lxpop gold';
+ d.innerHTML=`<div><b>${first?'Avant de jouer : ':''}les 5 règles d'or</b><ol>${GOLD.map(([i,t,x])=>`<li><span>${i}</span><div><strong>${t}</strong><br>${x}</div></li>`).join('')}</ol><p class="note">Le coach vous corrige à chaque fin de main : touchez ses pastilles ✓ ≈ ✗ pour comprendre. Les mots soulignés en pointillé s'expliquent d'un toucher.</p><button type="button" class="chip">C'est parti</button></div>`;
+ d.onclick=ev=>{if(ev.target===d||ev.target.tagName==='BUTTON')d.remove();};document.body.appendChild(d);}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-gold]');if(b){e.preventDefault();goldShow(false);}},true);
+function vdRule(x){const a=x.a,b=x.vd&&x.vd.best?x.vd.best.a:null,k=y=>y==='k'||y==='c'?'c':y,pre=x.st===0;if(!b||x.vd.lvl==='ok')return'';
+ if(pre){if(k(a)==='c'&&b==='r')return'Avec une bonne main avant le flop, relancez au lieu de suivre : vous prenez l\'initiative et gagnez souvent le pot tout de suite.';
+  if(a!=='f'&&b==='f')return'Avant le flop, jetez les mains faibles : jouer moins de mains, mais les jouer fort, c\'est le secret n°1. Regardez le « top x % » au-dessus des boutons.';
+  if(a==='f'&&b!=='f')return'Cette main était assez forte pour jouer ici. Plus vous êtes proche du bouton (et moins il reste de joueurs derrière), plus vous pouvez jouer de mains.';
+  if(a==='r'&&k(b)==='c')return'Relancer ici n\'apporte rien : suivre garde les mains plus faibles dans le coup.';}
+ if(k(a)==='c'&&b==='f')return'Ne payez que si vos chances dépassent le « il faut x % » affiché par le coach.';
+ if(a==='f'&&k(b)==='c')return'Vos chances dépassaient le « il faut x % » : payer était rentable à long terme.';
+ if(a==='f'&&b==='r')return'Main trop forte pour abandonner : avec une grosse main ou un gros tirage, on relance.';
+ if(k(a)==='c'&&b==='r')return'Avec une main forte, misez ou relancez pour la valeur : les adversaires paient avec moins bien. Suivre ou checker laisse filer des jetons.';
+ if(a==='r'&&k(b)==='c')return'Miser ici fait fuir les mains plus faibles et ne garde que les meilleures : checkez ou suivez.';
+ if(a==='r'&&b==='f')return'Ce bluff coûte trop cher : bluffez plutôt avec un tirage (semi-bluff), qui peut encore gagner s\'il est payé.';
+ return'';}
+function vdExpHTML(x){const v=x.vd,lv=v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer',r=vdRule(x);const t=typeof lexify==='function'?lexify:(s=>s);
+ return`<div class="rs-exp ${v.lvl}"><b>${lv} · ${STN[x.st]}</b> ${t(String(v.why))}${r?`<div class="rs-rule">📌 <b>À retenir :</b> ${t(r)}</div>`:''}</div>`;}
+function voxHandTxt(L){return L.map(x=>{const r=vdRule(x);return STN[x.st]+' : '+(x.vd.lvl==='ok'?'bonne décision':x.vd.lvl==='mid'?'décision défendable':'à améliorer')+'. '+String(x.vd.why).replace(/<[^>]+>/g,' ')+(r?' À retenir : '+r:'');}).join(' ');}
 let voxHK='';function voxHand(k,L){if(!L.length||voxHK===k)return;voxHK=k;voxAuto(voxHandTxt(L));}
 function voxHandBtn(L){return VOX_OK&&L.length?`<button type="button" class="vox" aria-label="Écouter le coach" title="Écouter" data-t="${voxHandTxt(L).replace(/"/g,'&quot;')}">🔊</button>`:'';}
 const voxBusy=()=>VOX_OK&&(speechSynthesis.speaking||speechSynthesis.pending);
@@ -1732,7 +1766,7 @@ function statOf(rec,z){const L=rec.log.filter(e=>e.p===0),pre=L.filter(e=>e.st==
  if(sawF){z.sf++;const lastR=rec.log.filter(e=>e.st===0&&e.a==='r').pop();if(lastR&&lastR.p===0){const fl=rec.log.filter(e=>e.st===1),i0=fl.findIndex(e=>e.p===0);if(i0>=0&&!fl.slice(0,i0).some(e=>e.a==='r')){z.cbo++;if(fl[i0].a==='r')z.cb++;}}
   const folded=L.some(e=>e.a==='f');if(rec.sd&&!folded){z.sd++;if(rec.win.includes(0))z.wsd++;}}
  for(const e of L)if(e.st>0){if(e.a==='r')z.br++;else if(e.a==='c')z.ca++;}return z;}
-function statAdd(rec){const p=progLoad();if(rec.N<=2){p.stHU=(p.stHU||0)+1;progStore(p);return;}const z0=Object.assign(statEmpty(),p.st||{});if(z0.h>=200)for(const k in z0)z0[k]*=0.5;p.st=statOf(rec,z0);try{pfAdd(rec,p);}catch(e){}try{styTrack(p);}catch(e){}progStore(p);}
+function statAdd(rec){const p=progLoad();if(rec.N<=2){p.stHU=(p.stHU||0)+1;progStore(p);return;}const z0=Object.assign(statEmpty(),p.st||{});if(z0.h>=120)for(const k in z0)z0[k]*=0.5;p.st=statOf(rec,z0);try{pfAdd(rec,p);}catch(e){}try{styTrack(p);}catch(e){}progStore(p);}
 function styTrack(p){const S=styleOf(p.st);if(!S)return;const H=p.styH||(p.styH=[]),l=H[H.length-1];if(l&&Math.abs(l.v-S.vpip)+100*Math.abs(l.a-S.agg)<2)return;H.push({v:S.vpip,a:+S.agg.toFixed(3),t:Date.now()});if(H.length>60)H.splice(1,1);}
 function statVals(z){const P=(a,b)=>b>=3?Math.round(100*a/b):null;return{vpip:P(z.vpip,z.h),pfr:P(z.pfr,z.h),tb:P(z.tb,z.tbo),cb:P(z.cb,z.cbo),af:z.ca+z.br>=5?Math.round(10*z.br/Math.max(1,z.ca))/10:null,wtsd:P(z.sd,z.sf),wsd:P(z.wsd,z.sd)};}
 const STAT_MAX={vpip:60,pfr:50,tb:25,cb:100,af:5,wtsd:60,wsd:100};
@@ -1839,7 +1873,7 @@ function coachAdvice(p){const z=p.st,ex=p.exo||{},S=styleOf(z),v=z&&z.h>=10?stat
  if(tried<2){add('gagne',0.9,'c\'est la base pour lire chaque coup');add('outs',0.8,'savoir compter ses chances change tout au flop');}
  else{const next=EXO_THEMES.find(t=>!ex[t.id]);if(next)add(next.id,0.5,'vous n\'avez pas encore essayé ce thème');}
  const gs=p.grades||[];if(gs.length>=4){const m=L=>L.reduce((a,b)=>a+b.g,0)/L.length,a=m(gs.slice(-3)),b=m(gs.slice(0,Math.min(3,gs.length-3)));if(a>=b+1)good.push(`vos notes progressent (de ${fmt20(b)} à ${fmt20(a)} en moyenne)`);}
- const fresh=[];for(const g of gaps){const e=ex[g.th];if(e&&e.last>=9&&e.at&&(!p.lastGame||e.at>p.lastGame)){g.w*=0.15;fresh.push(g.th);}}
+ const fresh=[];for(const g of gaps){const e=ex[g.th];if(e&&e.last>=9&&e.at&&(!p.lastGame||e.at>p.lastGame)){g.w*=0.15;fresh.push(g.th);}else if(e&&e.last>=9)g.w*=0.35;}
  gaps.sort((a,b)=>b.w-a.w);const lg=gs.length?gs[gs.length-1]:null;if(lg&&lg.g>=14)good.unshift(`votre dernière partie a eu ${fmt20(lg.g)}`);
  return{S,good:[...new Set(good)].slice(0,3),gaps:gaps.filter(g=>g.w>=0.3).slice(0,2),played:z?z.h:0,fresh};}
 function coachHTML(p,short){const A=coachAdvice(p),T=id=>EXO_THEMES.find(t=>t.id===id);
@@ -1962,6 +1996,12 @@ function exoOpen(){let el=$('exo');if(!el){el=document.createElement('div');el.i
  el.classList.add('on');exoMenu();}
 function exoClose(){voxStop();const el=$('exo');if(el)el.classList.remove('on');EX=null;progUI();}
 const LEXIQUE=[['BB','grosse blinde : la mise obligatoire qui sert d\'unité. « 20 BB » = 20 grosses blindes de tapis.'],['Outs','les cartes encore dans le paquet qui complètent votre main.'],['Équité / chances','votre pourcentage de chances de gagner le coup si toutes les cartes sont distribuées.'],['Cote du pot','ce que vous payez comparé à ce que vous pouvez gagner. Payer 10 pour un pot de 40 : il faut gagner au moins 20 % du temps.'],['Range (éventail)','l\'ensemble des mains qu\'un joueur peut avoir dans une situation, pas une seule main précise.'],['Top 20 %','les 20 % meilleures mains de départ sur les 169 possibles (paires hautes, As-Roi…).'],['Position','votre place par rapport au bouton. Parler en dernier (bouton) est un gros avantage.'],['VPIP','% des mains où vous mettez de l\'argent volontairement avant le flop. Norme : 18 à 28 %.'],['PFR','% des mains où vous relancez avant le flop. Norme : 14 à 22 %.'],['3-bet','relancer quelqu\'un qui a déjà relancé.'],['C-bet','miser au flop après avoir été le dernier à relancer avant le flop.'],['AF (agressivité)','nombre de mises et relances divisé par le nombre de fois où vous payez. Au-dessus de 2 : agressif.'],['WTSD / W$SD','% de mains allant jusqu\'à l\'abattage / % d\'abattages gagnés.'],['Contrôle du pot','ne pas gonfler le pot avec une main moyenne : on checke plutôt que de miser.'],['Relance de valeur','miser parce que des mains moins bonnes que la vôtre vont payer.'],['Bluff / semi-bluff','miser avec une main faible pour faire coucher / avec un tirage qui peut encore s\'améliorer.'],['Nash','stratégie de tapis « inattaquable » calculée par ordinateur, pour les petits tapis (moins de 15 BB).'],['ICM','en tournoi, la valeur de vos jetons en argent réel : perdre ses jetons coûte plus que gagner ne rapporte, donc on joue un peu plus serré.']];
+LEXIQUE.push(['Il faut X %','le minimum de chances de gagner pour que payer soit rentable. On le calcule avec la cote du pot : ce que vous payez ÷ le pot total une fois payé. Vos chances au-dessus : payez. En dessous : couchez-vous (sauf gros tirage ou bluff de l\'adversaire).']);
+const LXK=[[/(?<![\wÀ-ÿ])ICM(?![\wÀ-ÿ])/,'ICM'],[/(?<![\wÀ-ÿ])Nash(?![\wÀ-ÿ])/,'Nash'],[/(?<![\wÀ-ÿ])équité(?![\wÀ-ÿ])/i,'Équité / chances'],[/(?<![\wÀ-ÿ])outs(?![\wÀ-ÿ])/i,'Outs'],[/(?<![\wÀ-ÿ])top \d+(?:,\d+)?\s?%/,'Top 20 %'],[/(?<![\wÀ-ÿ])il faut (?:<[^>]+>)?\d+(?:,\d+)?\s?%/,'Il faut X %'],[/(?<![\wÀ-ÿ])cote du pot(?![\wÀ-ÿ])/i,'Cote du pot'],[/(?<![\wÀ-ÿ])ranges?(?![\wÀ-ÿ])/i,'Range (éventail)'],[/(?<![\wÀ-ÿ])c-bet(?![\wÀ-ÿ])/i,'C-bet'],[/(?<![\wÀ-ÿ])3-bet(?![\wÀ-ÿ])/i,'3-bet'],[/(?<![\wÀ-ÿ])semi-bluff(?![\wÀ-ÿ])/i,'Bluff / semi-bluff'],[/(?<![\wÀ-ÿ])position(?![\wÀ-ÿ])/i,'Position']];
+// rend les mots techniques touchables : une bulle explique le mot
+function lexify(h){if(!h)return h;const used=new Set(),ph=[];const out=String(h).replace(/(<[^>]+>)|([^<]+)/g,(m,tag,txt)=>{if(tag)return tag;for(const[re,k]of LXK){if(used.has(k))continue;txt=txt.replace(re,w=>{used.add(k);ph.push(`<button type="button" class="lxw" data-lx="${k}">${w}</button>`);return'\u0001'+(ph.length-1)+'\u0002';});}return txt;});return out.replace(/\u0001(\d+)\u0002/g,(m,i)=>ph[+i]);}
+function lexPop(k){const e=LEXIQUE.find(x=>x[0]===k);if(!e)return;let d=document.getElementById('lxpop');if(d)d.remove();d=document.createElement('div');d.id='lxpop';d.className='lxpop';d.innerHTML=`<div><b>${e[0]}</b><p>${e[1]}</p><button type="button" class="chip">Compris</button></div>`;d.onclick=ev=>{if(ev.target===d||ev.target.tagName==='BUTTON')d.remove();};document.body.appendChild(d);}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('.lxw');if(!b)return;e.preventDefault();e.stopPropagation();lexPop(b.dataset.lx);},true);
 function lexHTML(){return`<details class="lex"><summary>📖 Lexique : les mots du poker expliqués</summary><dl>${LEXIQUE.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></details>`;}
 const EXO_BAL={};function exBal(k,v){const b=EXO_BAL[k]||(EXO_BAL[k]=[0,0]),i=v?1:0;if(b[i]>b[1-i]&&Math.random()<0.85)return false;b[i]++;return true;}
 function exoMenu(){const el=$('exo'),p=progLoad(),ex=p.exo||{};EX=null;
@@ -2312,6 +2352,7 @@ function policyM(v){const P=v.pro?Object.assign({},PROK,window.__kp||{}):null;co
   if(lvl===0&&v.limpers===0){// personne n'a relancé ni suivi : on ouvre ou on se couche
    if(v.isBB&&toCall===0)return fin(p<=15&&canR?[R(3*v.bb,1,'Tout le monde a complété : on relance avec une bonne main.')]:[C(1,'On regarde le flop gratuitement.')],info);
    if(!canR&&toCall>0){const eq=eqOf(800);info.eq=eq;return fin(eq>(info.req||0)?[C(1,`Il reste seulement ${f1(toCall/v.bb)} BB à payer : avec ${pc(eq)} de chances pour ${pc(info.req)} nécessaires, on paie.`)]:[F(1,`Même pour ${f1(toCall/v.bb)} BB, ${pc(eq)} de chances ne suffit pas (il faut ${pc(info.req)}).`)],info);}
+   if(v.k===0&&toCall>0){const eq=eqOf(800);info.eq=eq;return fin(eq>(info.req||0)?[C(1,`Personne derrière, il ne reste que ${f1(toCall/v.bb)} BB à payer : avec ${pc(eq)} de chances pour ${pc(info.req)} nécessaires, on paie.`)]:[F(1,`${pc(eq)} de chances, il en faut ${pc(info.req)} : on se couche.`)],info);}
    if(eff<=15){let pp=pushPct(eff,v.k);if(v.icm){const big=v.opps.slice().sort((a,b)=>(b.stack+b.bet)-(a.stack+a.bet))[0];const n=icmNeed(v,big);if(n!=null){const cn=Math.min(v.stack+v.bet,big.stack+big.bet)/(2*Math.min(v.stack+v.bet,big.stack+big.bet)+v.pot-v.bet-big.bet);const rp=Math.max(0,n-cn);if(rp>0.01){pp*=Math.max(0.45,1-2.2*rp);info.icmRP=rp;}}}info.push=pp;return fin(p<=pp&&canR?[R(maxTo,1,`À ${f1(eff)} BB avec ${v.k} joueur${v.k>1?'s':''} derrière, on fait tapis avec le top ${f1(pp)} % : celle-ci en fait partie.`)]:[F(1,`À ${f1(eff)} BB avec ${v.k} joueur${v.k>1?'s':''} derrière, on ne fait tapis qu'avec le top ${f1(pp)} %.`)],info);}
    const op=openPct(v.k,v.hu)*(P&&v.k<=3?P.op:1);info.open=op;const size=(eff<=25?2.1:v.k<=2?2.3:2.5)*v.bb;
    if(p<=op){out.push(R(size,1,`Ouverture : ${v.pos?'en '+(MPOS_FR[v.pos]||v.pos)+', ':''}on relance le top ${f1(op)} % des mains.`));if(p<=3&&v.k>3)out.push(C(0.08,'Piège rare.'));}
@@ -2587,19 +2628,19 @@ function mRenderResult(){const T=MT,s=T.s,el=$('result');if(s.phase!=='done'||(T
  if(T.club&&s.vsh){const V=s.vsh.filter(j=>j!==0&&s.hole[j]);if(V.length)box.push('<div class="rs-ps">'+V.map(j=>`<div class="rs-p vsh"><span class="rs-n">${nm(j)}</span><span class="rs-c">${cv(s.hole[j])}</span><span class="rs-h">montre ses cartes 👀</span></div>`).join('')+'</div>');}
  if(T.club&&!T.over&&s.dealt.includes(0)&&s.hole[0]&&!(r.sd&&r.shown.includes(0)))box.push((s.vsh||[]).includes(0)?'<p class="note vshok">✓ Vos cartes sont montrées à la table.</p>':`<button type="button" class="chip vshb" id="m-show">👁 Montrer mes cartes</button>`);
  if(s.elim.length)box.push(`<p class="rs-why sm">Éliminé(s) : ${s.elim.map(j=>nm(j)+' ('+T.seats[j].place+'e)').join(', ')}</p>`);
- if(me.coach&&!T.club){const L=sess.list.filter(x=>x.h===s.h&&x.gid===T.gid);if(L.length){box.push(`<div class="rs-co vxh"><span class="rs-cl">Coach</span>${L.map(x=>`<span class="rs-k ${x.vd.lvl}">${x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗'} ${STN[x.st]}</span>`).join('')}${voxHandBtn(L)}</div>`);setTimeout(()=>voxHand('m'+T.gid+'-'+s.h,L),350);}}
+ if(me.coach&&!T.club){const L=sess.list.filter(x=>x.h===s.h&&x.gid===T.gid);if(L.length){const wi=Math.max(0,L.findIndex(x=>x.vd.lvl==='bad')>=0?L.findIndex(x=>x.vd.lvl==='bad'):L.findIndex(x=>x.vd.lvl!=='ok'));const op=L.some(x=>x.vd.lvl!=='ok')?wi:-1;box.push(`<div class="rs-co vxh"><span class="rs-cl">Coach</span>${L.map((x,k)=>`<button type="button" class="rs-k ${x.vd.lvl}${k===op?' on':''}" data-k="${k}">${x.vd.lvl==='ok'?'✓':x.vd.lvl==='mid'?'≈':'✗'} ${STN[x.st]}</button>`).join('')}${voxHandBtn(L)}</div><div class="rs-expw">${op>=0?vdExpHTML(L[op]):'<p class="rs-tip">Touchez une pastille pour voir l\'explication du coach.</p>'}</div>`);el._L=L;setTimeout(()=>voxHand('m'+T.gid+'-'+s.h,L),350);}}
  if(more.length)box.push(`<details class="rs-more"><summary>Comprendre la main</summary>${more.join('')}</details>`);
  {const x0=T.seats[0],full=T.cash?T.bl[1]*100:0;if(T.cash&&!x0.out&&!T.over&&x0.stack<full&&x0.stack>=T.bl[1])box.push(`<p class="note tup">${x0.top?'✓ Votre tapis sera rechargé à 100 BB à la prochaine main.':`Votre tapis est à ${f1(x0.stack/T.bl[1])} BB. <button class="chip" data-top="1">Recharger à 100 BB (+${fmt(full-x0.stack)} jetons)</button>`}</p>`);}
  const end=!!T.over,live=!!T.club&&!end,lp=live?(r.sd?6:4):me.pause;const auto=live||(me.pause>0&&!end&&!T.view);box.push(`<div class="next">${live?`<p class="note nxt" style="flex:1;margin:auto 0">Main suivante dans <b id="cd">${lp}</b> s…</p>`:''}${s.rid?`<button class="big b-dark rv" data-rid="${s.rid}" aria-label="Revoir la main" title="Revoir la main">↺ Revoir</button>`:''}<button class="big b-gold nxb" data-next="1"${live||(T.view&&!end)?' hidden':''}>${end?'Voir le classement':'Main suivante'}${auto&&!live?` <span id="cd">(${me.pause})</span><i class="cdbar" id="cdbar"></i>`:''}</button></div>`);
- el.innerHTML=box.join('');rsFit(el);if(live&&(!mNxAt||mNxAt.k!==T.gid+'-'+s.h))mNxAt={k:T.gid+'-'+s.h,at:Date.now()+lp*1000};let left=live?Math.max(0,Math.ceil((mNxAt.at-Date.now())/1000)):lp;{const c0=$('cd');if(live&&c0)c0.textContent=left;}const go=()=>{clearInterval(mNextT);if(end){T.showOver=true;if(T.view&&CL){CL.showOver=true;if(MT)MT.showOver=true;}mRender();return;}mContinue();};
+ el.innerHTML=box.join('');rsFit(el);el.querySelectorAll('.rs-k[data-k]').forEach(b=>b.onclick=()=>{const L=el._L;if(!L)return;el.querySelectorAll('.rs-k').forEach(o=>o.classList.toggle('on',o===b));const w=el.querySelector('.rs-expw');if(w)w.innerHTML=vdExpHTML(L[+b.dataset.k]);});if(live&&(!mNxAt||mNxAt.k!==T.gid+'-'+s.h))mNxAt={k:T.gid+'-'+s.h,at:Date.now()+lp*1000};let left=live?Math.max(0,Math.ceil((mNxAt.at-Date.now())/1000)):lp;{const c0=$('cd');if(live&&c0)c0.textContent=left;}const go=()=>{clearInterval(mNextT);if(end){T.showOver=true;if(T.view&&CL){CL.showOver=true;if(MT)MT.showOver=true;}mRender();return;}mContinue();};
  el.querySelector('[data-next]').onclick=go;{const sb=el.querySelector('#m-show');if(sb)sb.onclick=()=>{sb.disabled=true;sb.textContent='Envoi…';if(typeof clShowMine==='function')clShowMine();};}{const tb=el.querySelector('[data-top]');if(tb)tb.onclick=()=>{if(T.view&&typeof clSendA==='function'){clSendA({t:'tu',h:s.h});}else{T.seats[0].top=true;if(T.club&&T.club.host)clubPush();}tb.parentNode.textContent='✓ Votre tapis sera rechargé à 100 BB à la prochaine main.';};}clearInterval(mNextT);const rv=el.querySelector('.rv');if(rv)rv.onclick=()=>{if(!live){clearInterval(mNextT);const cd=$('cd');if(cd)cd.remove();const cb=$('cdbar');if(cb)cb.remove();}showReplay(handById(rv.dataset.rid));};if(auto)mNextT=setInterval(()=>{if(!live&&voxBusy())return;left=Math.max(0,left-1);const cd=$('cd');if(cd)cd.textContent=live?left:'('+left+')';{const cb=$('cdbar');if(cb)cb.style.transform='scaleX('+(lp?left/lp:0)+')';}if(left<=0){if(live&&T.view){clearInterval(mNextT);return;}go();}},1000);}
 // téléphone : le panneau de résultat s'arrête sous le tableau, pour que les cartes restent lisibles
 function rsFit(el){el.style.maxHeight='';if(getComputedStyle(el).position!=='fixed')return;const bd=$('board');if(!bd)return;const r=bd.getBoundingClientRect();if(r.bottom>0)el.style.maxHeight=Math.max(230,Math.round(innerHeight-r.bottom-8))+'px';}
 addEventListener('resize',()=>{const el=$('result');if(el&&!el.hidden)rsFit(el);});
 function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coach||!T||!T.s||T.club){el.hidden=true;cl.hidden=true;return;}el.hidden=false;const s=T.s,h=s.hole[0];
- const parts=[`<h3>Coach <small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
+ const parts=[`<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Règles d'or</button><small>${sess.dec?`${Math.round(sess.good)}/${sess.dec} bonnes décisions`:'Il analyse chacune de vos décisions'}</small></h3>`];
  if(h&&!T.seats[0].out){const b5=best5(h.concat(s.board)),d=draws(h,s.board);
-  parts.push(`<dl class="kv"><dt>Votre main</dt><dd>${s.board.length?describe(b5.v,b5.five):'Main de départ : top '+f1(RANKPCT[clsOf(h)])+' %'}</dd>${s.pos[0]?`<dt>Position</dt><dd>${MPOS_FR[s.pos[0]]||s.pos[0]}</dd>`:''}${d.outs&&s.board.length&&s.board.length<5?`<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(s.board.length===3?4:2))} %</dd>`:''}</dl>`);}
+  parts.push(`<dl class="kv"><dt>Votre main</dt><dd>${s.board.length?describe(b5.v,b5.five):'Main de départ : top '+f1(RANKPCT[clsOf(h)])+' %'}</dd>${s.pos[0]?`<dt>Position</dt><dd>${MPOS_FR[s.pos[0]]||s.pos[0]}</dd>`:''}${d.outs&&s.board.length&&s.board.length<5?`<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(s.board.length===3&&!(mCoachPol&&mCoachPol.info.toCall>0)?4:2))} %${s.board.length===3?(mCoachPol&&mCoachPol.info.toCall>0?' pour la prochaine carte (on paie une carte à la fois : ×2)':' en allant jusqu\'à la river (×4)'):''}</dd>`:''}</dl>`);}
  const key=s.h+'-'+s.n;let line=null;
  if(mMyTurn()&&mCoachPol&&mCoachKey===key){const i=mCoachPol.info;
   if(i.toCall>0)parts.push(`<dl class="kv" style="margin-top:6px"><dt>Cote du pot</dt><dd>payer ${fmt(i.toCall)} pour un pot de ${fmt(i.T+i.toCall)} → il faut <span style="white-space:nowrap">${pc(i.req)}</span></dd>${i.adj!=null&&i.adj>(i.need||i.req)+0.02?`<dt>Face à une mise</dt><dd>il faut plutôt <b>${pc(i.adj)}</b> : ses mises sont souvent plus fortes que la moyenne${(i.T&&0)||''}</dd>`:''}${i.need!=null?`<dt>Avec l'ICM</dt><dd>il faut <b>${pc(i.need)}</b> : en tournoi, perdre son tapis coûte plus cher que doubler ne rapporte</dd>`:''}</dl>`);
@@ -2609,9 +2650,9 @@ function mRenderCoach(){const el=$('coach'),cl=$('cline');const T=MT;if(!me.coac
   if(hintOn){const b=mCoachPol.opts[0];parts.push(`<div class="vd ok" data-vox>${voxBtn()}<b>Un expert jouerait : ${label(b)}</b>${b.why}${mCoachPol.opts[1]?` <span class="note">(parfois : ${label(mCoachPol.opts[1])})</span>`:''}</div>`);}
   else parts.push(`<button class="hint" id="hint">Que ferait un expert ?</button>`);
   const main=h?(s.board.length?describe(best5(h.concat(s.board)).v,best5(h.concat(s.board)).five):'top '+f1(RANKPCT[clsOf(h)])+' %'):'';
-  line=[`<b>${main}</b>`];if(i.eq!=null)line.push(`chances <b>${pc(i.eq)}</b>`);if(i.toCall>0)line.push(`il faut <b>${pc(coachThr(i))}</b>`);}
+  line=[lexify(`<b>${main}</b>`)];if(i.eq!=null)line.push(`<button type="button" class="lxw" data-lx="Équité / chances">chances</button> <b>${pc(i.eq)}</b>`);if(i.toCall>0)line.push(`<button type="button" class="lxw" data-lx="Il faut X %">il faut</button> <b>${pc(coachThr(i))}</b>`);}
  if(coachVd){const v=coachVd;parts.push(`<div class="vd ${v.lvl}" data-vox>${voxBtn()}<b>${v.lvl==='ok'?'✓ Bonne décision':v.lvl==='mid'?'≈ Défendable':'✗ À améliorer'}${v.st!=null?' <small style="opacity:.7;font-weight:400">(votre dernière décision, '+(STN[v.st]||'').toLowerCase()+')</small>':''}</b>${v.why}</div>`);}
- el.innerHTML=parts.join('');const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;mRenderCoach();};
+ el.innerHTML=lexify(parts.join(''));const hb=$('hint');if(hb)hb.onclick=()=>{hintOn=true;mRenderCoach();};
  if(line){cl.hidden=false;cl.innerHTML=`<span>${line.join(' · ')}</span><button type="button" id="clbtn">${hintOn?'Expert : '+label(mCoachPol.opts[0]):'Conseil'}</button>`;$('clbtn').onclick=()=>{const o=mCoachPol&&mCoachPol.opts[0],sl=$('slider');if(o&&o.a==='r'&&sl&&o.to){sl.value=o.to;if(sl.oninput)sl.oninput();}if(!hintOn){hintOn=true;mRenderCoach();}else $('coach').scrollIntoView({behavior:'smooth',block:'start'});};}else cl.hidden=true;}
 function clubReport(T,again,onMenu){if(!T)return;T.reported=true;const s=T.s,x0=T.seats[0],cash=!!T.cash;
  if(!T.repCtx)T.repCtx={fmt:T.fk,club:true,mode:cash?'c':'t',skill:'exp',N:T.N||T.seats.length,place:x0.place||(T.over&&T.over.win?1:0),win:!!(T.over&&T.over.win),out:!!x0.out,itm:false,hands:s?s.h:0,gid:T.gid,abandon:!cash&&!T.over&&!x0.out,cashBB:cash?(x0.stack+(s&&s.phase!=='done'?s.contrib[0]:0)-(x0.buy||0)*T.bl[1]*100)/T.bl[1]:0};
