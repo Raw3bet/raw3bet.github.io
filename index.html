@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261208171936">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261208172015">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -183,7 +183,7 @@ button.rs-k{font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}button.
 @keyframes flashsec{0%{box-shadow:0 0 0 3px var(--gold)}100%{box-shadow:0 0 0 3px transparent}}.flash{animation:flashsec 1.6s ease-out}
 .bigcode{font:700 24px/1 'Barlow Condensed',sans-serif;letter-spacing:.18em;color:var(--gold);padding:2px 10px;border:1px solid rgba(232,193,90,.4);border-radius:8px;display:inline-block;margin:0 4px;vertical-align:middle}
 /* cartes cachées : on les regarde en maintenant le doigt appuyé */
-.peekb span{display:block;font:800 10px/1 Barlow;letter-spacing:.08em;text-transform:uppercase;margin-top:1px}.peekb{display:none;position:absolute;z-index:41;right:3%;left:auto;bottom:4%;width:58px;height:58px;padding:0;font-size:22px;line-height:1;border-radius:50%;border:1px solid rgba(232,193,90,.5);background:rgba(10,12,14,.92);color:var(--gold);font:700 14px Barlow;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.peekb span{display:inline;font:800 12px/1 Barlow;letter-spacing:.06em;text-transform:uppercase;margin-left:4px;vertical-align:1px}.peekb{display:none;position:absolute;z-index:41;left:50%;top:auto;bottom:4%;width:auto;height:30px;padding:0 12px;font-size:15px;line-height:28px;border-radius:15px;white-space:nowrap;border:1px solid rgba(232,193,90,.5);background:rgba(10,12,14,.92);color:var(--gold);font:700 14px Barlow;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 body.hidec #game.on .peekb{display:block}body.hidec .ms.me .mc,body.hidec .ms.me .pod{pointer-events:auto;cursor:pointer}body.hidec.peek .peekb{background:var(--gold);color:#111}
 body.hidec #c0,body.hidec .ms.me .mc,body.hidec .ms.me .pod{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none;cursor:pointer}
 body.hidec:not(.peek) #c0 .cd:not(.back):not(.slot),body.hidec:not(.peek) .ms.me .mc .cd:not(.back):not(.slot){background:repeating-linear-gradient(45deg,#7d0f1d 0 5px,#5c0914 5px 10px)!important;box-shadow:inset 0 0 0 3px #fff,0 5px 12px rgba(0,0,0,.45)!important}
@@ -1427,6 +1427,11 @@ const me=Object.assign({nick:'',felt:'',av:'a0',decor:'vert',four:false,mode:'t'
 const saveMe=()=>{try{localStorage.setItem('hu-me',JSON.stringify(me))}catch(e){}};
 let G=null,link=null,bot=null,lastKey='',solo=false;
 const sess={dec:0,good:0,hands:0,startStack:0,bb:0,list:[]};
+// le bouton « Voir » se place juste au-dessus de mes cartes : il ne cache aucun autre joueur
+function placePeek(){const b=$('peekb');if(!b||!me.hide||!$('game').classList.contains('on'))return;const tb=b.offsetParent;const c=[...document.querySelectorAll('.ms.me .mc,#c0')].find(e=>e.offsetParent&&e.getBoundingClientRect().width>0);if(!tb||!c)return;
+ const R=tb.getBoundingClientRect(),r=c.getBoundingClientRect(),w=b.offsetWidth||70,h=b.offsetHeight||30;let x=r.left-R.left+r.width/2-w/2,y=r.top-R.top-h-6;if(y<4)y=r.bottom-R.top+4;
+ x=Math.max(4,Math.min(R.width-w-4,x));b.style.left=Math.round(x)+'px';b.style.top=Math.round(y)+'px';b.style.bottom='auto';}
+setInterval(placePeek,500);addEventListener('resize',placePeek);
 function applyHide(){document.body.classList.toggle('hidec',!!me.hide);if(!me.hide)document.body.classList.remove('peek');}
 // voir ses cartes cachées : maintenir le doigt (elles se recachent en relâchant) ou simple toucher (visibles 4 secondes, re-toucher pour cacher)
 (function(){let t0=0,tm=null,wasOn=false;const B=document.body,hide=()=>{clearTimeout(tm);tm=null;B.classList.remove('peek');};
