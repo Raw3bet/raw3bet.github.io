@@ -1,8 +1,8 @@
 {
  "name": "3Bet-poker",
  "short_name": "3Bet-poker",
- "description": "Texas Hold'em entre amis et contre des robots, avec un coach. Jetons fictifs.",
- "lang": "fr",
+ "description": "Texas Hold'em con amigos y contra bots, con un coach. Fichas ficticias.",
+ "lang": "es",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
