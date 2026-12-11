@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d10"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261211112240">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="3Bet-poker"><meta name="build" content="20261211113459">
 <title>3Bet-poker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
@@ -704,6 +704,7 @@ body[data-cards=ce] .cd em,.cs-ce .cd em{left:0;right:0;bottom:6%;text-align:cen
 .pttsheet .pts-n{margin-top:12px;font-size:11.5px}
 @media (orientation:landscape) and (max-height:520px){#pttfeed{bottom:calc(env(safe-area-inset-bottom,0px) + 70px);left:72px;right:40%}#pttw{bottom:calc(env(safe-area-inset-bottom,0px) + 70px);left:8px}#ptt{width:54px;height:54px}}
 body:has(#over.on) #pttw,body:has(.rp-wrap.on) #pttw{display:none}
+.bankbox .bk-adv{text-align:left!important;display:block}.bankbox .bk-adv b{display:inline!important;margin:0!important;font-size:inherit!important;padding:0!important}
 .bankbox{margin:8px 0;padding:10px;border-radius:12px;background:#ffffff0d;border:1px solid #f0c45c44}
 .bk-h{font-size:15px;margin-bottom:6px}.bk-h b{color:var(--gold)}
 .bk-t .chip{display:flex;flex-direction:column;align-items:center;line-height:1.15;padding:6px 9px}.bk-t .chip small{font-size:10.5px;opacity:.75}.bk-t .chip[data-low]{opacity:.45}
@@ -785,6 +786,7 @@ d.onclick=e=>{const b=e.target.closest('[data-l]');if(b)setLang(b.dataset.l);};n
   <button class="hubt h-open" data-go="ch-open"><span class="hi">🃏</span><span class="hx"><b>Mesas abiertas <em id="open-n" class="opn" hidden></em></b><small>Partidas en curso en las que puedes sentarte.</small></span><span class="hc">›</span></button>
   <button class="hubt h-mtt" data-go="ch-mtt"><span class="hi">🏆</span><span class="hx"><b>Torneo multimesa</b><small>De 2 a 60 jugadores en varias mesas, estructuras listas o a medida.</small></span><span class="hc">›</span></button>
   <button class="hubt h-solo" data-go="ch-solo"><span class="hi">🤖</span><span class="hx"><b>Jugar contra bots</b><small>De principiante a experto, cuando quieras.</small></span><span class="hc">›</span></button>
+  <button class="hubt h-bank" id="hub-bank" type="button"><span class="hi">💰</span><span class="hx"><b>Mi bankroll</b><small id="hub-bank-s">Tus fichas ficticias, las 6 mesas y las fichas gratis del día.</small></span><span class="hc">›</span></button>
   <button class="hubt h-quiz" data-go="ch-exo"><span class="hi">🧠</span><span class="hx"><b>Quiz y ejercicios</b><small>10 preguntas por tema, cada respuesta explicada.</small></span><span class="hc">›</span></button>
   <button class="hubt h-calc" id="hub-calc" type="button"><span class="hi">🧮</span><span class="hx"><b>Calculadora</b><small>Tus probabilidades de ganar, tus outs, pagar o retirarte, qué manos jugar.</small></span><span class="hc">›</span></button>
   <button class="hubt h-share" id="hub-share" type="button"><span class="hi">📤</span><span class="hx"><b>Compartir con un amigo</b><small>Envía la app por WhatsApp, SMS, e-mail… y jugad juntos.</small></span><span class="hc">›</span></button>
@@ -823,7 +825,7 @@ d.onclick=e=>{const b=e.target.closest('[data-l]');if(b)setLang(b.dataset.l);};n
    <div>
     <div class="f">Modo de juego<div class="chips" id="modes"></div></div>
     <div id="opt-t"><div class="f">Stack inicial<div class="chips" id="stacks"></div></div><div class="f">Subida de ciegas<div class="chips" id="speeds"></div></div></div>
-    <div id="opt-c" hidden><div class="f">Ciegas<div class="chips" id="cblinds"></div></div><p class="note">Cave de 100 grosses blindes prise sur votre bankroll, recave automatique tant qu'il vous reste des jetons.</p></div>
+    <div id="opt-c" hidden><div class="f">Ciegas<div class="chips" id="cblinds"></div></div><p class="note">Entrada de 100 ciegas grandes tomada de tu bankroll, recompra automática mientras te queden fichas.</p></div>
     <div class="f">Tiempo para jugar<div class="chips" id="timers"></div></div>
     <div class="f">Pausa después de cada mano<div class="chips" id="pauses"></div></div>
    </div>
@@ -1484,7 +1486,7 @@ $('create').onclick=host;
 // chaque bouton de l'accueil ouvre son propre écran (comme une appli), « ‹ Accueil » pour revenir
 function showView(id){if(id==='ch-mtt')setTimeout(()=>{try{if(!$('mtcr').children.length)mtCreateUI();}catch(e){}},0);const L=$('lobby');document.querySelectorAll('#lobby .vsel,#lobby .vin').forEach(e=>e.classList.remove('vsel','vin'));const t=id&&$(id);L.classList.toggle('one',!!t);
  if(t){t.classList.add('vsel');if(t.parentElement&&t.parentElement.classList.contains('choices'))t.parentElement.classList.add('vin');const h2=t.querySelector('h2');if(h2){h2.tabIndex=-1;try{h2.focus({preventScroll:true});}catch(e){}}}try{window.scrollTo(0,0);}catch(e){}}
-document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showView(b.dataset.go));$('hub-calc').onclick=()=>calcOpen();$('hub-share').onclick=()=>shareOpen();$('vback').onclick=()=>showView(null);setTimeout(()=>funTip(),0);
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>showView(b.dataset.go));$('hub-calc').onclick=()=>calcOpen();$('hub-bank').onclick=()=>{me.mode='c';if(me.fmt==='x3')me.fmt='m6';saveMe();lobbyUI();showView('ch-solo');setTimeout(()=>{const e=$('bankbox');if(e)e.scrollIntoView({block:'start',behavior:'smooth'});},120);};$('hub-share').onclick=()=>shareOpen();$('vback').onclick=()=>showView(null);setTimeout(()=>funTip(),0);
 $('exob').onclick=()=>{needNick();exoOpen();};
 $('ccreate').onclick=()=>clubHost();
 $('o-showlv').checked=me.showLv!==false;$('o-showlv').onchange=()=>{me.showLv=$('o-showlv').checked;saveMe();myLvC.t=0;if(typeof clubPres==='function'&&CL)clubPres();if(MT)mRender();};
@@ -2981,7 +2983,11 @@ function bkAdvice(b,t){const cave=t[2]*100,nc=b.bal/cave,rec=[...BK_TIERS].rever
  if(nc<20)return['mid',base+' '+L3(`Prudence : les bons joueurs gardent environ 20 caves pour encaisser la malchance.${rec!==t?` Table conseillée : <b>${bkTn(rec)}</b>.`:''}`,`Be careful: good players keep about 20 buy-ins to absorb bad luck.${rec!==t?` Suggested table: <b>${bkTn(rec)}</b>.`:''}`,`Prudencia: los buenos jugadores guardan unas 20 entradas para aguantar la mala suerte.${rec!==t?` Mesa aconsejada: <b>${bkTn(rec)}</b>.`:''}`)];
  return['ok',base+' '+L3('Réserve confortable : vous pouvez jouer sereinement ici.','Comfortable cushion: you can play here with peace of mind.','Reserva cómoda: puedes jugar aquí con tranquilidad.')+(rec!==t&&BK_TIERS.indexOf(rec)>BK_TIERS.indexOf(t)?' '+L3(`Vous pourriez monter à la table <b>${bkTn(rec)}</b>.`,`You could move up to the <b>${bkTn(rec)}</b> table.`,`Podrías subir a la mesa <b>${bkTn(rec)}</b>.`):'')];}
 function bkHTML(){const b=bkLoad();return`<div class="bk-sum">💰 <b>${fmt(Math.round(b.bal+(b.seat?b.seat.amt:0)))}</b> ${L3('jetons fictifs','play chips','fichas ficticias')} <small>· ${L3('record','best','récord')} ${fmt(Math.round(b.peak||0))}${b.n?` · ${b.n} ${L3('session(s) en cash game','cash game session(s)','sesión(es) de cash')}`:''}</small></div>`;}
-function bkUI(){const el=$('bankbox');if(!el)return;const on=me.mode==='c'&&(me.fmt||'hu')!=='x3';el.hidden=!on;if(!on)return;bkReconcile();const b=bkLoad();
+function bkUI(){const el=$('bankbox');if(!el)return;bkReconcile();const b=bkLoad();
+ const hs=$('hub-bank-s');if(hs)hs.innerHTML=L3(`<b>${fmt(Math.round(b.bal))} jetons</b> fictifs · 6 tables · jetons gratuits du jour`,`<b>${fmt(Math.round(b.bal))} chips</b> (play money) · 6 tables · free daily chips`,`<b>${fmt(Math.round(b.bal))} fichas</b> ficticias · 6 mesas · fichas gratis del día`);
+ el.hidden=false;const on=me.mode==='c'&&(me.fmt||'hu')!=='x3';
+ if(!on){el.innerHTML=`<div class="bk-h">💰 ${L3('Votre bankroll','Your bankroll','Tu bankroll')} : <b>${fmt(Math.round(b.bal))}</b> ${L3('jetons','chips','fichas')}</div><p class="note">${L3('Elle sert en <b>cash game</b> : chaque table prend sa cave sur votre bankroll.','It is used in <b>cash games</b>: each table takes its buy-in from your bankroll.','Se usa en <b>cash game</b>: cada mesa toma su entrada de tu bankroll.')}</p><button type="button" class="chip bk-ref" id="bkgo">💵 ${L3('Jouer avec ma bankroll (cash game)','Play with my bankroll (cash game)','Jugar con mi bankroll (cash game)')}</button>`;
+  $('bkgo').onclick=()=>{me.mode='c';if(me.fmt==='x3')me.fmt='m6';saveMe();lobbyUI();};return;}
  if(!bkTier(me.bl))me.bl=[BK_TIERS[0][1],BK_TIERS[0][2]];const t=bkTier(me.bl),[lv,adv]=bkAdvice(b,t);
  const left=Math.max(0,BK_DAY-(Date.now()-(b.last||0))),hh=Math.ceil(left/36e5);
  const ref=bkCanRefill(b)?`<button type="button" class="chip bk-ref" id="bkref">🎁 ${L3(`Recevoir ${fmt(BK_REF)} jetons gratuits`,`Get ${fmt(BK_REF)} free chips`,`Recibir ${fmt(BK_REF)} fichas gratis`)}</button>`:b.bal<=BK_REFMAX?`<small class="note">🎁 ${L3(`Prochains jetons gratuits dans ${hh} h.`,`Next free chips in ${hh} h.`,`Próximas fichas gratis en ${hh} h.`)}</small>`:'';
