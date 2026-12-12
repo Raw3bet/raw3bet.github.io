@@ -1,0 +1,18 @@
+name = "raw3bet-server"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[durable_objects.bindings]]
+name = "TABLE"
+class_name = "Table"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Table"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "raw3bet"
+database_id = "A-REMPLACER-APRES-CREATION"   # donné par : npx wrangler d1 create raw3bet
+
+# Secret à créer une fois (jamais dans ce fichier) : npx wrangler secret put AUTH_SECRET

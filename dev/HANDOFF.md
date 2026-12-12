@@ -116,7 +116,7 @@ Ce choix a été validé par le propriétaire : **Cloudflare Workers + Durable O
 7. **Tests de charge :** 100, puis 250, 500 et 1 000 joueurs simulés.
 8. **Ensuite seulement : le premium** (essai de 10 jours, paiement Paddle ou Lemon Squeezy, cadenas ⭐), puis une publicité discrète si Google l'accepte (le poker en argent fictif compte comme « casino social » chez Google).
 
-**Où en est ce chantier :** voir `dev/server/README.md`, mis à jour au fil de l'eau.
+**Où en est ce chantier (12/12/2026) :** une **première version fonctionne en local** (étapes 1 à 3 en partie) : comptes invités signés, table qui fait autorité dans un Durable Object (mélange, distribution, validation des actions, pots annexes, chrono, cartes envoyées seulement à leur propriétaire), bankroll en registre dans D1, historique des mains. Testé : ~4 000 mains au hasard sans un jeton perdu, et une partie complète à 3 joueurs contre `wrangler dev` avec bankroll conservée au centime près. **Pas encore fait :** mise en ligne sur Cloudflare (compte du propriétaire nécessaire), branchement de l'appli, tournois, robots côté serveur, XP/classement, tests de charge. Détails, commandes et liste précise : `dev/server/README.md`.
 
 **Ce que le propriétaire devra faire (guidé écran par écran) :**
 - créer le compte Cloudflare, activer Workers Paid et relier le dépôt GitHub ;
