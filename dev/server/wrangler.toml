@@ -13,6 +13,6 @@ new_sqlite_classes = ["Table"]
 [[d1_databases]]
 binding = "DB"
 database_name = "raw3bet"
-database_id = "A-REMPLACER-APRES-CREATION"   # donné par : npx wrangler d1 create raw3bet
+database_id = "521d6b14-257d-47dc-bfa7-a98f8394d5d3"
 
 # Secret à créer une fois (jamais dans ce fichier) : npx wrangler secret put AUTH_SECRET

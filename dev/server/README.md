@@ -11,7 +11,7 @@
 | `src/bank.js` | Bankroll en centimes d'euros fictifs sous forme de **registre** (table `ledger`) : 200 € au départ, recharge 50 €/24 h sous 100 €, débit atomique (refusé si solde insuffisant). |
 | `src/index.js` | Le Worker (routes HTTP) + le Durable Object `Table` (une instance par table, WebSocket, chrono d'action 25 s via `alarm`, main suivante après 3,5 s, cave débitée à l'assise, jetons recrédités au départ, historique des mains dans D1). |
 | `schema.sql` | Tables D1 : `accounts`, `ledger`, `hands`. |
-| `wrangler.toml` | Configuration Cloudflare. `database_id` est à remplir après `wrangler d1 create`. |
+| `wrangler.toml` | Configuration Cloudflare. `database_id` = base D1 « raw3bet » créée par le propriétaire le 12/12. |
 | `test/holdem.test.js` | 400 tables au hasard, ~4 000 mains : aucun jeton créé ni perdu, actions hors tour refusées, cartes cachées, pot annexe exact. |
 | `test/e2e.test.js` | Test de bout en bout contre `wrangler dev` : 3 joueurs, jeton falsifié refusé, pseudo piégé nettoyé, cave prélevée, mains jouées, cartes adverses jamais visibles, bankroll totale conservée, recharge refusée au-dessus de 100 €. |
 
