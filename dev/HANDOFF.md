@@ -124,6 +124,8 @@ Ce choix a été validé par le propriétaire : **Cloudflare Workers + Durable O
 
 ## 7. Autres choses à faire
 
+- **Bêta-test (prioritaire après la réunion de jeudi) :** tout est prêt dans `dev/BETA.md` : 50 inscrits / 15 jours, barème de points, lots en premium façon tournoi, texte d'annonce et règlement rédigés. Reste : formulaires Google, bouton « Signaler un bug », écusson « Bêta-testeur 2026 ».
+
 - **Bêta privée** avec 4 ou 5 amis sur de vrais téléphones. Le propriétaire doit l'organiser ; c'est la priorité côté humain.
 - Coach : il reste quelques situations discutables, listées par les testeurs.
 - Une longue partie contre des robots débutants rapporte encore beaucoup d'XP.
