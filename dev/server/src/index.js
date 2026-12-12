@@ -29,9 +29,24 @@ async function user(req, env, url) {
   return verify(env.AUTH_SECRET, tok);
 }
 
+// La base se prépare toute seule au premier appel (plus besoin de taper du SQL à la main).
+let schemaReady = null;
+const SCHEMA = [
+  'CREATE TABLE IF NOT EXISTS accounts (id TEXT PRIMARY KEY, nick TEXT NOT NULL, created INTEGER NOT NULL, xp INTEGER NOT NULL DEFAULT 0)',
+  'CREATE TABLE IF NOT EXISTS ledger (id INTEGER PRIMARY KEY AUTOINCREMENT, account TEXT NOT NULL, delta INTEGER NOT NULL, reason TEXT NOT NULL, ref TEXT, ts INTEGER NOT NULL)',
+  'CREATE INDEX IF NOT EXISTS ledger_acc ON ledger(account)',
+  'CREATE TABLE IF NOT EXISTS hands (id INTEGER PRIMARY KEY AUTOINCREMENT, tbl TEXT NOT NULL, no INTEGER NOT NULL, data TEXT NOT NULL, ts INTEGER NOT NULL)',
+  'CREATE INDEX IF NOT EXISTS hands_tbl ON hands(tbl)',
+];
+function ensureSchema(env) {
+  if (!schemaReady) schemaReady = env.DB.batch(SCHEMA.map(s => env.DB.prepare(s))).catch(e => { schemaReady = null; throw e; });
+  return schemaReady;
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    await ensureSchema(env);
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors(req) });
     const p = url.pathname;
     try {

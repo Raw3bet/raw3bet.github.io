@@ -39,7 +39,7 @@ Résultats au 12/12 : `holdem.test.js` OK (4 018 mains, 1 581 avec pot annexe) ;
 ## Mise en ligne (à faire par le propriétaire, guidé)
 1. Créer un compte Cloudflare, activer **Workers Paid** (5 $/mois).
 2. `npx wrangler d1 create raw3bet` → copier le `database_id` dans `wrangler.toml`.
-3. `npx wrangler d1 execute raw3bet --remote --file=schema.sql`
+3. (Plus nécessaire : le serveur crée lui-même ses tables au premier appel, voir `ensureSchema` dans `src/index.js`. `schema.sql` reste comme référence.)
 4. `npx wrangler secret put AUTH_SECRET` (une longue chaîne aléatoire, jamais dans le dépôt).
 5. Dans le tableau de bord Cloudflare : Workers → le worker → Settings → Build → **Connect to Git** → dépôt `Raw3bet/raw3bet.github.io`, dossier racine `dev/server`. Ensuite chaque `git push` déploie tout seul.
 
