@@ -1,0 +1,8 @@
+{"d0":["Modo TV"],
+"d1":["La mesa en grande en la tele, tus cartas en tu teléfono."],
+"d2":["<div class=\"pg-head\"><div class=\"pg-lvl\"><div class=\"pg-num\">","</div><div><small>Nivel</small><b>","</b></div></div><div class=\"pg-xp\"><div class=\"xpbar\"><i style=\"width:","%\"></i></div><small>"," / "," XP · "," XP en total</small></div></div>\n <div class=\"pg-stats\"><div><b>","</b><span>partidas</span></div><div><b>","</b><span>victorias</span></div><div><b>","</b><span>nota media (últimas 5)</span></div><div><b>","</b><span>buenas decisiones</span></div></div>\n ","","\n ","\n <div class=\"pg-bh\"><small>Insignias · ","/","</small></div><div class=\"pg-badges\">","</div><p class=\"note pg-bd\" id=\"pg-bd\" aria-live=\"polite\">Toca una insignia para ver cómo conseguirla.</p><div class=\"pg-bh\"><small>Tu estilo de juego</small></div>","<div class=\"pg-bh\"><small>Tus estadísticas de juego</small></div>","","<div class=\"pg-bh\"><small>Tus últimas manos</small></div>",""],
+"d3":["Victoria entre amigos 🏆"],
+"d4":["Partida entre amigos"],
+"d5":["Partida"],
+"d6":["<div class=\"pg-bh\"><small>📋 Mis resúmenes de partida</small></div><div class=\"pg-reps\">","</div>"],
+"d7":["<span class=\"lbs\"><button type=\"button\" class=\"chip lgb\" id=\"lgb\">💰 Las cuentas</button><button type=\"button\" class=\"chip lgb\" id=\"lgtv\">📺 Tele</button>","","</span>"]}

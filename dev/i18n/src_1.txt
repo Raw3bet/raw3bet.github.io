@@ -1,0 +1,357 @@
+0	Joueur
+1	action invalide reçue
+2	partage de ⟦⟧
+3	 (⟦⟧ se couche)
+4	<b>Accès en lecture seule.</b> Votre compte peut voir cette page mais pas jouer. Le créateur doit vous inviter par e-mail avec le droit « Éditeur » (menu Partager).
+5	Adversaire
+6	Moi
+7	Vert casino
+8	Bleu nuit
+9	Bordeaux
+10	Carbone
+11	Violet royal
+12	Turquoise
+13	Rouge vif
+14	Bleu roi
+15	Gris acier
+16	Ambre
+17	Gros index
+18	Classique
+19	Centré
+20	Couleurs pleines
+21	J · Q · K (comme en ligne)
+22	Visibles
+23	Cachées (appuyer pour voir)
+24	Tête-à-tête
+25	Table de 10
+26	Débutant
+27	Régulier
+28	Expert
+29	Mélange
+30	Débutants : ils jouent trop de mains, paient beaucoup et bluffent rarement. Pour apprendre à miser pour la valeur.
+31	Réguliers : jeu solide et sérieux, mais prévisible : ils bluffent peu et ne s'adaptent pas à vous.
+32	Experts : stratégie Nash en tapis court, ranges et équité, bluffs équilibrés ; ils s'adaptent à votre style.
+33	Champions 👑 : le niveau le plus fort. Ils comparent plusieurs tailles de mise à chaque coup, choisissent la plus rentable et repèrent si vous vous couchez trop souvent pour en profiter. Testés sur des milliers de mains : ils battent les Experts. Bonne chance !
+34	Mélange : débutants, réguliers et experts à la même table (en tête-à-tête, niveau tiré au hasard). Le niveau de chacun est affiché sur son portrait.
+35	Affronter le robot 
+36	débutant
+37	régulier
+38	Lancer un Expresso
+39	Lancer une table 6 max
+40	Lancer une table de 10
+41	Tournoi
+42	Cash game
+43	💵 Cash game
+44	Illimité
+45	Jusqu'à mon clic
+46	Joueur
+47	Impossible d'envoyer les coups : votre ami doit être invité à cette page avec un droit de participation (pas seulement en lecture).
+48	En attente de votre ami…
+49	Connexion à la table…
+50	Accès en lecture seule : le créateur doit vous inviter par e-mail avec le droit « Éditeur » (menu Partager), puis rouvrez le lien.
+51	Le jeu à deux fonctionne sur claude.ai, en étant connecté.
+52	Impossible de se connecter à la table.
+53	<b>Le créateur de la table n'est pas sur la page.</b> Il doit garder la page du poker ouverte, écran allumé. Dès qu'il revient, la partie démarre toute seule.
+54	Copié !
+55	Robot 
+56	Viens jouer au poker avec moi sur 3Bet-poker 🃏♠️ Gratuit, en jetons fictifs, entre amis ou contre des robots, avec un coach pour progresser.
+57	Partager l'appli
+58	Une partie de poker ?
+59	Messenger
+60	Telegram
+61	Facebook
+62	Autres…
+63	Copier
+64	<div class="shc"><div class="shg"></div><div class="shh"><img src="⟦⟧" alt="" onerror="this.remove()"><div><b>Partager 3Bet-poker</b><small>Invitez vos amis à vous rejoindre</small></div><button class="x" id="sh-x" aria-label="Fermer">✕</button></div>⏎ <div class="shl">⟦⟧<button class="sho" id="sh-more" type="button"><i style="background:#5b6470">⟦⟧</i>⟦⟧</button></div>⏎ <div class="shk"><span>⟦⟧</span><button type="button" id="sh-copy">Copier le lien</button></div>⏎ <p class="shn">Pour jouer ensemble : créez une partie dans « Jouer avec des amis » puis envoyez le code de la table.</p></div>
+65	✓ Copié
+66	Quitter la partie ? Elle sera terminée pour tous les joueurs.
+67	Quitter la partie ? Elle sera terminée pour tous les joueurs.
+68	Le coach vous lira ses conseils à voix haute.
+69	Bonne chance
+70	Bien joué
+71	Joli coup
+72	Chanceux…
+73	Tu bluffes ?
+74	Je réfléchis
+75	Ouch !
+76	Nice hand
+77	Pas mal…
+78	Respect
+79	Se coucher
+80	Parole / Se coucher
+81	Suivre 
+82	Parole
+83	Suivre tout
+84	Se coucher
+85	Tapis 
+86	Miser 
+87	Relancer à 
+88	Préflop
+89	Flop
+90	Turn
+91	River
+92	<path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+93	<path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+94	En attente de votre ami…
+95	Mélange des cartes…
+96	<span>Tournoi · Main <b>⟦⟧</b></span><span>Blindes <b>⟦⟧/⟦⟧</b></span><span>Hausse dans ⟦⟧ main(s)</span>
+97	<span>Cash game · Main <b>⟦⟧</b></span><span>Blindes <b>⟦⟧/⟦⟧</b></span><span>Résultat <b>⟦⟧</b></span>
+98	<span>Coach : <b>⟦⟧ %</b> de bonnes décisions</span>
+99	<div class="cd slot"></div>
+100	Problème de synchronisation : 
+101	. Quittez et recréez la table.
+102	Votre ami a quitté la table. En attente de son retour…
+103	Pot partagé
+104	Vous gagnez 
+105	Tapis et suivi : on retourne toutes les cartes…
+106	Abattage…
+107	Mélange chiffré des cartes…
+108	 · à vous de jouer
+109	Distribution…
+110	 réfléchit…
+111	Vous remportez le tournoi
+112	 remporte le tournoi
+113	Votre ami peut lancer la revanche.
+114	Parole
+115	Suivre 
+116	Parole
+117	Relancer
+118	En attente
+119	Bouton (petite blinde)
+120	Partage
+121	Vous gagnez
+122	du pot de
+123	<span class="badge">GAGNE</span>
+124	Les deux joueurs ont exactement la même main de 5 cartes : le pot est partagé.
+125	<p class="why"><b>Pourquoi ?</b> ⟦⟧ <span class="note">On garde toujours la meilleure combinaison de 5 cartes parmi les 2 cartes du joueur et les 5 du tableau (en vert sur la table).</span></p>
+126	Vous vous êtes couché
+127	 se couche
+128	<p class="why">⟦⟧ : ⟦⟧ remporte⟦⟧ le pot <b>sans montrer les cartes</b>. <span class="note">Au poker, quand un joueur abandonne, l'autre gagne le pot sans abattage.</span></p>
+129	Main de départ
+130	<div class="hand"><div class="mini">⟦⟧</div><div><div class="who">Le robot avait (révélé pour l'entraînement)</div><div class="what">⟦⟧</div></div></div>
+131	<div class="note vxh" style="margin:8px 0">Vos décisions dans cette main : ⟦⟧ ⟦⟧</div>
+132	<div class="next"><button class="big b-gold" data-next="1">Main suivante⟦⟧</button></div>
+133	En attente de 
+134	il faut <b>⟦⟧</b>
+135	Expert : 
+136	Conseil
+137	⟦⟧/⟦⟧ bonnes décisions
+138	Il analyse chacune de vos décisions
+139	<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Règles d'or</button><small>⟦⟧</small></h3>
+140	Main de départ : top 
+141	 pour la prochaine carte (on paie une carte à la fois : ×2)
+142	 en allant jusqu'à la river (×4)
+143	<dl class="kv"><dt>Votre main</dt><dd>⟦⟧</dd>⟦⟧</dl>
+144	<dl class="kv" style="margin-top:6px"><dt>Cote du pot</dt><dd>payer ⟦⟧ pour un pot de ⟦⟧ → il faut <span style="white-space:nowrap">⟦⟧</span></dd></dl>
+145	<div class="note" style="margin-top:8px">Vos chances contre les mains probables du robot : <b style="color:var(--ink)">⟦⟧</b></div><div class="meter"><i style="width:⟦⟧%"></i>⟦⟧</div>
+146	<div class="note">Théorie Nash à ⟦⟧ BB : top ⟦⟧ % des mains.</div>
+147	<div class="vd ok"><b>Un expert jouerait : ⟦⟧</b>⟦⟧⟦⟧</div>
+148	<button class="hint" id="hint">Que ferait un expert ?</button>
+149	<div class="note">Le coach calcule…</div>
+150	✓ Bonne décision
+151	≈ Défendable
+152	✗ À améliorer
+153	 <small style="opacity:.7;font-weight:400">(votre décision 
+154	Sur iPhone, le plein écran passe par l'appli installée (bouton « Installer » sur l'accueil). <b>Tournez ensuite votre téléphone à l'horizontale</b> : la table s'adapte toute seule.
+155	Le plein écran n'est pas autorisé ici. Ouvrez le jeu dans le navigateur ou dans l'appli installée, puis réessayez. <b>Tournez votre téléphone à l'horizontale</b> : la table s'adapte toute seule.
+156	<b>Tournez votre téléphone à l'horizontale</b> pour la meilleure vue de la table.
+157	Quitter le plein écran
+158	Plein écran
+159	Rejoindre la table
+160	Connexion…
+161	<b>Ce compte ne peut pas jouer en ligne sur cette page.</b> Vérifiez que vous êtes connecté à Claude. Si c'est le cas, votre accès est en lecture seule : le créateur de la page doit vous inviter par e-mail avec le droit « Éditeur » (menu Partager), puis rouvrez le lien.
+162	Votre table est prête. Envoyez le lien à vos amis.
+163	Vos amis vous invitent à leur table ! Choisissez un pseudo et un avatar, puis touchez « Rejoindre ».
+164	Retour à votre table…
+165	Reprise de votre partie…
+166	Votre partie à la table ⟦⟧ est en cours. 
+167	Vous étiez assis à la table ⟦⟧. 
+168	Revenir à la table
+169	Non merci
+170	Une partie ⟦⟧ est en cours (main ⟦⟧). 
+171	Reprendre
+172	Abandonner
+173	Votre table est prête. Envoyez le lien à votre ami.
+174	Votre ami vous invite à sa table ! Choisissez un pseudo et un avatar, puis touchez « Rejoindre ».
+175	SALLE PRIVÉE · TOURNOIS &amp; CASH GAME
+176	Poker Club
+177	Jouez entre amis, progressez avec le coach
+178	Le Texas Hold'em entre amis, avec un coach qui vous fait progresser. Jetons fictifs, 100 % gratuit.
+179	Créer une partie
+180	Privée entre amis ou ouverte à tous. De 2 à 10 joueurs.
+181	Tables ouvertes 
+182	Les parties en cours où vous pouvez vous asseoir.
+183	Jouer contre des robots
+184	Du débutant à l'expert, quand vous voulez.
+185	10 questions par thème, chaque réponse expliquée.
+186	Calculateur
+187	Vos chances de gagner, vos outs, payer ou se coucher, les mains à jouer.
+188	Partager à un ami
+189	Envoyez l'appli par WhatsApp, SMS, e-mail… et jouez ensemble.
+190	Ma progression
+191	Niveau, badges, statistiques, mains à revoir.
+192	👤 Mon profil : pseudo, photo, couleur du tapis, style des cartes 
+193	🃏 Tables ouvertes
+194	Les tables que leurs créateurs ont ouvertes à tous. Touchez « S'asseoir » : vous recevez vos cartes à la main suivante.
+195	Connexion à la liste des tables…
+196	Créer une partie
+197	Vous êtes l'hôte : choisissez si la table est 
+198	privée
+199	 (sur invitation, avec un code) ou 
+200	 à tous les joueurs de l'appli. En argent fictif, personne ne voit vos cartes, avec recaves et bilan des gains à la fin.
+201	Créer une table (2 à 10 joueurs)
+202	ou mode tête-à-tête sécurisé (à deux uniquement)
+203	Copier
+204	Ou donnez-lui simplement le code : 
+205	En attente de votre ami…
+206	Gardez cette page ouverte, écran allumé : après avoir envoyé le lien, revenez ici.
+207	Vous avez un code de table ?
+208	Rejoindre
+209	Contre des robots
+210	Contre des robots du niveau de votre choix, du débutant au champion. Le coach, lui, juge toujours vos décisions comme un expert.
+211	Format de table
+212	Type de partie
+213	Niveau des robots
+214	Affronter le robot expert
+215	Des séries de 10 questions sur un thème : lire les mains, compter ses outs, la cote du pot, ouvrir selon sa position, tapis ou couché, payer un tapis, jouer face à une mise, miser pour la valeur, estimer ses chances. Chaque réponse est expliquée, avec un lien vers le calculateur.
+216	Commencer un exercice
+217	Mon parcours
+218	Classement du club
+219	Tous les joueurs de cette page, classés par expérience. Votre progression est aussi sauvegardée sur votre compte : vous la retrouvez sur tous vos appareils.
+220	 Apparaître dans le classement (pseudo, avatar, niveau et expérience, visibles par les personnes qui ont accès à cette page)
+221	Mon profil et réglages
+222	Pseudo
+223	Votre personnage
+224	Couleur du tapis 
+225	Si vous créez la table, votre ami jouera sur ce tapis.
+226	Style des cartes
+227	Couleurs des cartes
+228	Lettres des figures
+229	Mes cartes à table 
+230	Pratique quand on joue côte à côte : vos cartes restent face cachée, vous les regardez en appuyant dessus.
+231	Mode de jeu
+232	Tapis de départ
+233	Montée des blindes
+234	Blindes
+235	Cave de 100 grosses blindes, recave automatique.
+236	Temps pour jouer
+237	Pause après chaque main
+238	Options
+239	Couleur du tapis
+240	Le tapis est choisi par celui qui a créé la table.
+241	Style des cartes
+242	Gros index
+243	Classique
+244	Centré
+245	Couleurs pleines
+246	Figures en français (V, D, R)
+247	Tapis et pot en grosses blindes (BB)
+248	Pause après la main
+249	Jusqu'au clic
+250	🔊 Coach à voix haute
+251	Ma combinaison (solo)
+252	Cacher mes cartes (appuyer pour voir)
+253	Sons
+254	Quitter
+255	Voir
+256	Min
+257	Pot
+258	Tapis
+259	Se coucher
+260	Parole
+261	Relancer
+262	Chat
+263	 Lire ses messages à voix haute
+264	Discutez avec les joueurs de la table ici.
+265	Envoyer
+266	Historique des mains
+267	Logo RAW3BET
+268	Que voulez-vous faire ?
+269	Lien d'invitation
+270	Plein écran
+271	Plein écran à l'horizontale
+272	Sons
+273	Couper ou remettre le son
+274	Maintenir appuyé pour voir mes cartes
+275	Montant
+276	Écrire un message…
+277	Message
+278	Touchez, parlez, puis touchez à nouveau pour envoyer
+279	Dicter un message
+280	Valet
+281	Dame
+282	Roi
+283	As
+284	Valets
+285	Dames
+286	Rois
+287	As
+288	trèfle
+289	cœur
+290	Hauteur
+291	Paire
+292	Double paire
+293	Brelan
+294	Quinte
+295	Couleur
+296	Full
+297	Carré
+298	Quinte flush
+299	aucune combinaison : c'est la carte la plus haute qui compte
+300	deux cartes de même valeur
+301	deux paires différentes
+302	trois cartes de même valeur
+303	cinq cartes qui se suivent
+304	cinq cartes du même symbole
+305	un brelan et une paire
+306	quatre cartes de même valeur
+307	cinq cartes qui se suivent, toutes du même symbole
+308	Quinte flush royale
+309	Quinte flush hauteur 
+310	Carré 
+311	Full aux 
+312	 par les 
+313	Couleur à 
+314	Quinte hauteur 
+315	Brelan 
+316	Double paire 
+317	Paire 
+318	Hauteur 
+319	Full
+320	Un full
+321	Carré
+322	Un carré
+323	Brelan
+324	Un brelan
+325	Quinte
+326	Une quinte
+327	Couleur
+328	Une couleur
+329	Paire
+330	Une paire
+331	Double paire
+332	Une double paire
+333	Quinte flush
+334	Une quinte flush
+335	La carte haute
+336	une simple carte haute
+337	une double paire
+338	un carré
+339	Même type de combinaison, mais plus forte : ⟦⟧ contre ⟦⟧.
+340	Les deux ont une quinte : la plus haute gagne (⟦⟧ contre ⟦⟧).
+341	Même combinaison : c'est la carte d'accompagnement (le « kicker ») qui départage : ⟦⟧ contre ⟦⟧.
+342	Exactement la même main : le pot est partagé.
+343	tirage quinte par les deux bouts
+344	double tirage quinte ventral
+345	tirage quinte ventral
+346	Équité ⟦⟧ contre ses mains probables, il en faut ⟦⟧ pour payer.
+347	Équité ⟦⟧ : insuffisant, il faut ⟦⟧.
+348	À ⟦⟧ BB, la stratégie Nash fait tapis avec ⟦⟧ % des mains, dont celle-ci.
+349	À ⟦⟧ BB, la stratégie Nash ne joue pas cette main (top ⟦⟧ % seulement).
+350	Après un simple « call » du bouton, on fait tapis avec les meilleures mains (top ⟦⟧ %).
+351	On regarde le flop gratuitement.
+352	Resteal : contre une relance, tapis avec top ⟦⟧ % à ⟦⟧ BB.
+353	Bonne cote : ⟦⟧ d'équité pour ⟦⟧ requis.
+354	Main trop faible pour payer ou faire tapis.
+355	Relance standard : au bouton en tête-à-tête, on ouvre environ 70 % des mains.
+356	Piège occasionnel.

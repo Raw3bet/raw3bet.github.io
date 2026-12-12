@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage();p.on('response',r=>{if(r.status()>=400)console.log(r.url())});p.on('framenavigated',f=>console.log('nav',f.url()));await p.goto(process.argv[2]);await p.waitForTimeout(2500);await b.close();})();

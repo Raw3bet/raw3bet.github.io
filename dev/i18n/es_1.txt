@@ -1,0 +1,357 @@
+0	Jugador
+1	acción no válida recibida
+2	reparto de ⟦⟧
+3	 (⟦⟧ se retira)
+4	<b>Acceso de solo lectura.</b> Tu cuenta puede ver esta página, pero no jugar. El creador debe invitarte por e-mail con el permiso «Editor» (menú Compartir).
+5	Rival
+6	Yo
+7	Verde casino
+8	Azul noche
+9	Burdeos
+10	Carbono
+11	Violeta real
+12	Turquesa
+13	Rojo vivo
+14	Azul real
+15	Gris acero
+16	Ámbar
+17	Índice grande
+18	Clásico
+19	Centrado
+20	Colores sólidos
+21	J · Q · K (como online)
+22	Visibles
+23	Ocultas (pulsa para verlas)
+24	Heads-up
+25	Mesa de 10
+26	Principiante
+27	Regular
+28	Experto
+29	Mezcla
+30	Principiantes: juegan demasiadas manos, pagan mucho y casi nunca farolean. Para aprender a apostar por valor.
+31	Regulares: juego sólido y serio, pero previsible: farolean poco y no se adaptan a ti.
+32	Expertos: estrategia Nash con stack corto, rangos y equity, faroles equilibrados; se adaptan a tu estilo.
+33	Campeones 👑: el nivel más fuerte. Comparan varios tamaños de apuesta en cada jugada, eligen el más rentable y detectan si te retiras demasiado para aprovecharlo. Probados en miles de manos: ganan a los Expertos. ¡Buena suerte!
+34	Mezcla: principiantes, regulares y expertos en la misma mesa (en heads-up, nivel al azar). El nivel de cada uno aparece en su retrato.
+35	Enfrentarte al bot 
+36	principiante
+37	regular
+38	Jugar un Exprés
+39	Jugar una mesa 6-max
+40	Jugar una mesa de 10
+41	Torneo
+42	Cash game
+43	💵 Cash game
+44	Ilimitado
+45	Hasta que haga clic
+46	Jugador
+47	No se pueden enviar las jugadas: tu amigo debe estar invitado a esta página con permiso para participar (no solo de lectura).
+48	Esperando a tu amigo…
+49	Conectando a la mesa…
+50	Acceso de solo lectura: el creador debe invitarte por e-mail con el permiso «Editor» (menú Compartir); después vuelve a abrir el enlace.
+51	El juego para dos funciona en claude.ai, con la sesión iniciada.
+52	No se puede conectar a la mesa.
+53	<b>El creador de la mesa no está en la página.</b> Debe mantener abierta la página del póker, con la pantalla encendida. En cuanto vuelva, la partida empezará sola.
+54	¡Copiado!
+55	Bot 
+56	Vente a jugar al póker conmigo en 3Bet-poker 🃏♠️ Gratis, con fichas ficticias, entre amigos o contra bots, con un coach para mejorar.
+57	Compartir la app
+58	¿Una partida de póker?
+59	Messenger
+60	Telegram
+61	Facebook
+62	Otros…
+63	Copiar
+64	<div class="shc"><div class="shg"></div><div class="shh"><img src="⟦⟧" alt="" onerror="this.remove()"><div><b>Compartir 3Bet-poker</b><small>Invita a tus amigos a unirse</small></div><button class="x" id="sh-x" aria-label="Cerrar">✕</button></div>⏎ <div class="shl">⟦⟧<button class="sho" id="sh-more" type="button"><i style="background:#5b6470">⟦⟧</i>⟦⟧</button></div>⏎ <div class="shk"><span>⟦⟧</span><button type="button" id="sh-copy">Copiar enlace</button></div>⏎ <p class="shn">Para jugar juntos: crea una partida en «Jugar con amigos» y envía el código de la mesa.</p></div>
+65	✓ Copiado
+66	¿Salir de la partida? Terminará para todos los jugadores.
+67	¿Salir de la partida? Terminará para todos los jugadores.
+68	El coach te leerá sus consejos en voz alta.
+69	Buena suerte
+70	Bien jugado
+71	Buena jugada
+72	Qué suerte…
+73	¿Vas de farol?
+74	Estoy pensando
+75	¡Ay!
+76	Nice hand
+77	Nada mal…
+78	Respeto
+79	Retirarse
+80	Pasar / Retirarse
+81	Igualar 
+82	Pasar
+83	Igualar todo
+84	Retirarse
+85	All-in 
+86	Apostar 
+87	Subir a 
+88	Preflop
+89	Flop
+90	Turn
+91	River
+94	Esperando a tu amigo…
+95	Barajando las cartas…
+96	<span>Torneo · Mano <b>⟦⟧</b></span><span>Ciegas <b>⟦⟧/⟦⟧</b></span><span>Suben en ⟦⟧ mano(s)</span>
+97	<span>Cash game · Mano <b>⟦⟧</b></span><span>Ciegas <b>⟦⟧/⟦⟧</b></span><span>Resultado <b>⟦⟧</b></span>
+98	<span>Coach: <b>⟦⟧ %</b> de decisiones buenas</span>
+100	Problema de sincronización: 
+101	. Sal y vuelve a crear la mesa.
+102	Tu amigo ha dejado la mesa. Esperando a que vuelva…
+103	Bote dividido
+104	Ganas 
+105	All-in y pagado: se muestran todas las cartas…
+106	Showdown…
+107	Barajado cifrado de las cartas…
+108	 · te toca
+109	Repartiendo…
+110	 está pensando…
+111	Has ganado el torneo
+112	 gana el torneo
+113	Tu amigo puede lanzar la revancha.
+114	Pasar
+115	Igualar 
+116	Pasar
+117	Subir
+118	Esperando
+119	Botón (ciega pequeña)
+120	Bote dividido
+121	Ganas
+122	del bote de
+123	<span class="badge">GANA</span>
+124	Los dos jugadores tienen exactamente la misma mano de 5 cartas: el bote se divide.
+125	<p class="why"><b>¿Por qué?</b> ⟦⟧ <span class="note">Siempre cuenta la mejor combinación de 5 cartas entre las 2 cartas del jugador y las 5 de la mesa (en verde en la mesa).</span></p>
+126	Te has retirado
+127	 se retira
+128	<p class="why">⟦⟧: ⟦⟧ se lleva el bote <b data-⟦⟧s="">sin enseñar las cartas</b>. <span class="note">En el póker, cuando un jugador abandona, el otro gana el bote sin showdown.</span></p>
+129	Mano inicial
+92	=
+93	=
+99	=
+130	<div class="hand"><div class="mini">⟦⟧</div><div><div class="who">El bot tenía (mostrado para practicar)</div><div class="what">⟦⟧</div></div></div>
+131	<div class="note vxh" style="margin:8px 0">Tus decisiones en esta mano: ⟦⟧ ⟦⟧</div>
+132	<div class="next"><button class="big b-gold" data-next="1">Siguiente mano⟦⟧</button></div>
+133	Esperando a 
+134	necesitas <b>⟦⟧</b>
+135	Experto: 
+136	Consejo
+137	⟦⟧/⟦⟧ decisiones buenas
+138	Analiza cada una de tus decisiones
+139	<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Reglas de oro</button><small>⟦⟧</small></h3>
+140	Mano inicial: top 
+141	 para la siguiente carta (pagas carta a carta: ×2)
+142	 hasta el river (×4)
+143	<dl class="kv"><dt>Tu mano</dt><dd>⟦⟧</dd>⟦⟧</dl>
+144	<dl class="kv" style="margin-top:6px"><dt>Cuotas del bote</dt><dd>pagar ⟦⟧ por un bote de ⟦⟧ → necesitas <span style="white-space:nowrap">⟦⟧</span></dd></dl>
+145	<div class="note" style="margin-top:8px">Tu equity contra las manos probables del bot: <b style="color:var(--ink)">⟦⟧</b></div><div class="meter"><i style="width:⟦⟧%"></i>⟦⟧</div>
+146	<div class="note">Teoría Nash con ⟦⟧ BB: top ⟦⟧ % de las manos.</div>
+147	<div class="vd ok"><b>Un experto jugaría: ⟦⟧</b>⟦⟧⟦⟧</div>
+148	<button class="hint" id="hint">¿Qué haría un experto?</button>
+149	<div class="note">El coach está calculando…</div>
+150	✓ Buena decisión
+151	≈ Defendible
+152	✗ A mejorar
+153	 <small style="opacity:.7;font-weight:400">(tu decisión 
+154	En iPhone, la pantalla completa funciona desde la app instalada (botón «Instalar» en la pantalla de inicio). <b>Luego gira el móvil en horizontal</b>: la mesa se adapta sola.
+155	La pantalla completa no está permitida aquí. Abre el juego en el navegador o en la app instalada y vuelve a intentarlo. <b>Gira el móvil en horizontal</b>: la mesa se adapta sola.
+156	<b>Gira el móvil en horizontal</b> para ver mejor la mesa.
+157	Salir de pantalla completa
+158	Pantalla completa
+159	Unirse a la mesa
+160	Conectando…
+161	<b>Esta cuenta no puede jugar online en esta página.</b> Comprueba que has iniciado sesión en Claude. Si es así, tu acceso es de solo lectura: el creador de la página debe invitarte por e-mail con el permiso «Editor» (menú Compartir); después vuelve a abrir el enlace.
+162	Tu mesa está lista. Envía el enlace a tus amigos.
+163	¡Tus amigos te invitan a su mesa! Elige un apodo y un avatar, y toca «Unirse».
+164	Volviendo a tu mesa…
+165	Retomando tu partida…
+166	Tu partida en la mesa ⟦⟧ está en curso. 
+167	Estabas sentado en la mesa ⟦⟧. 
+168	Volver a la mesa
+169	No, gracias
+170	Hay una partida de ⟦⟧ en curso (mano ⟦⟧). 
+171	Continuar
+172	Abandonar
+173	Tu mesa está lista. Envía el enlace a tu amigo.
+174	¡Tu amigo te invita a su mesa! Elige un apodo y un avatar, y toca «Unirse».
+175	SALA PRIVADA · TORNEOS &amp; CASH GAMES
+176	Poker Club
+177	Juega con amigos y mejora con el coach
+178	Texas Hold'em entre amigos, con un coach que te ayuda a mejorar. Fichas ficticias, 100 % gratis.
+179	Crear una partida
+180	Privada entre amigos o abierta a todos. De 2 a 10 jugadores.
+181	Mesas abiertas 
+182	Partidas en curso en las que puedes sentarte.
+183	Jugar contra bots
+184	De principiante a experto, cuando quieras.
+185	10 preguntas por tema, cada respuesta explicada.
+186	Calculadora
+187	Tus probabilidades de ganar, tus outs, pagar o retirarte, qué manos jugar.
+188	Compartir con un amigo
+189	Envía la app por WhatsApp, SMS, e-mail… y jugad juntos.
+190	Mi progreso
+191	Nivel, insignias, estadísticas, manos para repasar.
+192	👤 Mi perfil: apodo, foto, color del tapete, estilo de las cartas 
+193	🃏 Mesas abiertas
+194	Las mesas que sus creadores han abierto a todos. Toca «Sentarse»: recibirás cartas en la siguiente mano.
+195	Cargando la lista de mesas…
+196	Crear una partida
+197	Eres el anfitrión: elige si la mesa es 
+198	privada
+199	 (por invitación, con un código) o 
+200	 a todos los jugadores de la app. Con dinero ficticio, nadie ve tus cartas, con recompras y resumen de ganancias al final.
+201	Crear una mesa (de 2 a 10 jugadores)
+202	o modo heads-up seguro (solo dos jugadores)
+203	Copiar
+204	O simplemente dale el código: 
+205	Esperando a tu amigo…
+206	Mantén esta página abierta y la pantalla encendida: después de enviar el enlace, vuelve aquí.
+207	¿Tienes un código de mesa?
+208	Unirse
+209	Contra bots
+210	Contra bots del nivel que elijas, de principiante a campeón. El coach, en cambio, siempre juzga tus decisiones como un experto.
+211	Formato de mesa
+212	Tipo de partida
+213	Nivel de los bots
+214	Enfrentarte al bot experto
+215	Series de 10 preguntas sobre un tema: leer las manos, contar tus outs, las cuotas del bote, abrir según la posición, all-in o retirarse, pagar un all-in, jugar frente a una apuesta, apostar por valor, estimar tus probabilidades. Cada respuesta se explica, con un enlace a la calculadora.
+216	Empezar un ejercicio
+217	Mi recorrido
+218	Clasificación del club
+219	Todos los jugadores de esta página, clasificados por experiencia. Tu progreso también se guarda en tu cuenta: lo encontrarás en todos tus dispositivos.
+220	 Aparecer en la clasificación (apodo, avatar, nivel y experiencia, visibles para las personas con acceso a esta página)
+221	Mi perfil y ajustes
+222	Apodo
+223	Tu personaje
+224	Color del tapete 
+225	Si creas la mesa, tu amigo jugará en este tapete.
+226	Estilo de las cartas
+227	Colores de las cartas
+228	Letras de las figuras
+229	Mis cartas en la mesa 
+230	Práctico cuando jugáis uno al lado del otro: tus cartas quedan boca abajo y las miras pulsando sobre ellas.
+231	Modo de juego
+232	Stack inicial
+233	Subida de ciegas
+234	Ciegas
+235	Buy-in de 100 ciegas grandes, recompra automática.
+236	Tiempo para jugar
+237	Pausa después de cada mano
+238	Opciones
+239	Color del tapete
+240	El tapete lo elige quien ha creado la mesa.
+241	Estilo de las cartas
+242	Índice grande
+243	Clásico
+244	Centrado
+245	Colores sólidos
+246	Figuras en francés (V, D, R)
+247	Stacks y bote en ciegas grandes (BB)
+248	Pausa después de la mano
+249	Hasta que haga clic
+250	🔊 Coach en voz alta
+251	Mi jugada (solo)
+252	Ocultar mis cartas (pulsa para verlas)
+253	Sonidos
+254	Salir
+255	Ver
+256	Mín
+257	Bote
+258	All-in
+259	Retirarse
+260	Pasar
+261	Subir
+262	Chat
+263	 Leer sus mensajes en voz alta
+264	Chatea aquí con los jugadores de la mesa.
+265	Enviar
+266	Historial de manos
+267	Logo de RAW3BET
+268	¿Qué quieres hacer?
+269	Enlace de invitación
+270	Pantalla completa
+271	Pantalla completa en horizontal
+272	Sonidos
+273	Silenciar o activar el sonido
+274	Mantén pulsado para ver mis cartas
+275	Cantidad
+276	Escribe un mensaje…
+277	Mensaje
+278	Toca, habla y vuelve a tocar para enviar
+279	Dictar un mensaje
+280	Jota
+281	Reina
+282	Rey
+283	As
+284	Jotas
+285	Reinas
+286	Reyes
+287	Ases
+288	tréboles
+289	corazones
+290	Carta alta
+291	Pareja
+292	Doble pareja
+293	Trío
+294	Escalera
+295	Color
+296	Full
+297	Póker
+298	Escalera de color
+299	ninguna combinación: cuenta la carta más alta
+300	dos cartas del mismo valor
+301	dos parejas distintas
+302	tres cartas del mismo valor
+303	cinco cartas consecutivas
+304	cinco cartas del mismo palo
+305	un trío y una pareja
+306	cuatro cartas del mismo valor
+307	cinco cartas consecutivas, todas del mismo palo
+308	Escalera real
+309	Escalera de color al 
+310	Póker 
+311	Full de 
+312	 con 
+313	Color de 
+314	Escalera al 
+315	Trío 
+316	Doble pareja 
+317	Pareja 
+318	Carta alta: 
+319	Full
+320	Un full
+321	Póker
+322	Un póker
+323	Trío
+324	Un trío
+325	Escalera
+326	Una escalera
+327	Color
+328	Un color
+329	Pareja
+330	Una pareja
+331	Doble pareja
+332	Una doble pareja
+333	Escalera de color
+334	Una escalera de color
+335	La carta alta
+336	una simple carta alta
+337	una doble pareja
+338	un póker
+339	Mismo tipo de jugada, pero más alta: ⟦⟧ contra ⟦⟧.
+340	Los dos tienen escalera: gana la más alta (⟦⟧ contra ⟦⟧).
+341	Misma jugada: desempata la carta acompañante (el «kicker»): ⟦⟧ contra ⟦⟧.
+342	Exactamente la misma mano: el bote se divide.
+343	proyecto de escalera abierta
+344	doble proyecto de escalera interna
+345	proyecto de escalera interna
+346	Equity de ⟦⟧ contra sus manos probables; se necesita ⟦⟧ para pagar.
+347	Equity de ⟦⟧: insuficiente, se necesita ⟦⟧.
+348	Con ⟦⟧ BB, la estrategia Nash va all-in con el ⟦⟧ % de las manos, incluida esta.
+349	Con ⟦⟧ BB, la estrategia Nash no juega esta mano (solo el top ⟦⟧ %).
+350	Tras un simple «call» del botón, se va all-in con las mejores manos (top ⟦⟧ %).
+351	Vemos el flop gratis.
+352	Resteal: contra una subida, all-in con el top ⟦⟧ % con ⟦⟧ BB.
+353	Buen precio: ⟦⟧ de equity frente al ⟦⟧ necesario.
+354	Mano demasiado débil para pagar o ir all-in.
+355	Subida estándar: en el botón en heads-up, se abre con un 70 % de las manos aprox.
+356	Trampa ocasional.

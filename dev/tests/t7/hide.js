@@ -1,0 +1,13 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();for(const fmt of ['hu','m6']){const c=await b.newContext({...devices['iPhone 13'],locale:'fr-FR'});await c.addInitScript(([f])=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:'Ali',av:'a3',hide:true,fmt:f,gold:1}));},[fmt]);const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.goto('http://localhost:8766/');await p.waitForTimeout(1200);await p.click('.h-solo');await p.waitForTimeout(300);await p.click('#bot');await p.waitForTimeout(2500);
+await p.evaluate(()=>{const g=document.getElementById('gold');if(g)g.remove();});
+const info=await p.evaluate(()=>{const pb=document.getElementById('peekb');const r=pb.getBoundingClientRect();const cs=getComputedStyle(pb);const m=document.querySelector('.ms.me .mc')||document.getElementById('c0');const mr=m&&m.getBoundingClientRect();const el=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return{hidec:document.body.classList.contains('hidec'),pb:[cs.display,Math.round(r.x),Math.round(r.y),Math.round(r.width)],top:el&&(el.id||el.className),cards:mr&&[Math.round(mr.x),Math.round(mr.y),Math.round(mr.width),Math.round(mr.height)],multi:document.getElementById('game').className};});
+console.log(fmt,JSON.stringify(info));
+await p.waitForTimeout(700);await p.screenshot({path:'hide_'+fmt+'.png'});
+const pk=()=>p.evaluate(()=>document.body.classList.contains('peek'));
+const cr=await p.evaluate(()=>{const m=[...document.querySelectorAll('.ms.me .mc,#c0')].find(e=>e.offsetParent);const r=m.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2];});
+await p.touchscreen.tap(cr[0],cr[1]);await p.waitForTimeout(500);const a=await pk();await p.screenshot({path:'peek_'+fmt+'.png'});await p.waitForTimeout(4000);const b2=await pk();
+await p.touchscreen.tap(...await p.evaluate(()=>{const r=document.getElementById("peekb").getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2];}));await p.waitForTimeout(300);const c2=await pk();await p.touchscreen.tap(...await p.evaluate(()=>{const r=document.getElementById("peekb").getBoundingClientRect();return[r.x+29,r.y+29];}));await p.waitForTimeout(200);const d2=await pk();
+console.log('tap cards -> shown',a,'after 4.5s',b2,'tap Voir',c2,'tap again',d2);
+console.log(errs);await c.close();}await b.close();})();

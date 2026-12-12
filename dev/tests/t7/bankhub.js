@@ -1,0 +1,12 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();for(const [u,lc] of [['http://localhost:8766/','fr-FR'],['http://localhost:8771/b_en/sa/','en']]){const p=await b.newPage({viewport:{width:400,height:860},locale:lc});const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept('Testeur'));
+await p.addInitScript(()=>{localStorage.setItem('hu-me',JSON.stringify({nick:'Testeur',mode:'t',fmt:'hu'}));window.SA_BROKERS=['ws://localhost:8883']});
+await p.goto(u);await p.waitForTimeout(1500);
+console.log(lc,'hub:',await p.$eval('#hub-bank',e=>e.innerText.replace(/\s+/g,' ')));
+await p.click('[data-go="ch-solo"]');await p.waitForTimeout(400);
+console.log('solo tournoi:',await p.$eval('#bankbox',e=>(e.hidden?'HIDDEN ':'')+e.innerText.replace(/\s+/g,' ').slice(0,200)));
+await p.click('#bkgo');await p.waitForTimeout(300);
+console.log('after go:',await p.$eval('#bankbox',e=>e.innerText.replace(/\s+/g,' ').slice(0,120)));
+await p.click('#vback');await p.waitForTimeout(300);await p.click('#hub-bank');await p.waitForTimeout(600);
+if(lc==='fr-FR')await p.screenshot({path:'/tmp/claude-0/s/645033915674/scratchpad/t7/bankhub.png'});
+console.log('errs',errs);await p.close();}await b.close();})();

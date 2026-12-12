@@ -1,0 +1,13 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:400,height:860},locale:'fr-FR'});const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept('Testeur'));
+await p.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883']});
+await p.goto('http://localhost:8766/');await p.waitForTimeout(1500);
+await p.evaluate(()=>{document.querySelectorAll('.sanews,#sanews').forEach(e=>e.remove())});
+await p.click('#hc-me');await p.waitForTimeout(400);
+console.log('reg', (await p.textContent('#ch-reg')).replace(/\s+/g,' ').slice(0,400));
+await p.screenshot({path:'t7/prof.png',fullPage:false});
+await p.click('#vback').catch(()=>{});await p.waitForTimeout(300);
+await p.click('.h-solo');await p.waitForTimeout(400);
+const tm=await p.$$eval('#timers .chip',a=>a.map(x=>x.textContent));console.log('timers on solo',tm, await p.isVisible('#timers'));
+await p.click('#timers .chip:nth-child(3)');console.log('me.timer',await p.evaluate(()=>JSON.parse(localStorage.getItem('hu-me')||'{}').timer));
+await p.screenshot({path:'t7/solo_tm.png',fullPage:true});
+console.log('errs',errs);await b.close();})();

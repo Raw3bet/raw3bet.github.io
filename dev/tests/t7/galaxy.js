@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');const U=process.argv[2]||'http://localhost:8766/';(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:360,height:780},deviceScaleFactor:2,isMobile:true,hasTouch:true,locale:process.argv[3]||'fr-FR',userAgent:'Mozilla/5.0 (Linux; Android 14; SM-S911B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36'});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept('Testeur'));
+await p.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('sa-seen','29990101000000');if(!localStorage.getItem('hu-me'))localStorage.setItem('hu-me',JSON.stringify({nick:'Nico',av:'a3',goldSeen:true}));});
+await p.goto(U);await p.waitForTimeout(1500);
+const over=async(tag)=>{const r=await p.evaluate(()=>{const W=innerWidth,out=[];for(const e of document.querySelectorAll('body *')){if(!e.offsetParent&&getComputedStyle(e).position!=='fixed')continue;const r=e.getBoundingClientRect();if(r.width<2||r.height<2)continue;let a=e.parentElement,clipped=false;while(a){const s=getComputedStyle(a);if(/(auto|scroll|hidden)/.test(s.overflowX)&&a.scrollWidth>a.clientWidth+2){clipped=a;break;}a=a.parentElement;}if(r.right>W+1||r.left<-1){out.push((e.id||e.className||e.tagName).toString().slice(0,30)+' '+Math.round(r.left)+'..'+Math.round(r.right)+' '+(e.textContent||'').trim().slice(0,30));}}return [...new Set(out)].slice(0,12);});console.log(tag,r.length?r:'OK');};
+await over('home');
+const views=['ch-open','ch-solo','ch-reg','ch-prog','ch-amis','ch-mtt','ch-quiz','ch-rules','ch-calc'];
+for(const v of views){await p.evaluate(v=>{try{showView(v);if(v==='ch-open')saleUI();}catch(e){}},v);await p.waitForTimeout(500);await over(v);await p.screenshot({path:`t7/gx_${v}.png`});}
+await p.evaluate(()=>{showView('ch-open');saleUI();});await p.waitForTimeout(300);
+for(const t of ['c','s','b']){await p.click(`.sal-seg [data-sv="${t}"]`);await p.waitForTimeout(300);await over('open-'+t);await p.screenshot({path:`t7/gx_open_${t}.png`});}
+await p.click('.sal-lvc[data-sv="pro"]');await p.waitForTimeout(300);console.log('lv rows',await p.$$eval('.sal-r',a=>a.length));
+console.log('errs',errs);await b.close();})();

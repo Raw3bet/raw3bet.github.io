@@ -1,0 +1,11 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],locale:'fr-FR'});await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883']});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept('Ali'));
+await p.goto('http://localhost:8766/');await p.waitForTimeout(1200);
+await p.click('.h-solo');await p.waitForTimeout(300);
+await p.click('#bot');await p.waitForTimeout(1500);
+console.log('game on',await p.evaluate(()=>document.getElementById('game').classList.contains('on')));
+await p.evaluate(()=>{const g=document.getElementById('gold');if(g)g.remove();});await p.click('#gear summary');await p.waitForTimeout(300);await p.screenshot({path:'gear_open.png'});
+console.log('open',await p.evaluate(()=>document.getElementById('gear').open),'x visible',await p.isVisible('#gearx'));
+await p.click('#gearx');console.log('after x',await p.evaluate(()=>document.getElementById('gear').open));
+await p.click('#gear summary');await p.mouse.click(5,300);console.log('after outside',await p.evaluate(()=>document.getElementById('gear').open));
+await p.screenshot({path:'gear_closed.png'});console.log(errs);await b.close();})();

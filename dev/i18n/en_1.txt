@@ -1,0 +1,357 @@
+0	Player
+1	invalid action received
+2	split of ⟦⟧
+3	 (⟦⟧ folds)
+4	<b>Read-only access.</b> Your account can view this page but can't play. The creator needs to invite you by email with the “Editor” role (Share menu).
+5	Opponent
+6	Me
+7	Casino green
+8	Midnight blue
+9	Burgundy
+10	Carbon
+11	Royal purple
+12	Turquoise
+13	Bright red
+14	Royal blue
+15	Steel gray
+16	Amber
+17	Large index
+18	Classic
+19	Centered
+20	Solid colors
+21	J · Q · K (like online)
+22	Visible
+23	Hidden (tap to see)
+24	Heads-up
+25	10-max table
+26	Beginner
+27	Regular
+28	Expert
+29	Mixed
+30	Beginners: they play too many hands, call a lot and rarely bluff. Great for learning to bet for value.
+31	Regulars: solid, serious play, but predictable: they rarely bluff and don't adapt to you.
+32	Experts: Nash push/fold when short-stacked, ranges and equity, balanced bluffs; they adapt to your style.
+33	Champions 👑: the toughest level. They compare several bet sizes on every hand, pick the most profitable one and spot when you fold too often so they can exploit it. Tested over thousands of hands: they beat the Experts. Good luck!
+34	Mixed: beginners, regulars and experts at the same table (heads-up: random level). Each player's level is shown on their portrait.
+35	Play the bot 
+36	beginner
+37	regular
+38	Start an Express
+39	Start a 6-max table
+40	Start a 10-max table
+41	Tournament
+42	Cash game
+43	💵 Cash game
+44	Unlimited
+45	Until I stop it
+46	Player
+47	Can't send moves: your friend must be invited to this page with play access (not just view access).
+48	Waiting for your friend…
+49	Connecting to the table…
+50	Read-only access: the creator needs to invite you by email with the “Editor” role (Share menu), then reopen the link.
+51	Two-player games work on claude.ai while you're signed in.
+52	Couldn't connect to the table.
+53	<b>The table creator isn't on the page.</b> They need to keep the poker page open with the screen on. As soon as they're back, the game starts automatically.
+54	Copied!
+55	Bot 
+56	Come play poker with me on 3Bet-poker 🃏♠️ Free, play money, with friends or against bots, plus a coach to help you improve.
+57	Share the app
+58	Up for some poker?
+59	Messenger
+60	Telegram
+61	Facebook
+62	More…
+63	Copy
+64	<div class="shc"><div class="shg"></div><div class="shh"><img src="⟦⟧" alt="" onerror="this.remove()"><div><b>Share 3Bet-poker</b><small>Invite your friends to join you</small></div><button class="x" id="sh-x" aria-label="Close">✕</button></div>\n <div class="shl">⟦⟧<button class="sho" id="sh-more" type="button"><i style="background:#5b6470">⟦⟧</i>⟦⟧</button></div>\n <div class="shk"><span>⟦⟧</span><button type="button" id="sh-copy">Copy link</button></div>\n <p class="shn">To play together: create a game in “Play with friends”, then send the table code.</p></div>
+65	✓ Copied
+66	Leave the game? It will end for all players.
+67	Leave the game? It will end for all players.
+68	The coach will read its tips out loud.
+69	Good luck
+70	Well played
+71	Nice play
+72	Lucky…
+73	Bluffing?
+74	Thinking…
+75	Ouch!
+76	Nice hand
+77	Not bad…
+78	Respect
+79	Fold
+80	Check / Fold
+81	Call 
+82	Check
+83	Call any
+84	Fold
+85	All-in 
+86	Bet 
+87	Raise to 
+88	Preflop
+89	Flop
+90	Turn
+91	River
+92	=
+93	=
+94	Waiting for your friend…
+95	Shuffling…
+96	<span>Tournament · Hand <b>⟦⟧</b></span><span>Blinds <b>⟦⟧/⟦⟧</b></span><span>Blinds up in ⟦⟧ hand(s)</span>
+97	<span>Cash game · Hand <b>⟦⟧</b></span><span>Blinds <b>⟦⟧/⟦⟧</b></span><span>Result <b>⟦⟧</b></span>
+98	<span>Coach: <b>⟦⟧%</b> good decisions</span>
+99	=
+100	Sync problem: 
+101	. Leave and create the table again.
+102	Your friend left the table. Waiting for them to come back…
+103	Split pot
+104	You win 
+105	All-in and called: turning all the cards over…
+106	Showdown…
+107	Encrypted shuffle…
+108	 · your turn
+109	Dealing…
+110	 is thinking…
+111	You win the tournament
+112	 wins the tournament
+113	Your friend can start the rematch.
+114	Check
+115	Call 
+116	Check
+117	Raise
+118	Waiting
+119	Button (small blind)
+120	Split
+121	You win
+122	of the pot of
+123	<span class="badge">WINS</span>
+124	Both players have exactly the same 5-card hand: the pot is split.
+125	<p class="why"><b>Why?</b> ⟦⟧ <span class="note">You always keep the best 5-card combination from the player's 2 cards and the 5 on the board (shown in green on the table).</span></p>
+126	You folded
+127	 folds
+128	<p class="why">⟦⟧: ⟦⟧ take⟦⟧ the pot <b>without showing cards</b>. <span class="note">In poker, when a player folds, the other one wins the pot without a showdown.</span></p>
+129	Starting hand
+130	<div class="hand"><div class="mini">⟦⟧</div><div><div class="who">The bot had (revealed for practice)</div><div class="what">⟦⟧</div></div></div>
+131	<div class="note vxh" style="margin:8px 0">Your decisions this hand: ⟦⟧ ⟦⟧</div>
+132	<div class="next"><button class="big b-gold" data-next="1">Next hand⟦⟧</button></div>
+133	Waiting for 
+134	you need <b>⟦⟧</b>
+135	Expert: 
+136	Tip
+137	⟦⟧/⟦⟧ good decisions
+138	It analyzes every decision you make
+139	<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Golden rules</button><small>⟦⟧</small></h3>
+140	Starting hand: top 
+141	 for the next card (you pay one card at a time: ×2)
+142	 by the river (×4)
+143	<dl class="kv"><dt>Your hand</dt><dd>⟦⟧</dd>⟦⟧</dl>
+144	<dl class="kv" style="margin-top:6px"><dt>Pot odds</dt><dd>call ⟦⟧ into a pot of ⟦⟧ → you need <span style="white-space:nowrap">⟦⟧</span></dd></dl>
+145	<div class="note" style="margin-top:8px">Your equity vs. the bot's likely hands: <b style="color:var(--ink)">⟦⟧</b></div><div class="meter"><i style="width:⟦⟧%"></i>⟦⟧</div>
+146	<div class="note">Nash at ⟦⟧ BB: top ⟦⟧% of hands.</div>
+147	<div class="vd ok"><b>An expert would: ⟦⟧</b>⟦⟧⟦⟧</div>
+148	<button class="hint" id="hint">What would an expert do?</button>
+149	<div class="note">The coach is thinking…</div>
+150	✓ Good decision
+151	≈ Defensible
+152	✗ Needs work
+153	 <small style="opacity:.7;font-weight:400">(your decision 
+154	On iPhone, full screen works through the installed app (“Install” button on the home screen). <b>Then turn your phone sideways</b>: the table adjusts automatically.
+155	Full screen isn't allowed here. Open the game in your browser or in the installed app, then try again. <b>Turn your phone sideways</b>: the table adjusts automatically.
+156	<b>Turn your phone sideways</b> for the best view of the table.
+157	Exit full screen
+158	Full screen
+159	Join the table
+160	Connecting…
+161	<b>This account can't play online on this page.</b> Make sure you're signed in to Claude. If you are, your access is read-only: the page creator needs to invite you by email with the “Editor” role (Share menu), then reopen the link.
+162	Your table is ready. Send the link to your friends.
+163	Your friends are inviting you to their table! Pick a nickname and an avatar, then tap “Join”.
+164	Back to your table…
+165	Resuming your game…
+166	Your game at table ⟦⟧ is in progress. 
+167	You were seated at table ⟦⟧. 
+168	Back to the table
+169	No thanks
+170	A ⟦⟧ game is in progress (hand ⟦⟧). 
+171	Resume
+172	Quit
+173	Your table is ready. Send the link to your friend.
+174	Your friend is inviting you to their table! Pick a nickname and an avatar, then tap “Join”.
+175	PRIVATE CLUB · TOURNAMENTS &amp; CASH GAMES
+176	Poker Club
+177	Play with friends, improve with the coach
+178	Texas Hold'em with friends, with a coach that helps you improve. Play money, 100% free.
+179	Create a game
+180	Private with friends or open to everyone. 2 to 10 players.
+181	Open tables 
+182	Games in progress where you can take a seat.
+183	Play against bots
+184	From beginner to expert, whenever you want.
+185	10 questions per topic, every answer explained.
+186	Calculator
+187	Your odds of winning, your outs, call or fold, which hands to play.
+188	Share with a friend
+189	Send the app via WhatsApp, text, email… and play together.
+190	My progress
+191	Level, badges, stats, hands to review.
+192	👤 My profile: nickname, photo, table color, card style 
+193	🃏 Open tables
+194	Tables their creators have opened to everyone. Tap “Sit down”: you'll get cards on the next hand.
+195	Loading the table list…
+196	Create a game
+197	You're the host: choose whether the table is 
+198	private
+199	 (invite only, with a code) or 
+200	 to all players in the app. Play money, nobody sees your cards, with rebuys and a winnings summary at the end.
+201	Create a table (2 to 10 players)
+202	or secure heads-up mode (two players only)
+203	Copy
+204	Or just give them the code: 
+205	Waiting for your friend…
+206	Keep this page open with the screen on: after sending the link, come back here.
+207	Got a table code?
+208	Join
+209	Against bots
+210	Against bots at the level of your choice, from beginner to champion. The coach always judges your decisions like an expert.
+211	Table format
+212	Game type
+213	Bot level
+214	Play the expert bot
+215	Sets of 10 questions on one topic: reading hands, counting outs, pot odds, opening by position, shove or fold, calling an all-in, facing a bet, value betting, estimating your odds. Every answer is explained, with a link to the calculator.
+216	Start a drill
+217	My journey
+218	Club leaderboard
+219	All players on this page, ranked by experience. Your progress is also saved to your account, so you'll find it on all your devices.
+220	 Show me on the leaderboard (nickname, avatar, level and experience, visible to people who have access to this page)
+221	My profile and settings
+222	Nickname
+223	Your character
+224	Table color 
+225	If you create the table, your friend will play on this felt.
+226	Card style
+227	Card colors
+228	Face card letters
+229	My cards at the table 
+230	Handy when playing side by side: your cards stay face down, and you press on them to look.
+231	Game mode
+232	Starting stack
+233	Blind increase
+234	Blinds
+235	Buy-in of 100 big blinds, automatic rebuy.
+236	Time to act
+237	Pause after each hand
+238	Options
+239	Table color
+240	The felt is chosen by whoever created the table.
+241	Card style
+242	Large index
+243	Classic
+244	Centered
+245	Solid colors
+246	French face cards (V, D, R)
+247	Stacks and pot in big blinds (BB)
+248	Pause after the hand
+249	Until I tap
+250	🔊 Coach out loud
+251	My hand (solo)
+252	Hide my cards (press to see)
+253	Sounds
+254	Leave
+255	Show
+256	Min
+257	Pot
+258	All-in
+259	Fold
+260	Check
+261	Raise
+262	Chat
+263	 Read messages out loud
+264	Chat with the players at the table here.
+265	Send
+266	Hand history
+267	RAW3BET logo
+268	What would you like to do?
+269	Invite link
+270	Full screen
+271	Landscape full screen
+272	Sounds
+273	Mute or unmute
+274	Press and hold to see my cards
+275	Amount
+276	Write a message…
+277	Message
+278	Tap, speak, then tap again to send
+279	Dictate a message
+280	Jack
+281	Queen
+282	King
+283	Ace
+284	Jacks
+285	Queens
+286	Kings
+287	Aces
+288	clubs
+289	hearts
+290	High card
+291	Pair
+292	Two pair
+293	Three of a kind
+294	Straight
+295	Flush
+296	Full house
+297	Four of a kind
+298	Straight flush
+299	no combination: the highest card counts
+300	two cards of the same rank
+301	two different pairs
+302	three cards of the same rank
+303	five cards in a row
+304	five cards of the same suit
+305	three of a kind plus a pair
+306	four cards of the same rank
+307	five cards in a row, all of the same suit
+308	Royal flush
+309	Straight flush to the 
+310	Four 
+311	Full house, 
+312	 full of 
+313	Flush in 
+314	Straight to the 
+315	Three 
+316	Two pair, 
+317	Pair of 
+318	High card 
+319	Full house
+320	A full house
+321	Four of a kind
+322	Four of a kind
+323	Three of a kind
+324	Three of a kind
+325	Straight
+326	A straight
+327	Flush
+328	A flush
+329	Pair
+330	A pair
+331	Two pair
+332	Two pair
+333	Straight flush
+334	A straight flush
+335	High card
+336	just a high card
+337	two pair
+338	four of a kind
+339	Same type of hand, but stronger: ⟦⟧ vs. ⟦⟧.
+340	Both have a straight: the higher one wins (⟦⟧ vs. ⟦⟧).
+341	Same hand: the side card (the “kicker”) decides it: ⟦⟧ vs. ⟦⟧.
+342	Exactly the same hand: the pot is split.
+343	open-ended straight draw
+344	double gutshot
+345	gutshot straight draw
+346	Equity ⟦⟧ vs. their likely hands; you need ⟦⟧ to call.
+347	Equity ⟦⟧: not enough, you need ⟦⟧.
+348	At ⟦⟧ BB, the Nash strategy shoves ⟦⟧% of hands, including this one.
+349	At ⟦⟧ BB, the Nash strategy doesn't play this hand (top ⟦⟧% only).
+350	After a button limp, shove your best hands (top ⟦⟧%).
+351	See the flop for free.
+352	Resteal: vs. a raise, shove the top ⟦⟧% at ⟦⟧ BB.
+353	Good price: ⟦⟧ equity for ⟦⟧ needed.
+354	Hand too weak to call or shove.
+355	Standard raise: on the button heads-up, open about 70% of hands.
+356	Occasional trap.

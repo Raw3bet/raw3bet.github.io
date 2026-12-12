@@ -1,0 +1,10 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:1});await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:'Julie',av:'a2'}));});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>d.accept());
+await p.goto('http://localhost:8766/index.html');await p.waitForTimeout(1500);await p.click('[data-go="ch-amis"]');await p.click('#ccreate');await p.waitForTimeout(1500);
+await p.evaluate(()=>{const b=document.getElementById('ct-bot');b&&b.click();});await p.waitForTimeout(300);console.log('private bots',await p.evaluate(()=>__m.CL.bots));
+await p.evaluate(()=>[...document.querySelectorAll('#copen button')].find(x=>/Ouverte/.test(x.textContent)).click());await p.waitForTimeout(400);
+console.log('open bots',await p.evaluate(()=>__m.CL.bots),'cbots row',await p.evaluate(()=>!!document.getElementById('cbots')),'ct-bot visible',await p.evaluate(()=>{const b=document.getElementById('ct-bot');return !!(b&&b.offsetParent);}));
+console.log('note',await p.evaluate(()=>[...document.querySelectorAll('#cwait .f')].map(x=>x.innerText).find(t=>/Robots/.test(t))));
+await p.evaluate(()=>{showView('ch-open');saleUI();});await p.waitForTimeout(300);
+console.log('prices',await p.$$eval('[data-sf="p"]',x=>x.map(e=>e.textContent).join(',')),'rows',await p.$$eval('.sal-r',r=>r.length));
+console.log('errs',errs);await b.close();})();

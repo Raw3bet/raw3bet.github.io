@@ -1,0 +1,5 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],locale:'fr-FR'});await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:'Ali',av:'a3',hide:true,fmt:'m6',gold:1}));});const p=await c.newPage();
+await p.goto('http://localhost:8766/');await p.waitForTimeout(1200);await p.click('.h-solo');await p.waitForTimeout(300);await p.click('#bot');await p.waitForTimeout(2500);await p.evaluate(()=>{const g=document.getElementById('gold');if(g)g.remove();});
+console.log(await p.evaluate(()=>[...document.querySelectorAll('.ms.me .mc,#c0')].map(m=>{const r=m.getBoundingClientRect();const e=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);let path=[];for(let x=e;x&&path.length<6;x=x.parentElement)path.push(x.tagName+'#'+x.id+'.'+String(x.className).slice(0,30));return [m.id||m.className,m.offsetParent?'vis':'hid',Math.round(r.x),Math.round(r.y),path.join(' < ')];})));
+await b.close();})();

@@ -1,0 +1,13 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:1,locale:'fr-FR'});
+await c.addInitScript(()=>{if(!localStorage.getItem('hu-me'))localStorage.setItem('hu-me',JSON.stringify({nick:'Nico',av:'a2',goldSeen:1,coach:true,mode:'c',fmt:'m6',bl:[10,20]}));if(!localStorage.getItem('hu-bank'))localStorage.setItem('hu-bank',JSON.stringify({bal:2100,peak:20000,seat:null,last:Date.now(),streak:2,n:2,hist:[]}));});
+const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('dialog',d=>{errs.push('DIALOG '+d.message().slice(0,120));d.accept();});
+await p.goto('http://localhost:8766/');await p.waitForTimeout(1200);
+await p.evaluate(()=>{const g=document.getElementById('gold');if(g)g.remove();document.querySelector('[data-go="ch-solo"]').click();});await p.waitForTimeout(300);
+await p.locator('#ch-solo').screenshot({path:'bank_lobby.png'});
+await p.evaluate(()=>document.getElementById('bot').click());await p.waitForTimeout(1500);
+let B=await p.evaluate(()=>JSON.parse(localStorage.getItem('hu-bank')));console.log('sat',B.bal,B.seat&&B.seat.amt);
+await p.evaluate(()=>{window.__auto=setInterval(()=>{try{const f=__mt().f;if(f.mMyTurn()){f.mHuman('f');}const T=__m.MT;if(T&&T.s&&T.s.phase==='done'&&!window.__z){window.__z=1;T.seats[0].stack=3;const n=document.querySelector('#result [data-next]');if(n)n.click();}}catch(e){}},200);});
+await p.waitForTimeout(8000);
+B=await p.evaluate(()=>JSON.parse(localStorage.getItem('hu-bank')));console.log('after bust',B.bal,B.seat,'streak',B.streak,'MT?',await p.evaluate(()=>!!__m.MT));
+console.log(errs);await b.close();})();

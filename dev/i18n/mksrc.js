@@ -1,0 +1,1 @@
+const fs=require('fs');for(let i=1;i<=4;i++){const d=JSON.parse(fs.readFileSync(`todo_${i}.json`));fs.writeFileSync(`src_${i}.txt`,d.map(u=>u.id+'\t'+u.segs.map(s=>s.replace(/\n/g,'⏎')).join('⟦⟧')).join('\n')+'\n');}

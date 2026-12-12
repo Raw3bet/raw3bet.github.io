@@ -1,0 +1,10 @@
+const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:2});
+await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:'Julie',av:'a2'}));localStorage.setItem('hu-did','juliezzz1234567890ab');
+const now=Date.now(),R=(g,d,rows)=>({g,t:now-d*864e5,h:'Julie',cash:false,rows});
+localStorage.setItem('hu-friends',JSON.stringify([{u:'hugozzzz',n:'Hugo',av:'a4',st:'ok',t:1},{u:'nadiazzz',n:'Nadia',av:'a6',st:'ok',t:1},{u:'paulzzzz',n:'Paul',av:'a8',st:'ok',t:1}]));
+localStorage.setItem('hu-clubs',JSON.stringify([{id:'clubtest01',name:'Les jeudis',owner:'juliezzz',m:[{u:'juliezzz',n:'Julie',av:'a2'},{u:'hugozzzz',n:'Hugo',av:'a4'},{u:'nadiazzz',n:'Nadia',av:'a6'}],gone:[],res:[R('a',9,[{u:'juliezzz',n:'Julie',net:20},{u:'hugozzzz',n:'Hugo',net:-10},{u:'nadiazzz',n:'Nadia',net:-10}]),R('b',2,[{u:'juliezzz',n:'Julie',net:-10},{u:'hugozzzz',n:'Hugo',net:25},{u:'nadiazzz',n:'Nadia',net:-15}]),R('c',0.1,[{u:'juliezzz',n:'Julie',net:15},{u:'hugozzzz',n:'Hugo',net:-5},{u:'nadiazzz',n:'Nadia',net:-10}])]}]));});
+const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));await p.goto(process.argv[2]||'http://localhost:8766/index.html');await p.waitForTimeout(2500);
+await p.click('.h-friends');await p.waitForTimeout(300);await p.screenshot({path:'t7/cb_list.png'});await p.click('[data-cb]');await p.waitForTimeout(300);await p.screenshot({path:'t7/cb_page.png',fullPage:false});
+console.log(await p.evaluate(()=>document.querySelector('.cb-board')?.innerText.replace(/\s+/g,' ')));
+await p.evaluate(()=>{document.getElementById('exo').classList.remove('on')});await p.evaluate(()=>window.scrollTo(0,1e6));await p.waitForTimeout(300);console.log('copy:',await p.evaluate(()=>document.querySelector('.r3-copy')?.innerText.replace(/\s+/g,' ')));
+console.log('errs',errs);await b.close();})();

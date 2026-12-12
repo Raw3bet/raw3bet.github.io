@@ -1,0 +1,1357 @@
+[
+{
+"f": "v2.html",
+"old": "throw new Error('carte invalide')",
+"new": "throw new Error('invalid card')"
+},
+{
+"f": "v2.html",
+"old": "this.hist.unshift(`Main ${s.h} : `+(w.length>1?`split of ${T}`:`${nm(w[0])} gagne ${T}`)",
+"new": "this.hist.unshift(`Hand ${s.h}: `+(w.length>1?`split pot of ${T}`:`${nm(w[0])} wins ${T}`)"
+},
+{
+"f": "v2.html",
+"old": "['fr','V · D · R (Valet, Dame, Roi)']",
+"new": "['fr','V · D · R (French style)']"
+},
+{
+"f": "v2.html",
+"old": "'Classiques (2 couleurs)'",
+"new": "'Classic (2 colors)'"
+},
+{
+"f": "v2.html",
+"old": "['x3','Expresso (3)']",
+"new": "['x3','Express (3)']"
+},
+{
+"f": "v2.html",
+"old": "{hu:'Play the bot '+{deb:'beginner',reg:'regular',exp:'expert',pro:'champion',mix:'(niveau surprise)'}[me.skill||'exp'],",
+"new": "{hu:{deb:'Play the beginner bot',reg:'Play the regular bot',exp:'Play the expert bot',pro:'Play the champion bot',mix:'Play a surprise-level bot'}[me.skill||'exp'],"
+},
+{
+"f": "v2.html",
+"old": "'🏆 Tournoi'",
+"new": "'🏆 Tournament'"
+},
+{
+"f": "v2.html",
+"old": "[500,'500 (Expresso)'],[1500,L3('1 500','1,500','1.500')],[3000,L3('3 000','3,000','3.000')],[5000,'5 000']",
+"new": "[500,'500 (Express)'],[1500,'1,500'],[3000,'3,000'],[5000,'5,000']"
+},
+{
+"f": "v2.html",
+"old": "[[5,'Turbo (5 mains)'],[10,'Normale (10 mains)'],[20,'Lente (20 mains)']]",
+"new": "[[5,'Turbo (5 hands)'],[10,'Normal (10 hands)'],[20,'Slow (20 hands)']]"
+},
+{
+"f": "v2.html",
+"old": "'Allez, tapis !'",
+"new": "'All in, let’s go!'"
+},
+{
+"f": "v2.html",
+"old": "aria-label=\"${RN[c>>2]} de ${SUN[c&3]}\"",
+"new": "aria-label=\"${RN[c>>2]} of ${SUN[c&3]}\""
+},
+{
+"f": "v2.html",
+"old": "e.a==='f'?'SE COUCHE':e.a==='k'?'PAROLE':e.a==='c'?(e.allin?'SUIT · TAPIS':'SUIT'):e.allin?'TAPIS':(e.bet?'MISE ':'RELANCE ')",
+"new": "e.a==='f'?'FOLD':e.a==='k'?'CHECK':e.a==='c'?(e.allin?'CALL · ALL-IN':'CALL'):e.allin?'ALL-IN':(e.bet?'BET ':'RAISE ')"
+},
+{
+"f": "v2.html",
+"old": "<span>Blinds up in ${c.speed-((G.h-1)%c.speed)} hand(s)</span>",
+"new": "<span>Blinds up in ${c.speed-((G.h-1)%c.speed)} hand${c.speed-((G.h-1)%c.speed)>1?'s':''}</span>"
+},
+{
+"f": "v2.html",
+"old": "msg=s.res.w.length>1?'Split pot':(s.res.w[0]===m?'You win ':nm(s.res.w[0])+' gagne ')+fmt(s.res.T)",
+"new": "msg=s.res.w.length>1?'Split pot':(s.res.w[0]===m?'You win ':nm(s.res.w[0])+' wins ')+fmt(s.res.T)"
+},
+{
+"f": "v2.html",
+"old": "<h2>${G.over.w===m?'Victoire ! 🏆':'Perdu… 😢'}</h2><p></p><button class=\"big b-gold\" id=\"again\" style=\"max-width:280px\">Revanche</button>",
+"new": "<h2>${G.over.w===m?'Victory! 🏆':'You lost… 😢'}</h2><p></p><button class=\"big b-gold\" id=\"again\" style=\"max-width:280px\">Rematch</button>"
+},
+{
+"f": "v2.html",
+"old": "+` en ${G.h} mains.`",
+"new": "+` in ${G.h} hand${G.h>1?'s':''}.`"
+},
+{
+"f": "v2.html",
+"old": "(L.toCall>=G.stack[m]?' (tapis)':'')",
+"new": "(L.toCall>=G.stack[m]?' (all-in)':'')"
+},
+{
+"f": "v2.html",
+"old": "const winnerName=r.w.length>1?'Split':(r.w[0]===m?'You win':esc(P[r.w[0]].nick)+' gagne');\n box.push(`<h3>${winnerName} ${r.w.length>1?'of the pot of':''} ${fmt(r.T)} jetons</h3>`);",
+"new": "const winnerName=r.w.length>1?'Split pot of':(r.w[0]===m?'You win':esc(P[r.w[0]].nick)+' wins');\n box.push(`<h3>${winnerName} ${fmt(r.T)} chips</h3>`);"
+},
+{
+"f": "v2.html",
+"old": "${i===m?' (vous)':''}</div><div class=\"what\">",
+"new": "${i===m?' (you)':''}</div><div class=\"what\">"
+},
+{
+"f": "v2.html",
+"old": "aria-label=\"Ordre des mains, de la plus faible à la plus forte\"",
+"new": "aria-label=\"Hand rankings, from weakest to strongest\""
+},
+{
+"f": "v2.html",
+"old": "${f===m?'You folded':esc(P[f].nick)+' folds'}: ${f===m?esc(P[o].nick):'vous'} take${f===m?'':'z'} the pot",
+"new": "${f===m?'You folded':esc(P[f].nick)+' folds'}: ${f===m?esc(P[o].nick):'you'} take${f===m?'s':''} the pot"
+},
+{
+"f": "v2.html",
+"old": "<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(bd.length===3",
+"new": "<dt>Draw</dt><dd>${drawText(d)}: ${d.outs} outs ≈ ${Math.min(99,d.outs*(bd.length===3"
+},
+{
+"f": "v2.html",
+"old": "title=\"Seuil pour payer\"></u>`:''}</div>`);",
+"new": "title=\"Calling threshold\"></u>`:''}</div>`);"
+},
+{
+"f": "v2.html",
+"old": "(parfois : ${label(coachPol.opts[1])})",
+"new": "(sometimes: ${label(coachPol.opts[1])})"
+},
+{
+"f": "v2.html",
+"old": "<b>Quiz &amp; exercices</b>",
+"new": "<b>Quizzes &amp; drills</b>"
+},
+{
+"f": "v2.html",
+"old": "<h2>Quiz &amp; exercices</h2>",
+"new": "<h2>Quizzes &amp; drills</h2>"
+},
+{
+"f": "v2.html",
+"old": "<b>private</b> (invite only, with a code) or <b>ouverte</b> to all",
+"new": "<b>private</b> (invite only, with a code) or <b>open</b> to all"
+},
+{
+"f": "v2.html",
+"old": "<label>Cartes 4 couleurs<input",
+"new": "<label>4-color deck<input"
+},
+{
+"f": "brain.js",
+"old": "const RN=['2','3','4','5','6','7','8','9','10','Jack','Queen','King','Aces'];\nconst RNP=['2','3','4','5','6','7','8','9','10','Jacks','Queens','Kings','Aces'];\nconst SUN=['clubs','carreau','hearts','pique'];",
+"new": "const RN=['2','3','4','5','6','7','8','9','10','Jack','Queen','King','Ace'];\nconst RNP=['Twos','Threes','Fours','Fives','Sixes','Sevens','Eights','Nines','Tens','Jacks','Queens','Kings','Aces'];\nconst SUN=['clubs','diamonds','hearts','spades'];"
+},
+{
+"f": "brain.js",
+"old": "const deDe=r=>(r===12?\"d'\":'de ')+RNP[r];",
+"new": "const deDe=r=>'of '+RNP[r];"
+},
+{
+"f": "brain.js",
+"old": "  case 8:{const h=v&15;return h===12?'Royal flush':'Straight flush to the '+RN[h];}\n  case 7:return 'Four '+deDe((v>>4)&15);\n  case 6:return 'Full house, '+RNP[(v>>4)&15]+' full of '+RNP[v&15];\n  case 5:return 'Flush in '+SUN[five[0]&3]+', hauteur '+RN[(v>>16)&15];\n  case 4:return 'Straight to the '+RN[v&15];\n  case 3:return 'Three '+deDe((v>>8)&15);\n  case 2:return 'Two pair, '+RNP[(v>>8)&15]+' et '+RNP[(v>>4)&15];\n  case 1:return 'Pair'+deDe((v>>12)&15);\n  default:return 'High card '+RN[(v>>16)&15];}}",
+"new": "  case 8:{const h=v&15;return h===12?'Royal flush':'Straight flush, '+RN[h]+' high';}\n  case 7:return 'Four of a kind, '+RNP[(v>>4)&15];\n  case 6:return 'Full house, '+RNP[(v>>4)&15]+' full of '+RNP[v&15];\n  case 5:return 'Flush, '+RN[(v>>16)&15]+' high';\n  case 4:return 'Straight, '+RN[v&15]+' high';\n  case 3:return 'Three of a kind, '+RNP[(v>>8)&15];\n  case 2:return 'Two pair, '+RNP[(v>>8)&15]+' and '+RNP[(v>>4)&15];\n  case 1:return 'Pair '+deDe((v>>12)&15);\n  default:return 'High card, '+RN[(v>>16)&15];}}"
+},
+{
+"f": "brain.js",
+"old": "'High card'} bat ${({0:'just a high card',1:'une paire',2:'two pair',3:'un brelan',4:'une quinte',5:'une couleur',6:'un full',7:'four of a kind'})[cb]}.`;",
+"new": "'High card'} beats ${({0:'just a high card',1:'a pair',2:'two pair',3:'three of a kind',4:'a straight',5:'a flush',6:'a full house',7:'four of a kind'})[cb]}.`;"
+},
+{
+"f": "brain.js",
+"old": "if(d.fd)p.push('tirage couleur');",
+"new": "if(d.fd)p.push('flush draw');"
+},
+{
+"f": "brain.js",
+"old": "if(!why&&lvl!=='ok')why='An expert would rather:'+label(best)+'. '+best.why;",
+"new": "if(!why&&lvl!=='ok')why='An expert would rather '+label(best)+'. '+best.why;"
+},
+{
+"f": "brain.js",
+"old": "return o.allin?'faire tapis':(o.bet?'miser ':'raise to')+Math.round(o.to||0).toLocaleString('fr-FR');return{f:'se coucher',k:'parler (check)',c:'suivre'}[o.a]||'';}",
+"new": "return o.allin?'go all-in':(o.bet?'bet ':'raise to ')+Math.round(o.to||0).toLocaleString('en-US');return{f:'fold',k:'check',c:'call'}[o.a]||'';}"
+},
+{
+"f": "brain.js",
+"old": "if(r[0]===r[1])return{t:'Pair'+deDe(r[0]),sub:'servie',cat:1,pre:1};",
+"new": "if(r[0]===r[1])return{t:'Pocket '+RNP[r[0]],sub:'',cat:1,pre:1};"
+},
+{
+"f": "brain.js",
+"old": "const dt=d.fd?'tirage couleur':d.sd==='oesd'?'tirage quinte':'gutshot straight draw';",
+"new": "const dt=d.fd?'flush draw':d.sd==='oesd'?'straight draw':'gutshot';"
+},
+{
+"f": "brain.js",
+"old": "out.push(F(0.6,'Check.'))",
+"new": "out.push(F(0.6,'I\\'m out.'))"
+},
+{
+"f": "brain.js",
+"old": "out.push(F(0.55,'Check.'))",
+"new": "out.push(F(0.55,'I\\'m out.'))"
+},
+{
+"f": "brain.js",
+"old": "const deDe=r=>'of '+RNP[r];",
+"new": "const deDe=r=>'of '+RNP[r];\nconst ordN=n=>{n=+n||0;const t=n%100,u=n%10;return n+(t>10&&t<14?'th':u===1?'st':u===2?'nd':u===3?'rd':'th');};\nconst nHands=n=>(n=+n||0)+(n===1?' hand':' hands');\nconst anA=s=>(/^[aeiou]/i.test(String(s))?'an ':'a ')+s;"
+},
+{
+"f": "progress.js",
+"old": "const sc=v=>(/fr[-_]FR/i.test(v.lang)?4:0)+(/natural|neural|premium|enhanced|google|amélie|audrey|thomas|denise|henri/i.test(v.name)?3:0)",
+"new": "const sc=v=>(/en[-_]US/i.test(v.lang)?4:0)+(/natural|neural|premium|enhanced|google|samantha|alex|aria|jenny|guy/i.test(v.name)?3:0)"
+},
+{
+"f": "progress.js",
+"old": "VOX_S={'♠':'pique','♥':'hearts','♦':'carreau','♣':'clubs'};",
+"new": "VOX_S={'♠':'spades','♥':'hearts','♦':'diamonds','♣':'clubs'};"
+},
+{
+"f": "progress.js",
+"old": "(VOX_R[r]||r)+' de '+VOX_S[s]",
+"new": "(VOX_R[r]||r)+' of '+VOX_S[s]"
+},
+{
+"f": "progress.js",
+"old": ".replace(/\\bBB\\b/g,'grosse blinde').replace(/(\\d),(\\d)/g,'$1 virgule $2')",
+"new": ".replace(/\\bBB\\b/g,'big blind').replace(/(\\d),(\\d)/g,'$1$2')"
+},
+{
+"f": "progress.js",
+"old": ".replace(/≈/g,'environ ').replace(/×/g,' fois ')",
+"new": ".replace(/≈/g,'about ').replace(/×/g,' times ')"
+},
+{
+"f": "progress.js",
+"old": ".replace(/\\bvs\\b/g,'contre')",
+"new": ".replace(/\\bvs\\b\\.?/g,'versus')"
+},
+{
+"f": "progress.js",
+"old": "aria-label=\"Écouter le coach\" title=\"Écouter\"",
+"new": "aria-label=\"Listen to the coach\" title=\"Listen\""
+},
+{
+"f": "progress.js",
+"old": "return STN[x.st]+' : '+(x.vd.lvl",
+"new": "return STN[x.st]+': '+(x.vd.lvl"
+},
+{
+"f": "progress.js",
+"old": "(r?' Key takeaway:'+r:'')",
+"new": "(r?' Key takeaway: '+r:'')"
+},
+{
+"f": "progress.js",
+"old": "{id:'lvl10',t:'Niveau 10',",
+"new": "{id:'lvl10',t:'Level 10',"
+},
+{
+"f": "progress.js",
+"old": "const head=ctx.club?(ctx.win?'Victoire ! 🏆'",
+"new": "const head=ctx.club?(ctx.win?'Victory! 🏆'"
+},
+{
+"f": "progress.js",
+"old": "`${ctx.hands} mains · ${ctx.cashBB>=0?'+':''}${f1(ctx.cashBB||0)} BB`:`${ctx.place?ctx.place+(ctx.place===1?'er':'e')+' sur '+ctx.N+' · ':''}${ctx.hands} mains`}`",
+"new": "`${nHands(ctx.hands)} · ${ctx.cashBB>=0?'+':''}${f1(ctx.cashBB||0)} BB`:`${ctx.place?ordN(ctx.place)+' of '+ctx.N+' · ':''}${nHands(ctx.hands)}`}`"
+},
+{
+"f": "progress.js",
+"old": "`${FMTN[ctx.fmt]} · ${ctx.win?'1er':ctx.place+'e'} sur ${ctx.N} · ${ctx.hands} mains`;",
+"new": "`${FMTN[ctx.fmt]} · ${ordN(ctx.win?1:ctx.place)} of ${ctx.N} · ${nHands(ctx.hands)}`;"
+},
+{
+"f": "progress.js",
+"old": "aria-label=\"Évolution de vos notes\"",
+"new": "aria-label=\"Your scores over time\""
+},
+{
+"f": "progress.js",
+"old": "`${c.hands||0} mains · ${(c.cashBB||0)>=0?'+':''}${f1(c.cashBB||0)} BB`:`${c.place?c.place+(c.place===1?'er':'e')+' sur '+c.N+' · ':''}${c.hands||0} mains`;",
+"new": "`${nHands(c.hands)} · ${(c.cashBB||0)>=0?'+':''}${f1(c.cashBB||0)} BB`:`${c.place?ordN(c.place)+' of '+c.N+' · ':''}${nHands(c.hands)}`;"
+},
+{
+"f": "hands.js",
+"old": "tb:[6,11,'Sur-relance (3-bet)',",
+"new": "tb:[6,11,'Re-raise (3-bet)',"
+},
+{
+"f": "hands.js",
+"old": "nf=y=>k==='af'?String(y).replace('.',','):y+' %'",
+"new": "nf=y=>k==='af'?String(y):y+'%'"
+},
+{
+"f": "hands.js",
+"old": "<b>${nf(lo).replace(' %','')} to ${nf(hi)}</b>",
+"new": "<b>${nf(lo).replace('%','')} to ${nf(hi)}</b>"
+},
+{
+"f": "hands.js",
+"old": "const tag=ok?'✔ Bien':",
+"new": "const tag=ok?'✔ Good':"
+},
+{
+"f": "hands.js",
+"old": "const ACTN={f:'se couche',k:'parle',c:'suit',r:'relance'};",
+"new": "const ACTN={f:'folds',k:'checks',c:'calls',r:'raises'};"
+},
+{
+"f": "hands.js",
+"old": "snap(`${STN[st]} : ${rec.board.slice(0,nbOf(st))",
+"new": "snap(`${STN[st]}: ${rec.board.slice(0,nbOf(st))"
+},
+{
+"f": "hands.js",
+"old": "verb=e.p===0?{f:'vous couchez',k:'parlez',c:'suivez',r:'relancez'}[e.a]:ACTN[e.a];",
+"new": "verb=e.p===0?{f:'fold',k:'check',c:'call',r:'raise'}[e.a]:ACTN[e.a];"
+},
+{
+"f": "hands.js",
+"old": "${e.allin?(e.p===0?'faites tapis':'fait tapis'):verb}${e.a==='r'&&!e.allin?' à '+fmt(e.x)",
+"new": "${e.allin?(e.p===0?'go all-in':'goes all-in'):verb}${e.a==='r'&&!e.allin?' to '+fmt(e.x)"
+},
+{
+"f": "hands.js",
+"old": "snap(`${STN[k]} : ${rec.board.slice(0,nbOf(k))",
+"new": "snap(`${STN[k]}: ${rec.board.slice(0,nbOf(k))"
+},
+{
+"f": "hands.js",
+"old": "rec.names[j]).join(' et ');",
+"new": "rec.names[j]).join(' and ');"
+},
+{
+"f": "hands.js",
+"old": "${rec.win.length>1?'partagent':rec.win[0]===0?'remportez':'remporte'} ${fmt(rec.pot)}.",
+"new": "${rec.win.length>1?'split':rec.win[0]===0?'win':'wins'} ${fmt(rec.pot)}."
+},
+{
+"f": "hands.js",
+"old": ".replace(/^Un expert jouerait plutôt : [^.]*\\. ?/,'')",
+"new": ".replace(/^An expert would rather [^.]*\\. ?/,'')"
+},
+{
+"f": "hands.js",
+"old": "<b>Main ${r.h}</b> · ${FMTN[r.fk]||''}",
+"new": "<b>Hand ${r.h}</b> · ${FMTN[r.fk]||''}"
+},
+{
+"f": "hands.js",
+"old": "<i title=\"décisions à revoir\">",
+"new": "<i title=\"decisions to review\">"
+},
+{
+"f": "hands.js",
+"old": "lag:{n:'Large-agressif',",
+"new": "lag:{n:'Loose-aggressive',"
+},
+{
+"f": "hands.js",
+"old": "s:'le « roc »'",
+"new": "s:'the “rock”'"
+},
+{
+"f": "hands.js",
+"old": "s:'« nit »'",
+"new": "s:'the “nit”'"
+},
+{
+"f": "hands.js",
+"old": "stat:{n:'Large-passif',",
+"new": "stat:{n:'Loose-passive',"
+},
+{
+"f": "hands.js",
+"old": "s:'en construction'",
+"new": "s:'still taking shape'"
+},
+{
+"f": "hands.js",
+"old": "s:'tendance passive'",
+"new": "s:'leaning passive'"
+},
+{
+"f": "hands.js",
+"old": "s:'tendance agressive'",
+"new": "s:'leaning aggressive'"
+},
+{
+"f": "hands.js",
+"old": "${S.prov?' (provisoire)':''}",
+"new": "${S.prov?' (provisional)':''}"
+},
+{
+"f": "hands.js",
+"old": "ok.push('« '+R[k][2].replace(/ \\(.*\\)/,'').toLowerCase()+' »')",
+"new": "ok.push('“'+R[k][2].replace(/ \\(.*\\)/,'').toLowerCase()+'”')"
+},
+{
+"f": "hands.js",
+"old": "`Bravo : ${A.good.length>1?A.good.slice(0,-1).join(', ')+' et '+A.good.slice(-1):A.good[0]}.`",
+"new": "`Well done: ${A.good.length>1?A.good.slice(0,-1).join(', ')+' and '+A.good.slice(-1):A.good[0]}.`"
+},
+{
+"f": "hands.js",
+"old": "\"You've already played\"+A.played+\" hands: every",
+"new": "\"You've already played \"+A.played+\" hands: every"
+},
+{
+"f": "hands.js",
+"old": "g.whys.slice(0,2).join(' ; ')",
+"new": "g.whys.slice(0,2).join('; ')"
+},
+{
+"f": "multi.js",
+"old": "const MPOS_FR={BTN:'bouton',SB:'petite blinde',BB:'grosse blinde',UTG:'first to act (UTG)',",
+"new": "const MPOS_THE={BTN:1,SB:1,BB:1,LJ:1,HJ:1,CO:1},fromPos=p=>'from '+(MPOS_THE[p]?'the ':'')+(MPOS_FR[p]||p);\nconst MPOS_FR={BTN:'button',SB:'small blind',BB:'big blind',UTG:'under the gun (UTG)',"
+},
+{
+"f": "multi.js",
+"old": "`Open: ${v.pos?'en '+(MPOS_FR[v.pos]||v.pos)+', ':''}raise the top",
+"new": "`Open: ${v.pos?fromPos(v.pos)+', ':''}raise the top"
+},
+{
+"f": "multi.js",
+"old": "`Too weak to open ${v.pos?'en '+(MPOS_FR[v.pos]||v.pos):''}: we only",
+"new": "`Too weak to open${v.pos?' '+fromPos(v.pos):''}: we only"
+},
+{
+"f": "multi.js",
+"old": "${callers?' (already called by'+callers+' joueur(s))':''}",
+"new": "${callers?' (already called by '+callers+' player'+(callers>1?'s':'')+')':''}"
+},
+{
+"f": "multi.js",
+"old": "`Semi-bluff : ${drawText(d)} (${d.outs} outs).`",
+"new": "`Semi-bluff: ${drawText(d)} (${d.outs} outs).`"
+},
+{
+"f": "multi.js",
+"old": "${implied?' (+ tirage)':''}",
+"new": "${implied?' (+ draw)':''}"
+},
+{
+"f": "multi.js",
+"old": "T.hist.unshift(`Main ${s.h} — ${main.win.map(nm).join(' et ')} ${main.win.length>1?'partagent':main.win[0]===0&&nm(0)==='You'?'gagnez':'gagne'} ${fmt(r.T)}${r.sd?' avec '+desc:' (everyone folds)'}${s.elim.length?' · eliminated: '+s.elim.map(j=>T.seats[j].name+' ('+T.seats[j].place+'e)').join(', '):''}`);",
+"new": "T.hist.unshift(`Hand ${s.h} — ${main.win.map(nm).join(' and ')} ${main.win.length>1?'split':main.win[0]===0&&nm(0)==='You'?'win':'wins'} ${fmt(r.T)}${r.sd?' with '+desc:' (everyone folds)'}${s.elim.length?' · eliminated: '+s.elim.map(j=>T.seats[j].name+' ('+ordN(T.seats[j].place)+')').join(', '):''}`);"
+},
+{
+"f": "multi.js",
+"old": "x.place?x.place+'e':'—'):s.allin[j]&&s.phase!=='done'?'TAPIS':mAmt(x.stack,s.bb)}",
+"new": "x.place?ordN(x.place):'—'):s.allin[j]&&s.phase!=='done'?'ALL-IN':mAmt(x.stack,s.bb)}"
+},
+{
+"f": "multi.js",
+"old": "msg=p0.win.length>1?'Split pot':(p0.win[0]===0?'You win ':nm(p0.win[0])+' gagne ')+fmt(s.res.T);",
+"new": "msg=p0.win.length>1?'Split pot':(p0.win[0]===0?'You win ':nm(p0.win[0])+' wins ')+fmt(s.res.T);"
+},
+{
+"f": "multi.js",
+"old": "${T.over.ended?'End of the game':w?'Victoire ! 🏆':'Game over'}",
+"new": "${T.over.ended?'End of the game':w?'Victory! 🏆':'Game over'}"
+},
+{
+"f": "multi.js",
+"old": "`${win?win.name+' wins the tournament':'Tournament over'} en ${s.h} mains.`",
+"new": "`${win?win.name+' wins the tournament':'Tournament over'} in ${s.h} hands.`"
+},
+{
+"f": "multi.js",
+"old": "<h2>${T.over.win?'Victoire ! 🏆':paid?'In the money!':'Eliminated'}</h2>",
+"new": "<h2>${T.over.win?'Victory! 🏆':paid?'In the money!':'Eliminated'}</h2>"
+},
+{
+"f": "multi.js",
+"old": "taking ${T.f.paid[0]} % of the prize pool.`:`You finish in place ${pl} of ${N}${paid?' : '+T.f.paid[pl-1]+' % of the prize pool':''}, after ${s.h} hands.`",
+"new": "taking ${T.f.paid[0]}% of the prize pool.`:`You finish ${ordN(pl)} of ${N}${paid?', winning '+T.f.paid[pl-1]+'% of the prize pool':''}, after ${s.h} hands.`"
+},
+{
+"f": "multi.js",
+"old": "(L.toCall>=T.seats[0].stack?' (tapis)':'')",
+"new": "(L.toCall>=T.seats[0].stack?' (all-in)':'')"
+},
+{
+"f": "multi.js",
+"old": "'🤝 Split pot':nm(p0.win[0])+' gagne'}",
+"new": "'🤝 Split pot':nm(p0.win[0])+' wins'}"
+},
+{
+"f": "multi.js",
+"old": "`${k?'Side pot '+k:'Main pot'} : ${fmt(p.amt)} → ${p.win.map(nm).join(' et ')}`",
+"new": "`${k?'Side pot '+k:'Main pot'}: ${fmt(p.amt)} → ${p.win.map(nm).join(' and ')}`"
+},
+{
+"f": "multi.js",
+"old": "s.elim.map(j=>nm(j)+' ('+T.seats[j].place+'e)').join(', ')",
+"new": "s.elim.map(j=>nm(j)+' ('+ordN(T.seats[j].place)+')').join(', ')"
+},
+{
+"f": "multi.js",
+"old": "aria-label=\"Revoir la main\" title=\"Revoir la main\">↺ Revoir</button>",
+"new": "aria-label=\"Review the hand\" title=\"Review the hand\">↺ Review</button>"
+},
+{
+"f": "multi.js",
+"old": "'Starting hand: top '+f1(RANKPCT[clsOf(h)])+' %'}</dd>${s.pos[0]?",
+"new": "'Starting hand: top '+f1(RANKPCT[clsOf(h)])+'%'}</dd>${s.pos[0]?"
+},
+{
+"f": "multi.js",
+"old": "<dt>Tirage</dt><dd>${drawText(d)} : ${d.outs} outs ≈ ${Math.min(99,d.outs*(s.board.length===3&&!(mCoachPol&&mCoachPol.info.toCall>0)?4:2))} %",
+"new": "<dt>Draw</dt><dd>${drawText(d)}: ${d.outs} outs ≈ ${Math.min(99,d.outs*(s.board.length===3&&!(mCoachPol&&mCoachPol.info.toCall>0)?4:2))}%"
+},
+{
+"f": "multi.js",
+"old": "${i.n>2?'des '+(i.n-1)+' adversaires':'of your opponent'}",
+"new": "${i.n>2?'of your '+(i.n-1)+' opponents':'of your opponent'}"
+},
+{
+"f": "multi.js",
+"old": "title=\"Seuil pour payer\"></u>",
+"new": "title=\"Calling threshold\"></u>"
+},
+{
+"f": "multi.js",
+"old": "go all-in with roughly the top ${f1(i.push)} % of hands",
+"new": "go all-in with roughly the top ${f1(i.push)}% of hands"
+},
+{
+"f": "multi.js",
+"old": "opening range from this position: top ${f1(i.open)} % of hands.",
+"new": "opening range from this position: top ${f1(i.open)}% of hands."
+},
+{
+"f": "multi.js",
+"old": "(parfois : ${label(mCoachPol.opts[1])})",
+"new": "(sometimes: ${label(mCoachPol.opts[1])})"
+},
+{
+"f": "multi.js",
+"old": "'top '+f1(RANKPCT[clsOf(h)])+' %'):'';",
+"new": "'top '+f1(RANKPCT[clsOf(h)])+'%'):'';"
+},
+{
+"f": "multi.js",
+"old": "data-lx=\"Équité / chances\">chances</button>",
+"new": "data-lx=\"Equity / chances\">chances</button>"
+},
+{
+"f": "multi.js",
+"old": "data-lx=\"Il faut X %\">you need</button>",
+"new": "data-lx=\"X% needed\">you need</button>"
+},
+{
+"f": "exo.js",
+"old": "const exPc=x=>Math.round(x*100)+' %';",
+"new": "const exPc=x=>Math.round(x*100)+'%';"
+},
+{
+"f": "exo.js",
+"old": "const POSN={UTG:{k:5,n:'UTG (first to act)'},MP:{k:4,n:'middle position (MP)'},CO:{k:3,n:'cutoff (CO)'},BTN:{k:2,n:'bouton (BTN)'},SB:{k:1,n:'small blind (SB)',f:1}};",
+"new": "const POSN={UTG:{k:5,n:'UTG (first to act)',a:''},MP:{k:4,n:'middle position (MP)',a:'in '},CO:{k:3,n:'cutoff (CO)',a:'in the '},BTN:{k:2,n:'button (BTN)',a:'on the '},SB:{k:1,n:'small blind (SB)',a:'in the ',f:1}};"
+},
+{
+"f": "exo.js",
+"old": "you're ${POSN[pos].f?'in the':'au'} <b>${POSN[pos].n}</b>, with ${k} player${k>1?'s':''} left to act${k>1?'nt':''} after you.",
+"new": "you're ${POSN[pos].a}<b>${POSN[pos].n}</b>, with ${k} player${k>1?'s':''} left to act after you."
+},
+{
+"f": "exo.js",
+"old": "${POSN[pos].f?'From the':'From'} ${POSN[pos].n}, a good player",
+"new": "From ${POSN[pos].a.replace(/^(in|on) /,'')}${POSN[pos].n}, a good player"
+},
+{
+"f": "exo.js",
+"old": "{t:'Suivre (limp)',ok:false}",
+"new": "{t:'Call (limp)',ok:false}"
+},
+{
+"f": "exo.js",
+"old": "${k===1?'heads-up':'avec '+k+' players behind'}",
+"new": "${k===1?'heads-up':'with '+k+' players behind'}"
+},
+{
+"f": "exo.js",
+"old": "${ok?'tapis !':'too weak, fold.'}",
+"new": "${ok?'shove!':'too weak, fold.'}"
+},
+{
+"f": "exo.js",
+"old": "Some cards help both draws: count them only once.':''}Total : <b>",
+"new": "Some cards help both draws: count them only once. ':''}Total: <b>"
+},
+{
+"f": "exo.js",
+"old": "[0.3,0.5,'30 à 50 %'],[0.5,0.7,'50 à 70 %']",
+"new": "[0.3,0.5,'30 to 50%'],[0.5,0.7,'50 to 70%']"
+},
+{
+"f": "exo.js",
+"old": "<span class=\"ex-l\">Vous</span>${exCards(h)}</div><div><span class=\"ex-l\">Lui</span>",
+"new": "<span class=\"ex-l\">You</span>${exCards(h)}</div><div><span class=\"ex-l\">Them</span>"
+},
+{
+"f": "exo.js",
+"old": "map(x=>({t:x+' %',ok:x===c}))",
+"new": "map(x=>({t:x+'%',ok:x===c}))"
+},
+{
+"f": "exo.js",
+"old": "const D=exPick([['tirage couleur',9],['open-ended straight draw',8],['gutshot straight draw',4],['flush + straight draw',15],['deux overcards',6]]);",
+"new": "const D=exPick([['flush draw',9],['open-ended straight draw',8],['gutshot straight draw',4],['flush + straight draw',15],['two-overcard draw',6]]);"
+},
+{
+"f": "exo.js",
+"old": "opts:[{t:'Miser 50',ok},{t:'Parler (check)',ok:!ok}]",
+"new": "opts:[{t:'Bet 50',ok},{t:'Check',ok:!ok}]"
+},
+{
+"f": "exo.js",
+"old": "['Top 20 %','the best 20% of the 169",
+"new": "['Top 20%','the best 20% of the 169"
+},
+{
+"f": "exo.js",
+"old": "[/(?<![\\wÀ-ÿ])équité(?![\\wÀ-ÿ])/i,'Equity / chances']",
+"new": "[/(?<![\\wÀ-ÿ])equity(?![\\wÀ-ÿ])/i,'Equity / chances']"
+},
+{
+"f": "exo.js",
+"old": "[/(?<![\\wÀ-ÿ])top \\d+(?:,\\d+)?\\s?%/,'Top 20 %'],[/(?<![\\wÀ-ÿ])il faut (?:<[^>]+>)?\\d+(?:,\\d+)?\\s?%/,'X% needed'],[/(?<![\\wÀ-ÿ])cote du pot(?![\\wÀ-ÿ])/i,'Pot odds']",
+"new": "[/(?<![\\wÀ-ÿ])top \\d+(?:\\.\\d+)?\\s?%/i,'Top 20%'],[/(?<![\\wÀ-ÿ])(?:you need (?:<[^>]+>)?\\d+(?:\\.\\d+)?\\s?%|(?:\\d+(?:\\.\\d+)?|x)\\s?% needed)/i,'X% needed'],[/(?<![\\wÀ-ÿ])pot odds(?![\\wÀ-ÿ])/i,'Pot odds']"
+},
+{
+"f": "exo.js",
+"old": "<button type=\"button\" class=\"chip\">Compris</button>",
+"new": "<button type=\"button\" class=\"chip\">Got it</button>"
+},
+{
+"f": "exo.js",
+"old": "<small>meilleur</small>",
+"new": "<small>best</small>"
+},
+{
+"f": "exo.js",
+"old": "aria-label=\"Retour aux thèmes\"",
+"new": "aria-label=\"Back to topics\""
+},
+{
+"f": "exo.js",
+"old": "${R.nb.length>1?'New badges':'New badge'} !</h3>",
+"new": "${R.nb.length>1?'New badges':'New badge'}!</h3>"
+},
+{
+"f": "calc.js",
+"old": "hand:['Ses 2 cartes',0,'their exact hand']",
+"new": "hand:['Their 2 cards',0,'their exact hand']"
+},
+{
+"f": "calc.js",
+"old": "BTN:['Button',44,'bouton'],SB:['P. blinde',45,",
+"new": "BTN:['Button',44,'button'],SB:['Small blind',45,"
+},
+{
+"f": "calc.js",
+"old": "const lab={h0:'votre 1re carte',h1:'votre 2e carte',v0:'sa 1re carte',v1:'sa 2e carte'}[CK.focus]||['the 1st flop card','the 2nd flop card','the 3rd flop card','le turn','la river'][+CK.focus[1]];",
+"new": "const lab={h0:'your 1st card',h1:'your 2nd card',v0:'their 1st card',v1:'their 2nd card'}[CK.focus]||['the 1st flop card','the 2nd flop card','the 3rd flop card','the turn card','the river card'][+CK.focus[1]];"
+},
+{
+"f": "calc.js",
+"old": "const pc0=x=>Math.round(x*100)+' %';",
+"new": "const pc0=x=>Math.round(x*100)+'%';"
+},
+{
+"f": "calc.js",
+"old": "vtxt=nb?` · lui : ${describe(vb.v,vb.five)}`:'';",
+"new": "vtxt=nb?` · them: ${describe(vb.v,vb.five)}`:'';"
+},
+{
+"f": "calc.js",
+"old": "<small>${cs.length} carte${cs.length>1?'s':''}</small>",
+"new": "<small>${cs.length} card${cs.length>1?'s':''}</small>"
+},
+{
+"f": "calc.js",
+"old": "${ok?'✔ PAYER':'✘ FOLD'}",
+"new": "${ok?'✔ CALL':'✘ FOLD'}"
+},
+{
+"f": "brain.js",
+"old": "const pc=x=>Math.round(x*100)+' %',",
+"new": "const pc=x=>Math.round(x*100)+'%',"
+},
+{
+"f": "cloud.js",
+"old": "(r.id===myId?' (vous)':'')",
+"new": "(r.id===myId?' (you)':'')"
+},
+{
+"f": "cloud.js",
+"old": "`Niv. ${n} · ${lvlTitle(n)} · ${+r.games||0} partie(s)${r.avg!=null?' · moy. '+String(r.avg).replace('.',',')+'/20':''}${r.exo?' · exercices '+(+r.exo)+'/80':''}`",
+"new": "`Lvl ${n} · ${lvlTitle(n)} · ${+r.games||0} game${+r.games===1?'':'s'}${r.avg!=null?' · avg '+String(r.avg)+'/20':''}${r.exo?' · drills '+(+r.exo)+'/80':''}`"
+},
+{
+"f": "club.js",
+"old": "${me0?me0.name:'un joueur'} is taking over.",
+"new": "${me0?me0.name:'a player'} is taking over."
+},
+{
+"f": "club.js",
+"old": "${p.me?'<small>vous</small>':''}",
+"new": "${p.me?'<small>you</small>':''}"
+},
+{
+"f": "club.js",
+"old": "value=\"${[5,10,20,50].includes(R.price)?'':String(R.price).replace('.',',')}\"",
+"new": "value=\"${[5,10,20,50].includes(R.price)?'':String(R.price)}\""
+},
+{
+"f": "club.js",
+"old": "value=\"${R.rbp!=null&&![R.price,5,10,20].includes(R.rbp)?String(R.rbp).replace('.',','):''}\"",
+"new": "value=\"${R.rbp!=null&&![R.price,5,10,20].includes(R.rbp)?String(R.rbp):''}\""
+},
+{
+"f": "club.js",
+"old": "${R.rb!==0?` · recave <b>${clMoney(clRbp(R))}</b> = ${fmt(S.stack)} jetons`:''}",
+"new": "${R.rb!==0?` · rebuy <b>${clMoney(clRbp(R))}</b> = ${fmt(S.stack)} chips`:''}"
+},
+{
+"f": "club.js",
+"old": "'Start the game ('+tot+' joueurs)'",
+"new": "'Start the game ('+tot+' players)'"
+},
+{
+"f": "club.js",
+"old": "[true,'🌍 Ouverte']",
+"new": "[true,'🌍 Open']"
+},
+{
+"f": "club.js",
+"old": "[[2,'2 niveaux'],[4,'4 niveaux'],[6,'6 niveaux']]",
+"new": "[[2,'2 levels'],[4,'4 levels'],[6,'6 levels']]"
+},
+{
+"f": "club.js",
+"old": "${p.me?'<small>vous</small>':p.host?",
+"new": "${p.me?'<small>you</small>':p.host?"
+},
+{
+"f": "club.js",
+"old": ":'Inviter'}</small></button>",
+"new": ":'Invite'}</small></button>"
+},
+{
+"f": "club.js",
+"old": "ctEsc(hostNm||'votre ami')}</h2></div><button class=\"x\" id=\"ct-x\" aria-label=\"Réduire\">",
+"new": "ctEsc(hostNm||'your friend')}</h2></div><button class=\"x\" id=\"ct-x\" aria-label=\"Minimize\">"
+},
+{
+"f": "club.js",
+"old": "'▶ Start the game ('+n+' joueurs)'",
+"new": "'▶ Start the game ('+n+' players)'"
+},
+{
+"f": "club.js",
+"old": "`${x.name} doesn't rebuy: eliminated (place ${x.place}).`",
+"new": "`${x.name} doesn't rebuy: eliminated (${ordN(x.place)} place).`"
+},
+{
+"f": "club.js",
+"old": "info:fmt(chips)+' jetons'});",
+"new": "info:fmt(chips)+' chips'});"
+},
+{
+"f": "club.js",
+"old": "info:x.out?pl+'e':T.over&&!T.over.ended?'1er':fmt(x.stack)+' jetons'});",
+"new": "info:x.out?ordN(pl):T.over&&!T.over.ended?'1st':fmt(x.stack)+' chips'});"
+},
+{
+"f": "club.js",
+"old": "info:x.out?pl+'e':T.over?(T.over.ended?fmt(x.stack)+' jetons':'1er'):fmt(x.stack)+' jetons'});",
+"new": "info:x.out?ordN(pl):T.over?(T.over.ended?fmt(x.stack)+' chips':'1st'):fmt(x.stack)+' chips'});"
+},
+{
+"f": "club.js",
+"old": "${T.cash?` = ${fmt(T.bl[1]*(T.cave||100))} jetons`:` = ${fmt(T.start)} jetons${clRbp(T.rules)!==pr?` · recave ${clMoney(clRbp(T.rules))}`:''}`}${rows.pool!=null?` · cagnotte ${clMoney(rows.pool)} (${(rows.paidH||T.f.paid).map((p,k)=>(k+1)+(k?'e':'er')+' '+p+' %').join(', ')}${T.seats.some(x=>x.bot)?' — entre joueurs humains : les robots jouent gratuitement':''})`:''}",
+"new": "${T.cash?` = ${fmt(T.bl[1]*(T.cave||100))} chips`:` = ${fmt(T.start)} chips${clRbp(T.rules)!==pr?` · rebuy ${clMoney(clRbp(T.rules))}`:''}`}${rows.pool!=null?` · prize pool ${clMoney(rows.pool)} (${(rows.paidH||T.f.paid).map((p,k)=>ordN(k+1)+' '+p+'%').join(', ')}${T.seats.some(x=>x.bot)?' — human players only: bots play for free':''})`:''}"
+},
+{
+"f": "club.js",
+"old": "${T.cash?'Chips':'Place / gain'}",
+"new": "${T.cash?'Chips':'Place / winnings'}"
+},
+{
+"f": "club.js",
+"old": "${r.bot?' <small>robot</small>':''}${r.j===0?' <small>(vous)</small>':''}",
+"new": "${r.bot?' <small>bot</small>':''}${r.j===0?' <small>(you)</small>':''}"
+},
+{
+"f": "club.js",
+"old": "r.rb+' recave'+(r.rb>1?'s':'')",
+"new": "r.rb+' rebuy'+(r.rb>1?'s':'')"
+},
+{
+"f": "club.js",
+"old": "<small>${x.away?'absent':x.out?'éliminé':fmt(x.stack)+' jetons'}</small>${canRb(x)?'<button class=\"chip plrb\">Recaver</button>':''}${x.rem?'<button class=\"chip plk\">Exclure</button>':''}",
+"new": "<small>${x.away?'away':x.out?'eliminated':fmt(x.stack)+' chips'}</small>${canRb(x)?'<button class=\"chip plrb\">Rebuy</button>':''}${x.rem?'<button class=\"chip plk\">Remove</button>':''}"
+},
+{
+"f": "club.js",
+"old": "if(!confirm(x.name+' se recave et revient à la table ?'))return;",
+"new": "if(!confirm(x.name+' rebuys and returns to the table?'))return;"
+},
+{
+"f": "club.js",
+"old": "\"📵 Vous êtes hors ligne. Vérifiez votre connexion (wifi ou données mobiles) : la partie reprend dès que vous êtes reconnecté. Vos jetons sont conservés.\"",
+"new": "\"📵 You're offline. Check your connection (Wi-Fi or mobile data): the game resumes as soon as you're back online. Your chips are kept.\""
+},
+{
+"f": "club.js",
+"old": "id=\"op-mine\">Voir</button>",
+"new": "id=\"op-mine\">View</button>"
+},
+{
+"f": "club.js",
+"old": "`${t.cash?'Cash game':'Tournament'}${bl?' · blindes '+bl:''} · ${Math.min(10,+t.n||0)}/10 joueurs · ${t.started?'en cours':'en attente'}`",
+"new": "`${t.cash?'Cash game':'Tournament'}${bl?' · blinds '+bl:''} · ${Math.min(10,+t.n||0)}/10 players · ${t.started?'in progress':'waiting'}`"
+},
+{
+"f": "club.js",
+"old": "b.textContent=t.started?\"S'asseoir\":'Join';",
+"new": "b.textContent=t.started?'Sit down':'Join';"
+},
+{
+"f": "club.js",
+"old": "if(new Set(inp).size!==52)throw new Error('paquet invalide');X.pub.add('sh');",
+"new": "if(new Set(inp).size!==52)throw new Error('invalid deck');X.pub.add('sh');"
+},
+{
+"f": "club.js",
+"old": "if(new Set(inp).size!==52)throw new Error('paquet invalide');X.pub.add('rk');",
+"new": "if(new Set(inp).size!==52)throw new Error('invalid deck');X.pub.add('rk');"
+},
+{
+"f": "club.js",
+"old": "${names.length?' : '+names.join(', ')+' did not respond'+(names.length>1?'ent':'')+' pas':''}",
+"new": "${names.length?': '+names.join(', ')+' did not respond':''}"
+},
+{
+"f": "fun.js",
+"old": "const FUN_ST=['preflop','au flop','au tournant'];",
+"new": "const FUN_ST=['preflop','on the flop','on the turn'];"
+},
+{
+"f": "fun.js",
+"old": "const fpct=x=>Math.round(x*100)+' %';",
+"new": "const fpct=x=>Math.round(x*100)+'%';"
+},
+{
+"f": "fun.js",
+"old": "${T.over?'':' <small>(provisoires)</small>'}",
+"new": "${T.over?'':' <small>(provisional)</small>'}"
+},
+{
+"f": "fun.js",
+"old": "T.seats[j].name).join(' et ')};}}",
+"new": "T.seats[j].name).join(' and ')};}}"
+},
+{
+"f": "fun.js",
+"old": "'<b>VICTOIRE !</b>'",
+"new": "'<b>VICTORY!</b>'"
+},
+{
+"f": "fun.js",
+"old": "aria-label=\"Réaction ${e}\"",
+"new": "aria-label=\"Reaction ${e}\""
+},
+{
+"f": "pics.js",
+"old": "FACES.name=id=>isPicId(id)?'Ma photo':on(id);",
+"new": "FACES.name=id=>isPicId(id)?'My photo':on(id);"
+},
+{
+"f": "pics.js",
+"old": "alert(\"Cette image n'a pas pu être utilisée.\");",
+"new": "alert(\"This image couldn't be used.\");"
+},
+{
+"f": "pics.js",
+"old": "alert(\"Cette image n'a pas pu être ouverte. Essayez une photo JPEG ou PNG.\");",
+"new": "alert(\"This image couldn't be opened. Try a JPEG or PNG photo.\");"
+},
+{
+"f": "pics.js",
+"old": "b.title='Ma photo';b.setAttribute('aria-label','Ma photo');",
+"new": "b.title='My photo';b.setAttribute('aria-label','My photo');"
+},
+{
+"f": "pics.js",
+"old": "<small>${me.pic?'Changer':'Ma photo'}</small>",
+"new": "<small>${me.pic?'Change':'My photo'}</small>"
+},
+{
+"f": "pics.js",
+"old": "me.pic?'Changer ma photo':'Utiliser ma photo ou mon logo'",
+"new": "me.pic?'Change my photo':'Use my photo or logo'"
+},
+{
+"f": "v2.html",
+"old": "id=\"vback\">‹ Accueil</button>",
+"new": "id=\"vback\">‹ Home</button>"
+},
+{
+"f": "v2.html",
+"old": "[[8,'8 secondes'],[15,'15 secondes'],",
+"new": "[[8,'8 seconds'],[15,'15 seconds'],"
+},
+{
+"f": "v2.html",
+"old": "this.err=e.message||'erreur';",
+"new": "this.err=e.message||'error';"
+},
+{
+"f": "club.js",
+"old": "X.err=e.message||'erreur';",
+"new": "X.err=e.message||'error';"
+},
+{
+"f": "calc.js",
+"old": "aria-label=\"${lab}${c==null?' : vide':''}\"",
+"new": "aria-label=\"${lab}${c==null?': empty':''}\""
+},
+{
+"f": "progress.js",
+"old": "d:'Gagner 5 Expresso.'",
+"new": "d:'Win 5 Express games.'"
+},
+{
+"f": "progress.js",
+"old": "${on?' (obtenu)':' (locked)'}",
+"new": "${on?' (earned)':' (locked)'}"
+},
+{
+"f": "progress.js",
+"old": ".replace(/^Un expert jouerait plutôt : [^.]*\\. ?/,'')",
+"new": ".replace(/^An expert would rather [^.]*\\. ?/,'')"
+},
+{
+"f": "v2.html",
+"old": "[true,'4 couleurs']]",
+"new": "[true,'4 colors']]"
+},
+{
+"f": "hands.js",
+"old": "${lab('Large-agressif',W-18,40,'end')}",
+"new": "${lab('Loose-aggressive',W-18,40,'end')}"
+},
+{
+"f": "hands.js",
+"old": "${lab('Large-passif',W-18,H-17,'end')}",
+"new": "${lab('Loose-passive',W-18,H-17,'end')}"
+},
+{
+"f": "v2.html",
+"old": "<b>Tournoi multi-tables</b><small>De 2 à 60 joueurs sur plusieurs tables, structures prêtes ou sur mesure.</small>",
+"new": "<b>Multi-table tournament</b><small>2 to 60 players across several tables, with ready-made or custom structures.</small>"
+},
+{
+"f": "v2.html",
+"old": "<b>Classement</b><small>Les 100 meilleurs joueurs de l'appli.</small>",
+"new": "<b>Leaderboard</b><small>The app's top 100 players.</small>"
+},
+{
+"f": "v2.html",
+"old": "<h2>Tournoi multi-tables</h2><p>Organisez un vrai tournoi : plusieurs tables, blindes qui montent avec le temps, tables équilibrées automatiquement, table finale et places payées. Chaque table est animée par le téléphone d'un joueur.</p>",
+"new": "<h2>Multi-table tournament</h2><p>Run a real tournament: several tables, blinds that go up over time, automatic table balancing, a final table and paid places. Each table is run from one player's phone.</p>"
+},
+{
+"f": "v2.html",
+"old": "<input type=\"checkbox\" id=\"o-showlv\"> Afficher mon niveau ⭐ au-dessus de mon personnage, à table</span><small>Les autres joueurs voient votre niveau (il monte avec l'expérience). Décochez pour le garder pour vous.</small>",
+"new": "<input type=\"checkbox\" id=\"o-showlv\"> Show my level ⭐ above my avatar at the table</span><small>Other players can see your level (it goes up with experience). Uncheck to keep it to yourself.</small>"
+},
+{
+"f": "v2.html",
+"old": "placeholder=\"Ex. Nico\"",
+"new": "placeholder=\"e.g. Sam\""
+},
+{
+"f": "v2.html",
+"old": "placeholder=\"Ex. 4827\"",
+"new": "placeholder=\"e.g. 4827\""
+},
+{
+"f": "progress.js",
+"old": "${first?'Before you play:':''}the 5 golden rules",
+"new": "${first?'Before you play: the':'The'} 5 golden rules"
+},
+{
+"f": "exo.js",
+"old": "return{q:`You have a <b>${drawText(d)}</b>. How many",
+"new": "return{q:`You have ${/^[aeiou]/i.test(drawText(d))?'an':'a'} <b>${drawText(d)}</b>. How many"
+},
+{
+"f": "exo.js",
+"old": "` You have a ${drawText(d)} (${d.outs} outs:",
+"new": "` You have ${anA(drawText(d))} (${d.outs} outs:"
+},
+{
+"f": "exo.js",
+"old": "` But they have a ${drawText(dv)}: that's",
+"new": "` But they have ${anA(drawText(dv))}: that's"
+},
+{
+"f": "exo.js",
+"old": "return{q:`On the turn, you have a <b>${D[0]}</b> (${D[1]} outs).",
+"new": "return{q:`On the turn, you have ${/^[aeiou]/i.test(D[0])?'an':'a'} <b>${D[0]}</b> (${D[1]} outs)."
+},
+{
+"f": "exo.js",
+"old": "${d.outs?` (with a ${drawText(d)}, ${d.outs} outs)`:''}",
+"new": "${d.outs?` (with ${anA(drawText(d))}, ${d.outs} outs)`:''}"
+},
+{
+"f": "multi.js",
+"old": "const dr=d.outs>=8&&st<3?` (with a ${drawText(d)})`:'';",
+"new": "const dr=d.outs>=8&&st<3?` (with ${anA(drawText(d))})`:'';"
+},
+{
+"f": "brain.js",
+"old": "' equity against their likely hands,':''}that's enough",
+"new": "' equity against their likely hands, ':''}that's enough"
+},
+{
+"f": "calc.js",
+"old": "<h3>Cards that help you <small>your “outs”: ${O.n}</small></h3>",
+"new": "<h3>Cards that help you <small>(your “outs”): ${O.n}</small></h3>"
+},
+{
+"f": "mtt.js",
+"old": "💰 ${L3('Places payées','Paid places','Puestos pagados')} : ${pay.pct.map((p,i)=>`${mtOrd(i+1)} ${p} %${pay.pool?' ('+mtF(pay.amt[i])+' €)':''}`).join(' · ')}${pay.pool?' — '+L3('cagnotte fictive','play-money pool','bote ficticio')+' '+mtF(pay.pool)+' €':''}",
+"new": "💰 Paid places: ${pay.pct.map((p,i)=>`${mtOrd(i+1)} ${p}%${pay.pool?' (€'+mtF(pay.amt[i])+')':''}`).join(' · ')}${pay.pool?' — play-money prize pool: €'+mtF(pay.pool):''}"
+},
+{
+"f": "mtt.js",
+"old": "${L3('Structure','Structure','Estructura')} : <b>",
+"new": "${L3('Structure','Structure','Estructura')}: <b>"
+},
+{
+"f": "mtt.js",
+"old": "pr.pct[p.o-1]+' %'+(pr.pool?' · '+mtF(pr.amt[p.o-1])+' €':'')",
+"new": "pr.pct[p.o-1]+'%'+(pr.pool?' · €'+mtF(pr.amt[p.o-1]):'')"
+},
+{
+"f": "club.js",
+"old": "maximumFractionDigits:2})+' €';",
+"new": "maximumFractionDigits:2});"
+},
+{
+"f": "club.js",
+"old": "const clMoney=v=>(v<0?'-':'')+(Math.round",
+"new": "const clMoney=v=>(v<0?'-':'')+'€'+(Math.round"
+},
+{
+"f": "club.js",
+"old": "ch('cprice',[[5,'5 €'],[10,'10 €'],[20,'20 €'],[50,'50 €']]",
+"new": "ch('cprice',[[5,'€5'],[10,'€10'],[20,'€20'],[50,'€50']]"
+},
+{
+"f": "club.js",
+"old": "[[null,'Same price'],[5,'5 €'],[10,'10 €'],[20,'20 €']]",
+"new": "[[null,'Same price'],[5,'€5'],[10,'€10'],[20,'€20']]"
+},
+{
+"f": "club.js",
+"old": "b.textContent=String(d.nick||'Player').slice(0,16)+' : ';",
+"new": "b.textContent=String(d.nick||'Player').slice(0,16)+': ';"
+},
+{
+"f": "club.js",
+"old": "ttsApi.speak(String(d.nick||'')+' : '+x)",
+"new": "ttsApi.speak(String(d.nick||'')+': '+x)"
+},
+{
+"f": "v2.html",
+"old": "b.textContent=nickOf(side)+' : ';",
+"new": "b.textContent=nickOf(side)+': ';"
+},
+{
+"f": "v2.html",
+"old": "ttsApi.speak(nickOf(1)+' : '+text)",
+"new": "ttsApi.speak(nickOf(1)+': '+text)"
+},
+{
+"f": "v2.html",
+"old": "title=\"${CATN[L.cat]} : ${CATX[L.cat]}\"",
+"new": "title=\"${CATN[L.cat]}: ${CATX[L.cat]}\""
+},
+{
+"f": "v2.html",
+"old": "main=bd.length?describe(best5(H.hole.concat(bd)).v,best5(H.hole.concat(bd)).five):'top '+f1(RANKPCT[clsOf(H.hole)])+' %';",
+"new": "main=bd.length?describe(best5(H.hole.concat(bd)).v,best5(H.hole.concat(bd)).five):'top '+f1(RANKPCT[clsOf(H.hole)])+'%';"
+},
+{
+"f": "v2.html",
+"old": "'Starting hand: top '+f1(RANKPCT[clsOf(H.hole)])+' %'}</dd>${d.outs?",
+"new": "'Starting hand: top '+f1(RANKPCT[clsOf(H.hole)])+'%'}</dd>${d.outs?"
+},
+{
+"f": "v2.html",
+"old": "d.outs*(bd.length===3&&!(coachPol&&coachPol.info.toCall>0)?4:2))} %${bd.length===3?",
+"new": "d.outs*(bd.length===3&&!(coachPol&&coachPol.info.toCall>0)?4:2))}%${bd.length===3?"
+},
+{
+"f": "multi.js",
+"old": "<b>${Math.round(sess.good/sess.dec*100)} %</b> good decisions",
+"new": "<b>${Math.round(sess.good/sess.dec*100)}%</b> good decisions"
+},
+{
+"f": "progress.js",
+"old": "<b>${v} %</b></div>`;",
+"new": "<b>${v}%</b></div>`;"
+},
+{
+"f": "progress.js",
+"old": "<p class=\"note\">Aussi : ${A.top.slice(1)",
+"new": "<p class=\"note\">Also: ${A.top.slice(1)"
+},
+{
+"f": "progress.js",
+"old": "<b>${acc==null?'—':acc+' %'}</b>",
+"new": "<b>${acc==null?'—':acc+'%'}</b>"
+},
+{
+"f": "progress.js",
+"old": "`<b>${B.t}</b> : ${B.d}",
+"new": "`<b>${B.t}</b>: ${B.d}"
+},
+{
+"f": "fun.js",
+"old": "v=>`plays ${Math.round(v*100)} % of hands, never folds`",
+"new": "v=>`plays ${Math.round(v*100)}% of hands, never folds`"
+},
+{
+"f": "fun.js",
+"old": "v=>`plays only ${Math.round(v*100)} % of hands: patience",
+"new": "v=>`plays only ${Math.round(v*100)}% of hands: patience"
+},
+{
+"f": "cloud.js",
+"old": "aria-label=\"Fermer\">✕</button></div><p class=\"note\">",
+"new": "aria-label=\"Close\">✕</button></div><p class=\"note\">"
+},
+{
+"f": "cloud.js",
+"old": "aria-label=\"Fermer\"",
+"new": "aria-label=\"Close\""
+},
+{
+"f": "cloud.js",
+"old": "{nick:'Joueur '+SAC.did.slice(0,4)}",
+"new": "{nick:'Player '+SAC.did.slice(0,4)}"
+},
+{
+"f": "mtt.js",
+"old": "nick:me.nick||'Joueur',av:me.av",
+"new": "nick:me.nick||'Player',av:me.av"
+},
+{
+"f": "v2.html",
+"old": "['m6','6 max'],['m10','10-max table']]",
+"new": "['m6','6-max'],['m10','10-max']]"
+},
+{
+"f": "multi.js",
+"old": "m6:{n:6,name:'6 max',",
+"new": "m6:{n:6,name:'6-max',"
+},
+{
+"f": "multi.js",
+"old": "m10:{n:10,name:'10-max table',",
+"new": "m10:{n:10,name:'10-max',"
+},
+{
+"f": "progress.js",
+"old": "m6:'6 max',m10:'10-max table'};",
+"new": "m6:'6-max',m10:'10-max'};"
+},
+{
+"f": "v2.html",
+"old": "create a game in “Play with friends”, then send the table code.",
+"new": "create a game with “Create a game”, then send the table code."
+},
+{
+"f": "v2.html",
+"old": "<h2>My journey</h2>",
+"new": "<h2>My progress</h2>"
+},
+{
+"f": "cloud.js",
+"old": "'🏆 Player rankings'",
+"new": "'🏆 Leaderboard'"
+},
+{
+"f": "cloud.js",
+"old": "'Appear in the rankings (nickname, character, level and experience visible to everyone)'",
+"new": "'Show me on the leaderboard (nickname, avatar, level and experience visible to everyone)'"
+},
+{
+"f": "cloud.js",
+"old": "'You are hidden from the rankings.'",
+"new": "'You are hidden from the leaderboard.'"
+},
+{
+"f": "cloud.js",
+"old": "'Finish a game to enter the rankings.'",
+"new": "'Finish a game to get on the leaderboard.'"
+},
+{
+"f": "exo.js",
+"old": "el.setAttribute('aria-label','Exercises');",
+"new": "el.setAttribute('aria-label','Drills');"
+},
+{
+"f": "exo.js",
+"old": "<small>Targeted training</small><h2>Exercises</h2>",
+"new": "<small>Targeted training</small><h2>Drills</h2>"
+},
+{
+"f": "exo.js",
+"old": "<div class=\"rp-h\"><small>Exercises</small>",
+"new": "<div class=\"rp-h\"><small>Drills</small>"
+},
+{
+"f": "v2.html",
+"old": "Pick a nickname and an avatar, then tap “Join”.';$('joincode')",
+"new": "Pick a nickname and an avatar, then tap “Join the table”.';$('joincode')"
+},
+{
+"f": "v2.html",
+"old": "Your friend is inviting you to their table! Pick a nickname and an avatar, then tap “Join”.",
+"new": "Your friend is inviting you to their table! Pick a nickname and an avatar, then tap “Join the table”."
+},
+{
+"f": "mtt.js",
+"old": "About 1h45 to 2 hours for 18 players",
+"new": "About 1 hr 45 min to 2 hours for 18 players"
+},
+{
+"f": "mtt.js",
+"old": "About 1h15 for 18 players",
+"new": "About 1 hr 15 min for 18 players"
+},
+{
+"f": "v2.html",
+"old": "confirm('Terminer la partie pour tout le monde et quitter ? Les comptes s\\'affichent chez chaque joueur.')",
+"new": "confirm('End the game for everyone and leave? The final tally will be shown to every player.')"
+},
+{
+"f": "v2.html",
+"old": "confirm('Quitter la table ? Vos jetons restent à votre place : vous pourrez revenir avec le code de la table.')",
+"new": "confirm('Leave the table? Your chips stay at your seat: you can come back with the table code.')"
+},
+{
+"f": "v2.html",
+"old": "confirm('Terminer la partie pour tout le monde et quitter ?')",
+"new": "confirm('End the game for everyone and leave?')"
+},
+{
+"f": "club.js",
+"old": "(me.mode==='c'?'Lancez quand vous voulez : ceux qui arrivent après s\\'assoient à la main suivante.':'Lancez quand tout le monde est là.')",
+"new": "(me.mode==='c'?'Start whenever you like: anyone who arrives later sits in from the next hand.':'Start when everyone is here.')"
+},
+{
+"f": "multi.js",
+"old": "id=\"lgtv\">📺 Télé</button>",
+"new": "id=\"lgtv\">📺 TV</button>"
+},
+{
+"f": "cloud.js",
+"old": "${p.games||0} ${(p.games||0)>1?L3('parties','games','partidas')",
+"new": "${p.games||0} ${(p.games||0)!==1?L3('parties','games','partidas')"
+},
+{
+"f": "v2.html",
+"old": "aria-label=\"Fermer les options\">✕ Fermer</button>",
+"new": "aria-label=\"Close options\">✕ Close</button>"
+},
+{
+"f": "v2.html",
+"old": "<div class=\"menuh\"><b>⚙️ Options</b>",
+"new": "<div class=\"menuh\"><b>⚙️ Options</b>"
+},
+{
+"f": "club.js",
+"old": "Envoyez ce lien à vos amis (jusqu'à ${S.seats-1} invités). Ou donnez-leur simplement le code :",
+"new": "Send this link to your friends (up to ${S.seats-1} guests). Or just give them the code:"
+},
+{
+"f": "v2.html",
+"old": "(parfois : ${label(o)})",
+"new": "(sometimes: ${label(o)})"
+},
+{
+"f": "multi.js",
+"old": "(parfois : ${label(o)})",
+"new": "(sometimes: ${label(o)})"
+},
+{
+"f": "club.js",
+"old": "T.cash?` = ${fmt(T.bl[1]*(T.cave||100))} jetons`:` = ${fmt(T.start)} jetons${clRbp(T.rules)!==pr?` · recave ",
+"new": "T.cash?` = ${fmt(T.bl[1]*(T.cave||100))} chips`:` = ${fmt(T.start)} chips${clRbp(T.rules)!==pr?` · rebuy "
+},
+{
+"f": "club.js",
+"old": "` · cagnotte ${clMoney(rows.pool)} (${(rows.paidH||T.f.paid).map((p,k)=>(k+1)+(k?'e':'er')+' '+p+' %')",
+"new": "` · prize pool ${clMoney(rows.pool)} (${(rows.paidH||T.f.paid).map((p,k)=>(k+1)+(['st','nd','rd'][k]||'th')+' '+p+'%')"
+},
+{
+"f": "club.js",
+"old": "${x.away?'absent':x.out?'eliminated':fmt(x.stack)+' jetons'}",
+"new": "${x.away?'away':x.out?'eliminated':fmt(x.stack)+' chips'}"
+},
+{
+"f": "progress.js",
+"old": "<p class=\"note\">Aussi : ${o.map",
+"new": "<p class=\"note\">Also: ${o.map"
+},
+{
+"f": "club.js",
+"old": ":'Lancez quand tout le monde est là.')",
+"new": ":'Start when everyone is here.')"
+},
+{
+"f": "v2.html",
+"old": "<b>Ma bankroll</b><small id=\"hub-bank-s\">Vos jetons fictifs, les 6 tables et les jetons gratuits du jour.</small>",
+"new": "<b>My bankroll</b><small id=\"hub-bank-s\">Your play chips, the 6 tables and today's free chips.</small>"
+},
+{
+"f": "v2.html",
+"old": "<p class=\"note\">Cave de 100 grosses blindes prise sur votre bankroll, recave automatique tant qu'il vous reste des jetons.</p>",
+"new": "<p class=\"note\">Buy-in of 100 big blinds taken from your bankroll, automatic rebuy as long as you have chips left.</p>"
+},
+{
+"f": "club.js",
+"old": "<div class=\"f\">Robots pour compléter la table<div class=\"chips\" id=\"cbots\">",
+"new": "<div class=\"f\">Bots to fill the table<div class=\"chips\" id=\"cbots\">"
+},
+{
+"f": "club.js",
+"old": "<button class=\"chip\" id=\"ccopy\">Copier</button>",
+"new": "<button class=\"chip\" id=\"ccopy\">Copy</button>"
+},
+{
+"f": "v2.html",
+"old": "<h2>Mon profil</h2>",
+"new": "<h2>My profile</h2>"
+},
+{
+"f": "progress.js",
+"old": "Environ 1 main sur 4 : les paires, As avec une grosse carte, deux figures. Regardez le « top x % » au-dessus des boutons : au-delà de 25 %, jetez (au bouton, jusqu\\'à 44 % ; en tête-à-tête, jusqu\\'à 80 %). Tout est sur la grille des mains, dans les exercices.",
+"new": "About 1 hand in 4: pairs, an Ace with a big card, two face cards. Look at the “top x%” above the buttons: beyond 25%, fold (on the button, up to 44%; heads-up, up to 80%). It\\'s all on the hands grid, in the exercises."
+}
+]

@@ -1,0 +1,357 @@
+357	Main marginale : un « limp » de temps en temps.
+358	Main trop faible pour relancer.
+359	Main trop faible : on la jette.
+360	Main forte : on relance pour punir le « limp ».
+361	Relance bluff occasionnelle.
+362	On voit le flop gratuitement.
+363	On voit le flop gratuitement.
+364	Main premium : relance à tapis.
+365	Main premium : sur-relance (3-bet) pour la valeur.
+366	3-bet bluff occasionnel.
+367	Défense : on paie avec le top ⟦⟧ % face à cette taille.
+368	Défense : on paie avec le top ⟦⟧ % face à une relance à ⟦⟧ BB.
+369	Hors du top ⟦⟧ % qu'on défend face à cette relance.
+370	Contre une 3-bet, tapis avec les meilleures mains.
+371	On paie pour voir le flop.
+372	Main pas assez forte contre une sur-relance.
+373	4-bet pour la valeur.
+374	4-bet bluff rare.
+375	On paie la 3-bet.
+376	On paie la 3-bet.
+377	Main pas assez forte contre une 3-bet.
+378	Main monstre : tapis.
+379	La cote justifie de payer.
+380	Trop cher contre une range si forte.
+381	Main très forte (⟦⟧) : on mise gros pour la valeur.
+382	Piège : on laisse l'adversaire miser.
+383	Main forte (⟦⟧) : mise de valeur, les mains moins bonnes paient.
+384	Contrôle du pot.
+385	Petite mise de protection et de valeur.
+386	Main moyenne : on contrôle la taille du pot.
+387	Semi-bluff : ⟦⟧ (⟦⟧ outs), on peut gagner tout de suite ou toucher.
+388	On prend la carte gratuite.
+389	Continuation bet : on a relancé avant le flop, une petite mise suffit souvent.
+390	Pas de continuation sur ce tableau.
+391	Bluff : l'adversaire se couche souvent (⟦⟧).
+392	Main faible : on parle.
+393	Main très forte (⟦⟧) : on sur-relance pour la valeur.
+394	On paie pour piéger.
+395	Relance de valeur/protection.
+396	Équité ⟦⟧ > ⟦⟧ requis : on paie.
+397	Semi-bluff en relance.
+398	On paie : ⟦⟧, ⟦⟧ outs.
+399	Équité ⟦⟧ contre ses mains probables, il faut ⟦⟧ : on paie.
+400	Décision serrée : on défend une partie du temps.
+401	Équité un peu juste (⟦⟧ pour ⟦⟧ requis).
+402	Équité ⟦⟧, il faut ⟦⟧ : on se couche.
+403	Bluff-relance très rare.
+404	Rien à payer : on parle (check), sans jamais se coucher gratuitement.
+405	 de chances contre ses mains probables, 
+406	Se coucher coûte ici environ ⟦⟧ % du pot en moyenne : ⟦⟧c'est suffisant pour continuer.
+407	Il fallait environ ⟦⟧ de chances pour payer, vous n'aviez que ⟦⟧ : à long terme, ce call perd environ ⟦⟧ % du pot.
+408	Payer ici perd environ ⟦⟧ % du pot en moyenne : face à cette mise, ses mains sont plus fortes que la moyenne, donc vos ⟦⟧ de chances sont trop optimistes.
+409	 (avec l'ICM)
+410	Vous aviez ⟦⟧ de chances contre ses mains probables, il en fallait ⟦⟧⟦⟧ pour payer : se coucher est trop prudent.
+411	 (avec l'ICM : 
+412	 en jetons seulement)
+413	perd de l'argent
+414	perd des jetons
+415	Il fallait ⟦⟧ d'équité pour payer⟦⟧, vous n'aviez que ⟦⟧ : à long terme, ce call ⟦⟧.
+416	Il fallait environ ⟦⟧ de chances pour payer, vous n'en aviez que ⟦⟧ : ce call perd des jetons à long terme.
+417	Un expert jouerait plutôt : 
+418	relancer à 
+419	Paire 
+420	même couleur
+421	connectées
+422	sur le tableau
+423	tirage quinte ventral
+424	Débutant
+425	Régulier
+426	Expert
+427	Champion
+428	DÉB
+429	RÉG
+430	Grosse main : je relance !
+431	Je paie pour piéger.
+432	Je paie.
+433	Belle main, je relance.
+434	Je suis.
+435	Je paie, ma main est jolie.
+436	Trop cher.
+437	Je veux voir le flop.
+438	Ça peut toucher…
+439	Bof.
+440	Allez, je paie !
+441	Trop cher pour moi.
+442	Je regarde.
+443	Pas cher, je complète.
+444	Je passe.
+445	Je jette.
+446	Je mise ma bonne main.
+447	Je tends un piège.
+448	Petite mise pour voir.
+449	Je check.
+450	Petit bluff !
+451	Je check.
+452	Je relance, je suis devant !
+453	Je paie.
+454	Je ne peux pas lâcher ça…
+455	Trop cher.
+456	Je paie pour mon tirage.
+457	J'ai quelque chose, je paie.
+458	Je veux voir…
+459	Je passe.
+460	Je te crois pas !
+461	Je me couche.
+462	Je me couche.
+463	As
+464	Roi
+465	Dame
+466	Valet
+467	cœur
+468	trèfle
+469	$1 grosses blindes
+470	 pour cent
+471	 divisé par 
+472	As Roi assortis
+473	As Roi dépareillés
+474	<button type="button" class="vox" aria-label="Écouter le coach" title="Écouter">🔊</button>
+475	À retenir : 
+476	Jouez peu de mains
+477	Environ 1 main sur 4 : les paires, As avec une grosse carte, deux figures. Regardez le « top x % » au-dessus des boutons : au-delà de 25 %, jetez (au bouton, jusqu'à 40 %).
+478	Entrez en relançant
+479	Si votre main est bonne, relancez au lieu de suivre : vous gagnez souvent le pot tout de suite, et sinon vous avez l'initiative.
+480	Misez quand vous touchez
+481	Paire du haut ou mieux : misez environ ½ à ¾ du pot. Vous n'avez rien et l'adversaire mise : couchez-vous sans regret.
+482	Comparez deux chiffres
+483	Payez seulement si vos « chances » dépassent le « il faut x % » affiché par le coach. C'est la règle qui fait gagner sur la durée.
+484	Les tirages
+485	Avec 8 outs ou plus (couleur, quinte par les deux bouts), suivre une petite mise est rentable. Comptez : outs × 2 ≈ % pour la carte suivante.
+486	Avant de jouer : 
+487	<div><b>⟦⟧les 5 règles d'or</b><ol>⟦⟧</ol><p class="note">Le coach vous corrige à chaque fin de main : touchez ses pastilles ✓ ≈ ✗ pour comprendre. Les mots soulignés en pointillé s'expliquent d'un toucher.</p><button type="button" class="chip">C'est parti</button></div>
+488	Avec une bonne main avant le flop, relancez au lieu de suivre : vous prenez l'initiative et gagnez souvent le pot tout de suite.
+489	Avant le flop, jetez les mains faibles : jouer moins de mains, mais les jouer fort, c'est le secret n°1. Regardez le « top x % » au-dessus des boutons.
+490	Cette main était assez forte pour jouer ici. Plus vous êtes proche du bouton (et moins il reste de joueurs derrière), plus vous pouvez jouer de mains.
+491	Relancer ici n'apporte rien : suivre garde les mains plus faibles dans le coup.
+492	Ne payez que si vos chances dépassent le « il faut x % » affiché par le coach.
+493	Vos chances dépassaient le « il faut x % » : payer était rentable à long terme.
+494	Main trop forte pour abandonner : avec une grosse main ou un gros tirage, on relance.
+495	Avec une main forte, misez ou relancez pour la valeur : les adversaires paient avec moins bien. Suivre ou checker laisse filer des jetons.
+496	Miser ici fait fuir les mains plus faibles et ne garde que les meilleures : checkez ou suivez.
+497	Ce bluff coûte trop cher : bluffez plutôt avec un tirage (semi-bluff), qui peut encore gagner s'il est payé.
+498	✓ Bonne décision
+499	≈ Défendable
+500	✗ À améliorer
+501	<div class="rs-rule">📌 <b>À retenir :</b> ⟦⟧</div>
+502	bonne décision
+503	décision défendable
+504	à améliorer
+505	 À retenir : 
+506	Débutant
+507	Amateur
+508	Régulier
+509	Grinder
+510	Requin
+511	Pro
+512	Légende
+513	Premier pas
+514	Terminer une première partie d'entraînement.
+515	Habitué du club
+516	Jouer 10 parties d'entraînement.
+517	Première victoire
+518	Gagner un tournoi contre les robots.
+519	Bon call
+520	Payer un tapis adverse à raison (le coach valide).
+521	Discipline
+522	Réussir 50 bonnes décisions de se coucher.
+523	Dans l'argent
+524	Finir dans les places payées d'une table de 10.
+525	Série solide
+526	Obtenir 14/20 ou plus trois parties de suite.
+527	Atteindre le niveau 10.
+528	Roi de l'Expresso
+529	Chasseur de requins
+530	Gagner un tournoi contre des robots experts.
+531	Mention très bien
+532	Obtenir 16/20 ou plus sur une partie (10 décisions minimum).
+533	Sans faute
+534	Aucune erreur sur une partie d'au moins 10 décisions.
+535	En progrès
+536	Moyenne de vos 5 dernières notes supérieure de 2 points à celle de vos 5 premières.
+537	Studieux
+538	Terminer une série d'exercices.
+539	Copie parfaite
+540	Faire 10/10 à une série d'exercices.
+541	Tour complet
+542	Obtenir au moins 8/10 dans chacun des thèmes d'exercices.
+543	Pilier du club
+544	Jouer 50 parties d'entraînement.
+545	Trop prudent
+546	Trop large
+547	Trop passif
+548	Agressivité mal placée
+549	Vous vous couchez dans des situations rentables. Comparez vos chances à la cote du pot : si vos chances dépassent le pourcentage demandé, payer rapporte à long terme.
+550	Vous payez ou relancez trop souvent avec des mains insuffisantes. Avant de payer, vérifiez que vos chances dépassent la cote du pot, et méfiez-vous des tapis : ce sont rarement des bluffs.
+551	Avec vos bonnes mains, misez et relancez pour faire payer les mains plus faibles : se contenter de suivre laisse de la valeur sur la table.
+552	Vos relances tombent dans des spots où suivre ou parler était meilleur. Gardez vos relances pour les mains fortes et les bons tirages.
+553	Excellent
+554	Très bien
+555	Bien
+556	Assez bien
+557	Passable
+558	À travailler
+559	Partie interrompue
+560	Partie terminée
+561	Bonnes décisions
+562	Victoire
+563	Places payées
+564	Note 
+565	Robots champions
+566	Robots experts
+567	Entre amis
+568	Tête-à-tête
+569	Expresso
+570	Table de 10
+571	Vous êtes éliminé
+572	Votre bilan
+573	Partie interrompue
+574	Fin de session
+575	Victoire !
+576	Dans l'argent !
+577	Partie terminée
+578	Partie entre amis · ⟦⟧
+579	⟦⟧ · ⟦⟧ mains jouées
+580	⟦⟧ · cash game · ⟦⟧ mains · ⟦⟧⟦⟧ BB
+581	<div class="note">Partie trop courte pour compter dans votre moyenne (6 décisions minimum).</div>
+582	<div class="note">Perdu, mais bien joué : à court terme, la chance décide souvent. Continuez comme ça, ça paiera.</div>
+583	 (coach désactivé)
+584	<div class="rp-men">Trop peu de décisions pour une note⟦⟧</div>
+585	<div class="rp-top"><div class="rp-grade" style="--p:⟦⟧;--gc:⟦⟧"><div>⟦⟧</div></div>⏎  <div class="rp-h"><small>Bilan du coach</small><h2>⟦⟧</h2><p>⟦⟧</p>⟦⟧</div></div>
+586	<div class="rp-stats"><div><b>⟦⟧</b><span>décisions</span></div><div><b class="ok">⟦⟧</b><span>bonnes</span></div><div><b class="mid">⟦⟧</b><span>défendables</span></div><div><b class="bad">⟦⟧</b><span>à améliorer</span></div></div>
+587	Avant le flop
+588	Après le flop
+589	<div class="rp-sec"><h3>Précision</h3>⟦⟧⟦⟧</div>
+590	Bon choix de mains de départ
+591	Bonne lecture après le flop
+592	⟦⟧ bons abandons : vous savez lâcher une main
+593	Un tapis payé à raison
+594	Aucun défaut récurrent
+595	<div class="rp-sec"><h3>Vos points forts</h3><ul class="rp-ul ok">⟦⟧</ul></div>
+596	<p class="note">Vos décisions avant le flop sont votre point faible : suivez le pourcentage de mains à jouer que le coach affiche selon votre position.</p>
+597	<div class="rp-sec"><h3>À travailler : ⟦⟧</h3><p class="rp-adv">⟦⟧</p>⟦⟧⟦⟧</div>
+598	 <span class="note">(
+599	<button type="button" class="rv-btn" data-rid="⟦⟧-⟦⟧">▶ Revoir la main</button>
+600	<div class="rp-err"><div class="rp-cards">⟦⟧</div><div><b>Main ⟦⟧ · ⟦⟧⟦⟧</b><p>Vous avez choisi : <em>⟦⟧</em> · un expert : <em>⟦⟧</em></p><p class="note">⟦⟧</p>⟦⟧</div></div>
+601	<div class="rp-sec"><h3>Vos erreurs les plus coûteuses</h3>⟦⟧</div>
+602	<div class="rp-sec"><h3>Votre style de jeu</h3>⟦⟧</div>
+603	<div class="rp-sec"><h3>Vos statistiques sur cette partie <small class="note">(⟦⟧ mains)</small></h3>⟦⟧</div>
+604	<div class="rp-sec"><h3>Pour progresser</h3>⟦⟧⟦⟧</div>
+605	 <span class="rp-up">Niveau supérieur !</span>
+606	<div class="rp-sec rp-xp"><h3>Expérience <span class="rp-gain">+⟦⟧ XP</span></h3><div class="rp-lv"><b>Niveau ⟦⟧</b> · ⟦⟧⟦⟧</div><div class="xpbar"><i style="width:⟦⟧%"></i></div><small class="note">⟦⟧ / ⟦⟧ XP avant le niveau ⟦⟧</small>⟦⟧</div>
+607	Nouveaux écussons
+608	Nouvel écusson
+609	<button class="big b-gold" id="rp-again">Rejouer</button>
+610	Menu
+611	Continuer
+612	Bilan de la partie
+613	<div class="pg-ch"><small>Vos dernières notes</small>⟦⟧</div>
+614	<p class="note">Première note : <b>⟦⟧</b>. Jouez une autre partie pour voir la courbe de votre progression.</p>
+615	<p class="note">Terminez une partie contre les robots (coach activé) pour obtenir votre première note.</p>
+616	 (à débloquer)
+617	<p class="note">Votre profil de joueur (serré ou large, agressif ou passif) apparaîtra après une dizaine de mains jouées contre les robots.</p>
+618	<div class="pg-head"><div class="pg-lvl"><div class="pg-num">⟦⟧</div><div><small>Niveau</small><b>⟦⟧</b></div></div><div class="pg-xp"><div class="xpbar"><i style="width:⟦⟧%"></i></div><small>⟦⟧ / ⟦⟧ XP · ⟦⟧ XP au total</small></div></div>⏎ <div class="pg-stats"><div><b>⟦⟧</b><span>parties</span></div><div><b>⟦⟧</b><span>victoires</span></div><div><b>⟦⟧</b><span>note moyenne (5 dernières)</span></div><div><b>⟦⟧</b><span>bonnes décisions</span></div></div>⏎ ⟦⟧⟦⟧⏎ <div class="pg-bh"><small>Écussons · ⟦⟧/⟦⟧</small></div><div class="pg-badges">⟦⟧</div><p class="note pg-bd" id="pg-bd" aria-live="polite">Touchez un écusson pour voir comment l'obtenir.</p><div class="pg-bh"><small>Votre style de jeu</small></div>⟦⟧<div class="pg-bh"><small>Vos statistiques de jeu</small></div>⟦⟧⟦⟧<div class="pg-bh"><small>Vos dernières mains</small></div>⟦⟧
+619	 <span style="color:#5fcf8a">Obtenu le ⟦⟧.</span>
+620	Mains jouées volontairement (VPIP)
+621	Part des mains où vous mettez de l'argent avant le flop sans y être obligé. Trop haut : vous jouez trop de mains faibles ; trop bas : trop prudent.
+622	Relance avant le flop (PFR)
+623	Part des mains où vous relancez avant le flop. Proche du VPIP = jeu agressif, ce qui est bon : on entre dans un pot en relançant, rarement en suivant.
+624	Quand quelqu'un a relancé avant vous, part des fois où vous sur-relancez.
+625	Mise de continuation (c-bet)
+626	Après avoir relancé avant le flop, part des flops où vous misez quand on vous laisse parler.
+627	Facteur d'agression (AF)
+628	Après le flop : (mises + relances) ÷ appels. Sous 1,5 : trop passif ; les bons joueurs misent plus qu'ils ne suivent.
+629	Va à l'abattage (WTSD)
+630	Parmi les mains où vous voyez le flop, part de celles que vous jouez jusqu'à l'abattage. Trop haut : vous payez trop souvent jusqu'au bout.
+631	Gagne à l'abattage (W$SD)
+632	Part des abattages que vous gagnez. Bas avec un WTSD haut = vous payez trop de mains perdantes.
+633	Vous pouvez jouer un peu plus de mains, surtout au bouton et au cutoff.
+634	Jouez moins de mains : couchez les mains faibles avant le flop, surtout en début de parole.
+635	Quand vous entrez dans un pot, faites-le plutôt en relançant qu'en suivant.
+636	Vous relancez trop de mains : gardez vos relances pour les mains du haut de votre sélection.
+637	Avec vos très bonnes mains, sur-relancez au lieu de simplement suivre.
+638	Vous sur-relancez trop souvent : réservez-le aux grosses mains et à quelques bluffs bien choisis.
+639	Après avoir relancé avant le flop, misez plus souvent au flop : l'adversaire rate souvent.
+640	Vous misez presque toujours au flop : sur les tableaux dangereux, parlez plus souvent.
+641	Après le flop, misez et relancez plus, suivez moins.
+642	Vous misez énormément : ralentissez avec les mains moyennes.
+643	Vous abandonnez souvent avant l'abattage : payez un peu plus avec vos mains correctes.
+644	Vous allez trop souvent jusqu'au bout : couchez-vous plus avec les mains moyennes face aux grosses mises.
+645	Vous perdez beaucoup d'abattages : payez moins souvent jusqu'au bout avec des mains moyennes.
+646	Excellent : vous gagnez la plupart de vos abattages (vous pouvez sans doute payer un peu plus).
+647	 (⟦⟧ pour l'instant)
+648	<p class="note">Vos statistiques apparaîtront après une dizaine de mains jouées contre les robots⟦⟧.</p>
+649	▼ Trop bas
+650	▼ Un peu bas
+651	▲ Trop haut
+652	▲ Un peu haut
+653	<button type="button" class="rv-btn st-grid">🃏 Voir mes mains sur la grille</button>
+654	<p class="stdo ok">👍 Vous êtes dans la norme des bons joueurs : continuez ainsi.</p>
+655	<details class="st ⟦⟧"><summary><div class="st1"><span class="stn">⟦⟧⟦⟧</span><span class="stp">⟦⟧</span></div>⏎  <div class="stg" aria-hidden="true"><i style="left:⟦⟧%;width:⟦⟧%"></i><u style="left:⟦⟧%"></u></div>⏎  <div class="st3"><span>Vous : <b>⟦⟧</b></span><span>Norme : <b>⟦⟧ à ⟦⟧</b></span></div></summary>⏎  <p>⟦⟧</p>⟦⟧⟦⟧</details>
+656	<p class="stleg"><span class="g">● dans la norme</span> <span class="o">● un peu à côté</span> <span class="r">● à corriger</span></p><div class="sts">⟦⟧<p class="note">Sur vos ⟦⟧ dernières mains à 3 joueurs ou plus (le tête-à-tête se joue beaucoup plus large et n'est pas compté). La bande verte = la norme des bons joueurs, le rond = vous. Touchez une statistique pour l'explication et le conseil.</p></div>
+657	Blindes ⟦⟧/⟦⟧⟦⟧. Vous êtes ⟦⟧.
+658	Vous
+659	Vous
+660	Abattage. 
+661	Gain
+662	Perte
+663	⟦⟧⟦⟧ ⟦⟧ ⟦⟧. ⟦⟧ pour vous : ⟦⟧⟦⟧.
+664	Revoir la main
+665	Vous
+666	<div class="cd back sm"></div><div class="cd back sm"></div>
+667	Bonne décision
+668	Défendable
+669	À améliorer
+670	<div class="cd ph"></div>
+671	 · un expert : <em>⟦⟧</em>
+672	<button type="button" class="rv-btn rpl-calc" id="rpl-c">🧮 Calculer ce moment</button>
+673	<div class="rp-card rpl"><div class="rpl-h"><div><small>Revoir la main</small><h2>Main ⟦⟧ · ⟦⟧</h2></div><button class="x" id="rpl-x" aria-label="Fermer">✕</button></div>⏎  <div class="rpl-b"><div class="rpl-board">⟦⟧</div><div class="rpl-pot">Pot ⟦⟧</div></div>⏎  <div class="rpl-rows">⟦⟧</div>⏎  <div class="rpl-txt" aria-live="polite"><b>⟦⟧</b>⟦⟧</div>⏎  ⟦⟧<div class="rpl-nav"><button class="big b-dark" id="rpl-0" aria-label="Début">⏮</button><button class="big b-dark" id="rpl-p">◀ Précédent</button><span>⟦⟧/⟦⟧</span><button class="big b-gold" id="rpl-n">Suivant ▶</button><button class="big b-dark" id="rpl-e" aria-label="Fin">⏭</button></div></div>
+674	Escape
+675	<p class="note">Vos dernières mains contre les robots apparaîtront ici : vous pourrez les revoir coup par coup avec l'avis du coach.</p>
+676	Préflop
+677	Serré-agressif
+678	Vous choisissez vos mains et vous les jouez avec autorité. C'est le style des bons joueurs : peu de mains, mais jouées en relançant.
+679	Vous jouez beaucoup de mains et vous mettez la pression. Rentable entre des mains expertes, mais coûteux si vos mains de départ sont trop faibles.
+680	Maniaque
+681	très large et très agressif
+682	Vous relancez presque tout. Les adversaires finiront par vous payer avec de bonnes mains : resserrez vos mains de départ.
+683	Serré-passif
+684	Vous jouez peu de mains et vous préférez suivre plutôt que miser. Prudent, mais vous laissez passer des gains : avec vos bonnes mains, misez !
+685	Ultra-serré
+686	Vous ne jouez que les très grosses mains. Les adversaires le remarquent et se couchent dès que vous misez : ouvrez un peu plus, surtout au bouton.
+687	« station d'appel »
+688	Vous entrez dans beaucoup de pots en suivant et vous payez souvent jusqu'au bout. C'est le profil le plus coûteux : jouez moins de mains, et relancez celles que vous jouez.
+689	Équilibré
+690	Ni trop large, ni trop serré, ni trop passif : votre jeu est équilibré. Pour devenir serré-agressif, relancez plus souvent les mains que vous décidez de jouer.
+691	Prudent
+692	Vous jouez un nombre raisonnable de mains, mais surtout en suivant. Prenez l'initiative : relancer plutôt que suivre fait gagner plus de pots.
+693	Large
+694	Vous jouez un peu trop de mains, même si vous les jouez avec énergie. Gardez l'agressivité et resserrez vos mains de départ.
+695	départ
+696	Serré-agressif
+697	Serré-passif
+698	 La ligne pointillée montre votre trajet depuis vos débuts : visez la zone verte.
+699	 Profil calculé sur ⟦⟧ mains : il s'affinera avec les prochaines parties.
+700	 Calculé sur vos ⟦⟧ dernières mains à 3 joueurs ou plus.
+701	<div class="sty"><div class="sty-h"><span class="sty-ic" aria-hidden="true">⟦⟧</span><div><small>Votre profil de joueur⟦⟧</small><b>⟦⟧</b> <em>⟦⟧</em></div></div>⏎ <p>⟦⟧</p>⏎ <svg class="sty-map" viewBox="0 0 ⟦⟧ ⟦⟧" role="img" aria-label="Carte des styles : vous êtes ⟦⟧"><rect x="12" y="12" width="⟦⟧" height="⟦⟧" rx="8" fill="#ffffff08"/>⏎ <line x1="⟦⟧" x2="⟦⟧" y1="12" y2="⟦⟧" stroke="#ffffff22" stroke-dasharray="3 4"/><line x1="12" x2="⟦⟧" y1="⟦⟧" y2="⟦⟧" stroke="#ffffff22" stroke-dasharray="3 4"/>⏎ <rect x="⟦⟧" y="⟦⟧" width="⟦⟧" height="⟦⟧" rx="5" fill="#5fcf8a33" stroke="#5fcf8a88"/>⏎  ⟦⟧<circle cx="⟦⟧" cy="⟦⟧" r="7" fill="var(--gold)" fill-opacity=".85" stroke="#1d1508" stroke-width="2"/>⟦⟧⟦⟧⟦⟧⟦⟧</svg>⏎ <p class="note">Horizontal : nombre de mains jouées (⟦⟧ %). Vertical : agressivité (relancer et miser plutôt que suivre). La zone verte, serré-agressif, est la cible des bons joueurs.⟦⟧⟦⟧</p></div>
+702	vos statistiques ⟦⟧ sont dans la cible
+703	votre statistique ⟦⟧ est dans la cible
+704	vous jouez beaucoup de mains (⟦⟧ %)
+705	vous jouez peu de mains (⟦⟧ %), même aux bonnes positions
+706	vous suivez souvent là où miser rapporterait plus
+707	après le flop, vous suivez plus que vous ne misez
+708	vous allez souvent jusqu'à l'abattage
+709	vous perdez une bonne partie de vos abattages
+710	vous misez rarement au flop après avoir relancé
+711	vous payez des mises avec des mains trop faibles
+712	vous vous couchez dans des situations rentables
+713	avec vos bonnes mains, vous suivez au lieu de miser

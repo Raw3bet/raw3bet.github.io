@@ -1,0 +1,388 @@
+[
+ {
+  "b": "20261212144457",
+  "d": "13 décembre (soir)",
+  "i": [
+   "🔐 Mes amis : un code de sécurité de 4 emojis (comme sur WhatsApp) pour vérifier qu'un ami est bien la bonne personne.",
+   "👋 Guide de découverte en 4 étapes à la première ouverture de l'appli.",
+   "📶 Parties entre amis : un voyant vert ou rouge montre qui est connecté, et un message « En attente de… » quand un joueur tarde.",
+   "🏆 Tournois : le classement en cours s'affiche à côté de chaque joueur, et chaque élimination est annoncée sur la table.",
+   "🧾 Les comptes entre amis : total mis sur la table en cash game, ce que chaque joueur paie au total (et à qui), ce que chacun reçoit, et des montants qui ne se coupent plus sur deux lignes.",
+   "🌍 Traductions : écrans de progression, exercices et conseils du coach entièrement traduits en anglais et en espagnol ; noms des formats harmonisés en espagnol (Expresso, Cara a cara, Hiper-turbo).",
+   "🐣 Pour les débutants : à votre tour, la table remonte pour montrer les adversaires ; la barre d'aide dit « Main faible / moyenne / bonne » au lieu de « top 83 % » ; les Règles expliquent le bouton et la position ; chaque format de partie est expliqué ; textes plus lisibles avec « Texte plus grand ».",
+   "🧑‍🏫 Coach plus juste avant le flop : il suit maintenant le classement des mains du robot Champion (T9s s'ouvre en cutoff, AK sur-relance toujours, 88 fait tapis en petite blinde jusqu'à 40 BB, les petites mains assorties se défendent mieux à plusieurs).",
+   "🏷️ L'appli s'appelle désormais RAW3BET partout, avec le sous-titre « Poker entre amis » à l'installation et au partage.",
+   "🎯 Carte du style de jeu refaite : 4 zones colorées (Requin, Agressif, Roc, Suiveur), votre point doré « VOUS » et la zone des gagnants, avec un objectif clair pour y arriver.",
+   "➕ « Ajouter un ami » plus simple : un gros bouton pour envoyer votre invitation, ou votre code avec un bouton Copier.",
+   "🔒 Sécurité renforcée : avatars piégés bloqués, codes de table à 5 chiffres, contrôles des clubs et des demandes d'amis.",
+   "🛠️ Défi expert : le résultat s'affiche enfin ; le compteur du coach reste juste après « Reprendre ma partie » ; une partie perdue en quelques mains ne rapporte presque plus d'XP."
+  ]
+ },
+ {
+  "b": "20261212120103",
+  "d": "13 décembre",
+  "i": [
+   "🆚 Nouveau : « Contre qui vous gagnez » dans Ma progression et le profil — vos victoires contre les robots et contre les humains, et vos résultats par mode (entraînement, tables ouvertes, entre amis, tournois)",
+   "⭐ Bonus d'XP contre de vrais joueurs (+10 XP par adversaire humain, jusqu'à +40)",
+   "🤖 Aux tables ouvertes avec seulement des robots, les XP suivent le niveau des robots, comme à l'entraînement",
+   "🏆 Les tournois multi-tables comptent bien votre place et vos victoires",
+   "🎓 La carte Entraînement rappelle qu'on y gagne des XP"
+  ]
+ },
+ {
+  "b": "20261212115425",
+  "d": "12 décembre (soir)",
+  "i": [
+   "🔒 Sécurité : les messages d'amis et de clubs sont signés, impossible de se faire passer pour un ami ou de fausser un club",
+   "🃏 Les cartes ne sont jamais envoyées en clair, même en cas de souci de connexion",
+   "🟢 Statut « en ligne » des amis plus juste",
+   "🎨 Accueil plus lisible : profil doré, Entraînement en bleu, Tables ouvertes en rouge"
+  ]
+ },
+ {
+  "b": "20261212110918",
+  "d": "15 décembre",
+  "i": [
+   "🏠 Nouveau : les clubs ! Créez votre groupe d'amis (« Les jeudis »…), lancez une soirée du club en une touche : tous les membres sont invités",
+   "🏆 Chaque club a son classement du mois et depuis le début, et l'historique des dernières soirées, mis à jour tout seul à la fin de chaque partie",
+   "🔁 Revanche : en fin de partie entre amis, chacun peut demander une revanche, et l'hôte la lance en une touche avec les mêmes joueurs",
+   "© Mention des droits et rappel « argent fictif » en bas de l'accueil"
+  ]
+ },
+ {
+  "b": "20261212105027",
+  "d": "14 décembre (nuit)",
+  "i": [
+   "👥 Nouveau : Mes amis ! Chaque joueur a un code ami (ex. AB12-CD34). Envoyez votre lien, entrez le code d'un ami, ou ajoutez un joueur rencontré à une table",
+   "🟢 Voyez qui est en ligne et qui joue à une table, et rejoignez-le en une touche",
+   "📨 À votre table entre amis, le bouton « Inviter mes amis » leur envoie une invitation : elle s'affiche en haut de leur écran avec un bouton « Rejoindre »"
+  ]
+ },
+ {
+  "b": "20261212103156",
+  "d": "14 décembre (soir)",
+  "i": [
+   "🧑‍🏫 Coach corrigé : en grosse blinde, on défend plus large quand d'autres joueurs ont déjà payé ; à 20-35 grosses blindes, il conseille le tapis direct plutôt qu'une sur-relance qui vous engage ; il ne complète plus en petite blinde avec des mains dépareillées faibles",
+   "🔥 Défi expert : de vraies questions avancées (bulle et ICM, bloqueurs, 4-bet ou tapis, défense minimale)",
+   "🌐 Parties en ligne plus fiables : un hôte sans réseau met la partie en pause au lieu de continuer seul, un joueur qui perd le réseau a 12 secondes pour revenir, et une inscription remboursée affiche un message",
+   "👓 Texte plus grand : la table et la grille des mains restent lisibles, boutons plus faciles à toucher",
+   "🗣️ Anglais et espagnol : nombreuses corrections de traduction"
+  ]
+ },
+ {
+  "b": "20261212100637",
+  "d": "14 décembre (après-midi)",
+  "i": [
+   "🎯 Votre style de joueur : chaque bilan de fin de partie montre maintenant le point jaune de la partie (serré, large, passif, agressif), y compris en tête-à-tête",
+   "📈 Ma progression : votre profil de joueur est affiché en haut, avec tout votre parcours depuis vos débuts jusqu'à la zone verte du joueur gagnant",
+   "🤖 Le robot Champion observe maintenant ses adversaires pendant la partie et en profite : il bat l'Expert d'environ 10 grosses blindes pour 100 mains"
+  ]
+ },
+ {
+  "b": "20261212094333",
+  "d": "14 décembre",
+  "i": [
+   "🎯 Missions du jour plus compactes : une seule ligne sur l'accueil, avec 3 pastilles qui se remplissent. Touchez-la pour voir le détail",
+   "🧑‍🏫 Coach : « main premium » est réservé aux vraies mains premium (QQ+, AK), et la règle du 4 est corrigée au-delà de 8 outs"
+  ]
+ },
+ {
+  "b": "20261211200618",
+  "d": "13 décembre (soir)",
+  "i": [
+   "🎯 Missions du jour : la mission « 14/20 » compte la note obtenue seul (sans trop de Conseil), et seules les parties jouées aujourd'hui comptent. Une mission réussie l'annonce clairement avant de récupérer les XP",
+   "🔒 Sécurité : un pseudo piégé ne peut plus injecter de code, et un joueur sans assez d'argent fictif ne peut plus rejoindre une table jouée avec la bankroll",
+   "⭐ XP plus justes : le niveau des robots est fixé au début de la partie, le Mélange rapporte moins aux joueurs avancés, et les quiz rapportent moins après 5 séries par jour",
+   "🛠 Corrections : menu Options sur tablette, ligne de cote du pot coupée, bilan des parties entre amis, et nombreux textes traduits en anglais et en espagnol"
+  ]
+ },
+ {
+  "b": "20261211165928",
+  "d": "13 décembre",
+  "i": [
+   "⭐ Entraînement contre l'IA : les XP dépendent maintenant du niveau des robots (débutants ×0,5, réguliers ×1, experts ×1,5, champions ×2). Plus vous progressez, moins les débutants rapportent : il faut monter de niveau pour continuer à gagner des XP",
+   "🏠 Le bouton « Partie rapide » est retiré de l'accueil (les tables se rejoignent depuis Tables ouvertes)"
+  ]
+ },
+ {
+  "b": "20261211165349",
+  "d": "13 décembre",
+  "i": [
+   "⚡ Partie rapide : choisissez le niveau des robots juste en dessous (Débutant, Régulier, Expert, Champion ou Mélange). L'appli retient votre choix",
+   "⚡ Partie rapide plus compacte : le choix du niveau des robots est intégré dans la carte, avec un gros bouton ▶ pour lancer"
+  ]
+ },
+ {
+  "b": "20261211164138",
+  "d": "13 décembre",
+  "i": [
+   "⚡ Nouveau bouton « Partie rapide » sur l'accueil : une touche pour vous asseoir à une table avec robots adaptée à votre niveau et à votre bankroll (il laisse la place à « Reprendre ma partie » quand une partie est en cours)"
+  ]
+ },
+ {
+  "b": "20261211163725",
+  "d": "13 décembre",
+  "i": [
+   "▶ Nouveau bouton « Reprendre ma partie » sur l'accueil : si l'appli s'est fermée pendant une partie contre l'IA ou à une table entre amis, vous y revenez en une touche (✕ pour l'abandonner)"
+  ]
+ },
+ {
+  "b": "20261211163532",
+  "d": "13 décembre",
+  "i": [
+   "🎯 Missions du jour : touchez une mission (ou « ▶ Y aller ») pour aller directement à l'entraînement, aux quiz ou aux tables"
+  ]
+ },
+ {
+  "b": "20261211162828",
+  "d": "13 décembre",
+  "i": [
+   "🤖 Tables ouvertes : nouveaux Sit & Go avec robots en tête-à-tête, Expresso, 6 max et 10, pour chaque niveau d'IA (débutant, régulier, expert, champion ou mélange). La partie démarre 20 secondes après votre inscription : d'autres joueurs peuvent vous rejoindre, et des robots prennent les places libres",
+   "🏠 Accueil allégé : le gros bouton « Jouer maintenant » est retiré, les rubriques Entraînement et Tables ouvertes suffisent"
+  ]
+ },
+ {
+  "b": "20261211161658",
+  "d": "13 décembre",
+  "i": [
+   "🎯 Missions du jour sur l'accueil : 3 missions chaque jour, des XP à gagner et un bonus si vous les terminez toutes",
+   "🔥 Quiz : un « Défi expert » se débloque après un 10/10 (questions avancées, 25 secondes par réponse, XP doublés)",
+   "🗺️ Nouvelle grille des mains à jouer selon la position (UTG, MP, CO, bouton, petite blinde, tête-à-tête), avec les mêmes chiffres que le coach",
+   "👋 Le pseudo se choisit dans l'appli, avec une jolie fenêtre",
+   "👤 Profil : « Membre depuis » et l'historique de vos dernières mains, à revoir avec le coach"
+  ]
+ },
+ {
+  "b": "20261211160740",
+  "d": "13 décembre",
+  "i": [
+   "🤖 Tables avec robots : le niveau saute aux yeux (couleur, bandeau « ROBOTS EXPERTS », jauge de force) et se choisit d'une touche : Débutant, Régulier, Expert, Champion ou Mélange"
+  ]
+ },
+ {
+  "b": "20261211160404",
+  "d": "13 décembre",
+  "i": [
+   "🔴 Accueil : la rubrique « Tables ouvertes » devient une grande vitrine « EN LIGNE » avec une table de poker, les types de parties et un bouton « Jouer en ligne »"
+  ]
+ },
+ {
+  "b": "20261211155631",
+  "d": "13 décembre",
+  "i": [
+   "📱 Tables ouvertes : filtres compacts et lisibles sur tous les téléphones (Tout, Sit & Go, Cash, Robots, puis menus Taille, Vitesse, Prix, Tri)"
+  ]
+ },
+ {
+  "b": "20261211154837",
+  "d": "13 décembre",
+  "i": [
+   "🎨 Couleur du tapis : de vraies tables en aperçu, plus grandes et plus belles, pour choisir son tapis d'un coup d'œil",
+   "📷 Photo de profil : un grand bouton « Mettez votre photo ! » dans Mon profil"
+  ]
+ },
+ {
+  "b": "20261211154342",
+  "d": "13 décembre",
+  "i": [
+   "👤 Nouveau profil joueur : votre carte (niveau, XP), vos statistiques, votre bankroll, vos écussons et vos dernières parties, puis vos réglages rangés en « Identité » et « Table et cartes »",
+   "✨ Les nouveautés : si vous avez manqué plusieurs mises à jour, vous les retrouvez toutes, avec un résumé « À retenir » en tête"
+  ]
+ },
+ {
+  "b": "20261211153819",
+  "d": "13 décembre",
+  "i": [
+   "🤖 Tables « Avec robots » : choisissez le niveau des IA (Mélange, Débutant, Régulier, Expert ou Champion 👑) avec les nouveaux filtres, en 6 max à NL2, NL5 et NL10",
+   "👤 Mon profil allégé : les réglages de partie (mode, tapis, blindes) se choisissent là où on lance la partie. « Temps pour jouer » est passé sur l'écran Entraînement contre l'IA"
+  ]
+ },
+ {
+  "b": "20261211152852",
+  "d": "13 décembre",
+  "i": [
+   "🤖 Tables ouvertes « Avec robots » (cash game 6 max et 10, NL2 à NL10) : la partie démarre tout de suite contre des IA de tous niveaux, sans coach. Chaque joueur qui arrive prend la place d'un robot ; si un joueur part, un robot se rassoit"
+  ]
+ },
+ {
+  "b": "20261211152131",
+  "d": "13 décembre",
+  "i": [
+   "📐 Options à table : « Cote du pot sous mes boutons » affiche ce qu'il faut payer, ce qu'on peut gagner et le % de chances nécessaire",
+   "🔢 « Tapis et pot en grosses blindes (BB) » s'applique maintenant aussi aux mises devant les joueurs, à toutes les tables"
+  ]
+ },
+ {
+  "b": "20261211151248",
+  "d": "13 décembre",
+  "i": [
+   "⚡ Tournois contre l'IA : choisissez la vitesse (hyper-turbo 3 mains, turbo 5, normal 10, lent 20) et le tapis de départ (jusqu'à 5 000) directement sur la page",
+   "⭐ Accueil : vos points d'expérience (XP) et votre progression vers le niveau suivant s'affichent sous votre bankroll"
+  ]
+ },
+ {
+  "b": "20261211150839",
+  "d": "13 décembre",
+  "i": [
+   "🔌 Parties en ligne plus fiables : si un joueur perd la connexion, la table ne reste plus bloquée (la main est annulée en 5 secondes au lieu de 25) et il reprend sa place normalement à son retour",
+   "🧑‍🏫 Note du coach plus juste : les tapis et gros paiements mal joués pèsent beaucoup plus, et chaque grosse erreur retire 1 point",
+   "🎓 Accueil : « Entraînement contre l'IA » met en avant le coach, la note et la progression",
+   "💾 La bankroll est incluse dans la sauvegarde (code de récupération)",
+   "💶 Le coach conseille de monter d'une seule limite à la fois"
+  ]
+ },
+ {
+  "b": "20261211133952",
+  "d": "12 décembre (suite)",
+  "i": [
+   "🏠 Nouvel accueil : votre bankroll et la langue en haut, une carte joueur avec « Jouer maintenant »",
+   "🗂️ Rubriques rangées en 3 sections : Jouer, Apprendre et progresser, Communauté",
+   "🌍 Cette fenêtre des nouveautés existe en français, anglais et espagnol : touchez FR / EN / ES en haut"
+  ]
+ },
+ {
+  "b": "20261211125708",
+  "d": "12 décembre (nuit)",
+  "i": [
+   "💶 Parties entre amis et tables ouvertes : option « Avec la bankroll ». L'entrée et les recaves sont prises sur votre bankroll, les gains y sont versés à la fin",
+   "🔁 Cash game avec la bankroll : quand vous perdez votre tapis, un bouton « Recaver » apparaît à la table",
+   "🙋 Tables ouvertes : uniquement des joueurs humains, sans robots. Sit & Go jusqu'à 10 €",
+   "🃏 Liste des tables plus compacte et plus lisible"
+  ]
+ },
+ {
+  "b": "20261211124645",
+  "d": "12 décembre (soir)",
+  "i": [
+   "💶 La bankroll passe en euros fictifs : 200 € au départ, 50 € offerts par jour sous 100 €",
+   "🃏 Tables ouvertes : une vraie salle avec des Sit & Go permanents (tête-à-tête, 6 max, 10) en super turbo, turbo ou régulier, de gratuit à 10 €, et des tables de cash game de NL2 à NL20",
+   "🔎 Filtres et tri : par type, taille de table, vitesse et prix",
+   "🤖 Contre les robots : Sit & Go avec prix d'entrée (1 € à 20 €) et gains versés sur votre bankroll"
+  ]
+ },
+ {
+  "b": "20261211112123",
+  "d": "12 décembre",
+  "i": [
+   "💰 Bankroll : 20 000 jetons fictifs qui vous suivent d'une partie à l'autre, en cash game contre les robots",
+   "🎁 5 000 jetons gratuits par jour quand votre bankroll descend sous 10 000",
+   "🪜 6 tables, de Débutant (10/20) à Diamant (500/1 000), et le coach vous conseille la bonne",
+   "💡 Bilan : note « sans aide », calculée seulement sur les décisions prises sans le Conseil"
+  ]
+ },
+ {
+  "b": "20261211104756",
+  "d": "11 décembre (soir)",
+  "i": [
+   "👑 Robot Champion renforcé : il bat maintenant nettement l'Expert (mesuré sur des dizaines de milliers de mains)",
+   "📊 Statistiques et style aussi en tête-à-tête, avec des repères adaptés",
+   "👁 Cartes cachées : toucher le coach flouté le dévoile, et « Conseil » marche du premier coup",
+   "🔠 « Texte plus grand » ne décale plus la table",
+   "🃏 Quiz : la deuxième paire n'est plus appelée « kicker »"
+  ]
+ },
+ {
+  "b": "20261211094223",
+  "d": "11 décembre",
+  "i": [
+   "🧑‍🏫 Coach plus juste : il ne compte plus comme une faute un coup qu'il propose lui-même, et ne se contredit plus dans le bilan",
+   "🤝 Parties entre amis : les comptes de fin ne sont plus cachés, et la partie compte dans « Ma progression » pour tout le monde",
+   "🤖 Les robots et les places payées choisies sont bien pris en compte entre amis",
+   "📖 Règles : cartes bien alignées, et explication du kicker et du partage",
+   "📊 Pas de note sur 20 pour une partie trop courte ; les parties quittées après 10 mains comptent",
+   "🌍 Anglais et espagnol : plus de textes restés en français"
+  ]
+ },
+ {
+  "b": "20261210210223",
+  "d": "10 décembre",
+  "i": [
+   "✕ La fenêtre des nouveautés a un bouton « Fermer » toujours visible",
+   "📲 Bouton « Installer l'appli » dans l'accueil",
+   "🧹 Accueil allégé : seules les rubriques s'affichent, plus de longue page à faire défiler"
+  ]
+ },
+ {
+  "b": "20261208171936",
+  "d": "8 décembre (nuit)",
+  "i": [
+   "🪑 Entre amis : choisissez votre place en touchant une chaise libre sur la table",
+   "📐 Structures prêtes (hyper-turbo, turbo, standard, deep stack, soirée avec recaves) ou votre propre structure : tapis, durée des niveaux en minutes ou en mains, antes, niveaux, places payées",
+   "🎚 Cash game : blindes et cave au choix ; table dessinée pour le nombre de places choisi (2 à 10)",
+   "👁 Cartes cachées : touchez vos cartes pour les voir 4 secondes",
+   "☕ L'Expresso se joue désormais uniquement en tournoi"
+  ]
+ },
+ {
+  "b": "20261208170752",
+  "d": "8 décembre (soir)",
+  "i": [
+   "⚙️ Options à table : un gros bouton « Fermer » toujours visible (et toucher à côté ferme aussi)",
+   "🎙 Vocal plus fiable : votre voix est bien entendue ; nouveau mode 🌍 Traduction (le téléphone écrit, traduit et lit le message dans la langue de chacun)",
+   "📶 Parties en ligne plus fluides : l'écran reste allumé pendant la partie, reconnexion plus rapide, actions renvoyées aussitôt"
+  ]
+ },
+ {
+  "b": "20261208091145",
+  "d": "8 décembre",
+  "i": [
+   "📖 Nouvelle page « Règles du poker » : le déroulement d'une main et l'ordre des combinaisons",
+   "🔎 Option « Texte plus grand » dans votre profil",
+   "🤖 Tournois : choix du niveau des robots, gains arrondis justes, structures plus classiques",
+   "🏆 Tournois multi-tables : de 2 à 60 joueurs, blindes qui montent avec le temps, tables équilibrées automatiquement, places payées",
+   "📐 6 structures prêtes (hyper-turbo, turbo, standard, deep stack, recaves, sit & go) ou votre propre structure",
+   "🥇 Classement des 100 meilleurs joueurs, et votre niveau ⭐ affiché à table (si vous le souhaitez)",
+   "💾 Votre progression est gardée après chaque mise à jour, avec un code pour la retrouver sur un autre téléphone"
+  ]
+ },
+ {
+  "b": "20261207200136",
+  "d": "7 décembre",
+  "i": [
+   "🌍 L'appli parle français, anglais et espagnol : choisissez votre langue sur l'écran d'accueil",
+   "📺 Mode Télé : la table en grand sur la télé, chacun garde ses cartes sur son téléphone",
+   "💬 Sous-titres traduits : ce que vous dites au micro s'affiche dans la langue de chaque joueur",
+   "🗣 Voix traduite (option) et phrases rapides lues dans la langue de chacun"
+  ]
+ },
+ {
+  "b": "20261207193539",
+  "d": "7 décembre",
+  "i": [
+   "🎙 Talkie-walkie dans les parties entre amis : maintenez « Parler », toute la table vous entend",
+   "🔇 Coupez le son d'un joueur qui vous dérange, ou de tous, en un geste",
+   "📋 Vos bilans de partie sont gardés dans votre profil (Mon parcours)",
+   "Parties entre amis : aucun conseil du coach pendant la partie, le bilan arrive à la fin",
+   "Correction : l'écran d'attente se ferme bien chez vos amis quand la partie démarre"
+  ]
+ },
+ {
+  "b": "20261207190000",
+  "d": "7 décembre",
+  "i": [
+   "🔄 Mises à jour visibles : barre de progression à l'ouverture et liste des nouveautés",
+   "💶 Parties entre amis : prix d'entrée et de recave au choix (montant libre), comptes « qui doit combien à qui » détaillés",
+   "🎓 Le coach explique chaque erreur en fin de main avec une règle « À retenir », et les mots techniques s'expliquent d'un toucher",
+   "📌 Les 5 règles d'or du débutant"
+  ]
+ },
+ {
+  "b": "20261207160000",
+  "d": "7 décembre",
+  "i": [
+   "⛶ Plein écran à l'horizontale",
+   "🃏 Fin de main redessinée : le tableau reste visible",
+   "🔊 Le coach lit ses conseils à voix haute en fin de main",
+   "👤 Noms des joueurs toujours lisibles"
+  ]
+ },
+ {
+  "b": "20261207120000",
+  "d": "7 décembre",
+  "i": [
+   "🪑 Créez votre table et asseyez-vous tout de suite, bandeau « Votre table » partout",
+   "👁 Montrer ses cartes après un coup",
+   "📤 Bouton Partager à un ami"
+  ]
+ }
+]

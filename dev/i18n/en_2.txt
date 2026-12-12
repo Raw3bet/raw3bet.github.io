@@ -1,0 +1,357 @@
+357	Marginal hand: an occasional limp.
+358	Hand too weak to raise.
+359	Hand too weak: fold it.
+360	Strong hand: raise to punish the limp.
+361	Occasional bluff raise.
+362	We see the flop for free.
+363	We see the flop for free.
+364	Premium hand: raise all-in.
+365	Premium hand: 3-bet for value.
+366	Occasional 3-bet bluff.
+367	Defense: call with the top ⟦⟧% against this size.
+368	Defense: call with the top ⟦⟧% against a raise to ⟦⟧ BB.
+369	Outside the top ⟦⟧% we defend against this raise.
+370	Against a 3-bet, go all-in with the best hands.
+371	Call to see the flop.
+372	Hand not strong enough against a 3-bet.
+373	4-bet for value.
+374	Rare 4-bet bluff.
+375	Call the 3-bet.
+376	Call the 3-bet.
+377	Hand not strong enough against a 3-bet.
+378	Monster hand: all-in.
+379	The pot odds justify a call.
+380	Too expensive against such a strong range.
+381	Very strong hand (⟦⟧): bet big for value.
+382	Trap: let the opponent bet.
+383	Strong hand (⟦⟧): value bet, worse hands will call.
+384	Pot control.
+385	Small bet for protection and value.
+386	Medium-strength hand: keep the pot small.
+387	Semi-bluff: ⟦⟧ (⟦⟧ outs), we can win right away or hit.
+388	Take the free card.
+389	Continuation bet: we raised preflop, a small bet is often enough.
+390	No c-bet on this board.
+391	Bluff: the opponent folds often (⟦⟧).
+392	Weak hand: check.
+393	Very strong hand (⟦⟧): re-raise for value.
+394	Call to set a trap.
+395	Value/protection raise.
+396	Equity ⟦⟧ > ⟦⟧ needed: call.
+397	Semi-bluff raise.
+398	Call: ⟦⟧, ⟦⟧ outs.
+399	⟦⟧ equity against their likely hands, ⟦⟧ needed: call.
+400	Close decision: defend some of the time.
+401	Equity a bit short (⟦⟧ vs ⟦⟧ needed).
+402	⟦⟧ equity, ⟦⟧ needed: fold.
+403	Very rare bluff raise.
+404	Nothing to call: check, never fold for free.
+405	 equity against their likely hands,
+406	Folding here costs about ⟦⟧% of the pot on average: ⟦⟧that's enough to continue.
+407	You needed about ⟦⟧ equity to call and only had ⟦⟧: in the long run, this call loses about ⟦⟧% of the pot.
+408	Calling here loses about ⟦⟧% of the pot on average: facing this bet, their hands are stronger than average, so your ⟦⟧ equity is too optimistic.
+409	 (with ICM)
+410	You had ⟦⟧ equity against their likely hands and needed ⟦⟧⟦⟧ to call: folding is too cautious.
+411	 (with ICM;
+412	 on chips alone)
+413	loses money
+414	loses chips
+415	You needed ⟦⟧ equity to call⟦⟧ and only had ⟦⟧: in the long run, this call ⟦⟧.
+416	You needed about ⟦⟧ equity to call and only had ⟦⟧: this call loses chips in the long run.
+417	An expert would rather:
+418	raise to
+419	Pair
+420	suited
+421	connected
+422	on the board
+423	gutshot straight draw
+424	Beginner
+425	Regular
+426	Expert
+427	Champion
+428	BEG
+429	REG
+430	Big hand: I raise!
+431	I call to set a trap.
+432	Call.
+433	Nice hand, I raise.
+434	I'm in.
+435	I call, my hand looks nice.
+436	Too expensive.
+437	I want to see the flop.
+438	This could hit…
+439	Meh.
+440	Come on, I call!
+441	Too rich for me.
+442	Let's have a look.
+443	Cheap, I'll complete.
+444	Check.
+445	I fold.
+446	I bet my good hand.
+447	Setting a trap.
+448	Small bet to see.
+449	Check.
+450	Little bluff!
+451	Check.
+452	I raise, I'm ahead!
+453	Call.
+454	I can't let this go…
+455	Too expensive.
+456	I call for my draw.
+457	I've got something, I call.
+458	I want to see…
+459	Check.
+460	I don't believe you!
+461	I fold.
+462	I fold.
+463	Ace
+464	King
+465	Queen
+466	Jack
+467	hearts
+468	clubs
+469	$1 big blinds
+470	 percent
+471	 divided by
+472	Ace King suited
+473	Ace King offsuit
+474	<button type="button" class="vox" aria-label="Listen to the coach" title="Listen">🔊</button>
+475	Key takeaway:
+476	Play few hands
+477	About 1 hand in 4: pairs, an Ace with a big card, two face cards. Look at the “top x%” above the buttons: beyond 25%, fold (on the button, up to 40%).
+478	Come in raising
+479	If your hand is good, raise instead of calling: you often win the pot right away, and if not, you have the initiative.
+480	Bet when you hit
+481	Top pair or better: bet about ½ to ¾ of the pot. You have nothing and your opponent bets: fold with no regrets.
+482	Compare two numbers
+483	Call only if your “chances” are higher than the “x% needed” shown by the coach. That's the rule that makes you a winner over time.
+484	Draws
+485	With 8 outs or more (flush, open-ended straight), calling a small bet is profitable. Count: outs × 2 ≈ % for the next card.
+486	Before you play:
+487	<div><b>⟦⟧the 5 golden rules</b><ol>⟦⟧</ol><p class="note">The coach reviews you at the end of every hand: tap its ✓ ≈ ✗ badges to understand why. Words with a dotted underline are explained with a tap.</p><button type="button" class="chip">Let's go</button></div>
+488	With a good hand before the flop, raise instead of calling: you take the initiative and often win the pot right away.
+489	Before the flop, fold weak hands: playing fewer hands, but playing them hard, is secret no. 1. Look at the “top x%” above the buttons.
+490	This hand was strong enough to play here. The closer you are to the button (and the fewer players left to act behind you), the more hands you can play.
+491	Raising here gains nothing: calling keeps weaker hands in the pot.
+492	Only call if your chances are higher than the “x% needed” shown by the coach.
+493	Your chances were higher than the “x% needed”: calling was profitable in the long run.
+494	Hand too strong to give up: with a big hand or a big draw, raise.
+495	With a strong hand, bet or raise for value: opponents call with worse. Calling or checking lets chips slip away.
+496	Betting here scares off weaker hands and only gets called by better ones: check or call.
+497	This bluff costs too much: bluff with a draw instead (semi-bluff), which can still win if called.
+498	✓ Good decision
+499	≈ Defensible
+500	✗ Could be better
+501	<div class="rs-rule">📌 <b>Key takeaway:</b> ⟦⟧</div>
+502	good decision
+503	defensible decision
+504	could be better
+505	 Key takeaway:
+506	Beginner
+507	Amateur
+508	Regular
+509	Grinder
+510	Shark
+511	Pro
+512	Legend
+513	First steps
+514	Finish your first practice game.
+515	Club regular
+516	Play 10 practice games.
+517	First win
+518	Win a tournament against the bots.
+519	Good call
+520	Call an opponent's all-in correctly (approved by the coach).
+521	Discipline
+522	Make 50 good folds.
+523	In the money
+524	Finish in the paid places at a 10-max table.
+525	Solid streak
+526	Score 14/20 or more in three games in a row.
+527	Reach level 10.
+528	King of the Express
+529	Shark hunter
+530	Win a tournament against expert bots.
+531	Top honors
+532	Score 16/20 or more in a game (10 decisions minimum).
+533	Flawless
+534	No mistakes in a game with at least 10 decisions.
+535	On the rise
+536	The average of your last 5 grades is 2 points higher than that of your first 5.
+537	Studious
+538	Complete a set of exercises.
+539	Perfect score
+540	Score 10/10 on a set of exercises.
+541	All-rounder
+542	Score at least 8/10 in every exercise topic.
+543	Pillar of the club
+544	Play 50 practice games.
+545	Too cautious
+546	Too loose
+547	Too passive
+548	Misplaced aggression
+549	You fold in profitable spots. Compare your chances with the pot odds: if your chances are higher than the percentage needed, calling pays off in the long run.
+550	You call or raise too often with hands that aren't good enough. Before calling, check that your chances beat the pot odds, and be wary of all-ins: they're rarely bluffs.
+551	With your good hands, bet and raise to get paid by weaker hands: just calling leaves value on the table.
+552	Your raises come in spots where calling or checking was better. Save your raises for strong hands and good draws.
+553	Excellent
+554	Very good
+555	Good
+556	Fairly good
+557	Fair
+558	Needs work
+559	Game interrupted
+560	Game over
+561	Good decisions
+562	Win
+563	Paid places
+564	Grade
+565	Champion bots
+566	Expert bots
+567	With friends
+568	Heads-up
+569	Express
+570	10-max table
+571	You've been eliminated
+572	Your report
+573	Game interrupted
+574	Session over
+575	Victory!
+576	In the money!
+577	Game over
+578	Game with friends · ⟦⟧
+579	⟦⟧ · ⟦⟧ hands played
+580	⟦⟧ · cash game · ⟦⟧ hands · ⟦⟧⟦⟧ BB
+581	<div class="note">Game too short to count toward your average (6 decisions minimum).</div>
+582	<div class="note">You lost, but you played well: in the short run, luck often decides. Keep it up, it will pay off.</div>
+583	 (coach turned off)
+584	<div class="rp-men">Too few decisions for a grade⟦⟧</div>
+585	<div class="rp-top"><div class="rp-grade" style="--p:⟦⟧;--gc:⟦⟧"><div>⟦⟧</div></div>⏎  <div class="rp-h"><small>Coach's report</small><h2>⟦⟧</h2><p>⟦⟧</p>⟦⟧</div></div>
+586	<div class="rp-stats"><div><b>⟦⟧</b><span>decisions</span></div><div><b class="ok">⟦⟧</b><span>good</span></div><div><b class="mid">⟦⟧</b><span>defensible</span></div><div><b class="bad">⟦⟧</b><span>could be better</span></div></div>
+587	Before the flop
+588	After the flop
+589	<div class="rp-sec"><h3>Accuracy</h3>⟦⟧⟦⟧</div>
+590	Good starting hand selection
+591	Good reads after the flop
+592	⟦⟧ good folds: you know how to let a hand go
+593	An all-in called correctly
+594	No recurring weakness
+595	<div class="rp-sec"><h3>Your strengths</h3><ul class="rp-ul ok">⟦⟧</ul></div>
+596	<p class="note">Your preflop decisions are your weak spot: follow the percentage of hands to play that the coach shows for your position.</p>
+597	<div class="rp-sec"><h3>To work on: ⟦⟧</h3><p class="rp-adv">⟦⟧</p>⟦⟧⟦⟧</div>
+598	=
+599	<button type="button" class="rv-btn" data-rid="⟦⟧-⟦⟧">▶ Review the hand</button>
+600	<div class="rp-err"><div class="rp-cards">⟦⟧</div><div><b>Hand ⟦⟧ · ⟦⟧⟦⟧</b><p>You chose: <em>⟦⟧</em> · an expert: <em>⟦⟧</em></p><p class="note">⟦⟧</p>⟦⟧</div></div>
+601	<div class="rp-sec"><h3>Your most costly mistakes</h3>⟦⟧</div>
+602	<div class="rp-sec"><h3>Your playing style</h3>⟦⟧</div>
+603	<div class="rp-sec"><h3>Your stats for this game <small class="note">(⟦⟧ hands)</small></h3>⟦⟧</div>
+604	<div class="rp-sec"><h3>How to improve</h3>⟦⟧⟦⟧</div>
+605	 <span class="rp-up">Level up!</span>
+606	<div class="rp-sec rp-xp"><h3>Experience <span class="rp-gain">+⟦⟧ XP</span></h3><div class="rp-lv"><b>Level ⟦⟧</b> · ⟦⟧⟦⟧</div><div class="xpbar"><i style="width:⟦⟧%"></i></div><small class="note">⟦⟧ / ⟦⟧ XP to level ⟦⟧</small>⟦⟧</div>
+607	New badges
+608	New badge
+609	<button class="big b-gold" id="rp-again">Play again</button>
+610	Menu
+611	Continue
+612	Game report
+613	<div class="pg-ch"><small>Your latest grades</small>⟦⟧</div>
+614	<p class="note">First grade: <b>⟦⟧</b>. Play another game to see your progress chart.</p>
+615	<p class="note">Finish a game against the bots (with the coach on) to get your first grade.</p>
+616	 (locked)
+617	<p class="note">Your player profile (tight or loose, aggressive or passive) will appear after about ten hands played against the bots.</p>
+618	<div class="pg-head"><div class="pg-lvl"><div class="pg-num">⟦⟧</div><div><small>Level</small><b>⟦⟧</b></div></div><div class="pg-xp"><div class="xpbar"><i style="width:⟦⟧%"></i></div><small>⟦⟧ / ⟦⟧ XP · ⟦⟧ XP total</small></div></div>⏎ <div class="pg-stats"><div><b>⟦⟧</b><span>games</span></div><div><b>⟦⟧</b><span>wins</span></div><div><b>⟦⟧</b><span>average grade (last 5)</span></div><div><b>⟦⟧</b><span>good decisions</span></div></div>⏎ ⟦⟧⟦⟧⏎ <div class="pg-bh"><small>Badges · ⟦⟧/⟦⟧</small></div><div class="pg-badges">⟦⟧</div><p class="note pg-bd" id="pg-bd" aria-live="polite">Tap a badge to see how to earn it.</p><div class="pg-bh"><small>Your playing style</small></div>⟦⟧<div class="pg-bh"><small>Your stats</small></div>⟦⟧⟦⟧<div class="pg-bh"><small>Your latest hands</small></div>⟦⟧
+619	 <span style="color:#5fcf8a">Earned on ⟦⟧.</span>
+620	Voluntarily played hands (VPIP)
+621	Share of hands where you put money in before the flop without being forced to. Too high: you play too many weak hands; too low: too cautious.
+622	Preflop raise (PFR)
+623	Share of hands where you raise before the flop. Close to your VPIP = aggressive play, which is good: you enter a pot by raising, rarely by calling.
+624	When someone has raised before you, how often you re-raise.
+625	Continuation bet (c-bet)
+626	After raising before the flop, how often you bet the flop when checked to.
+627	Aggression factor (AF)
+628	After the flop: (bets + raises) ÷ calls. Below 1.5: too passive; good players bet more than they call.
+629	Went to showdown (WTSD)
+630	Of the hands where you see the flop, the share you play all the way to showdown. Too high: you call down too often.
+631	Won at showdown (W$SD)
+632	Share of showdowns you win. Low with a high WTSD = you call with too many losing hands.
+633	You can play a few more hands, especially on the button and in the cutoff.
+634	Play fewer hands: fold weak hands before the flop, especially in early position.
+635	When you enter a pot, do it by raising rather than calling.
+636	You raise too many hands: save your raises for the top of your range.
+637	With your very good hands, re-raise instead of just calling.
+638	You re-raise too often: save it for big hands and a few well-chosen bluffs.
+639	After raising before the flop, bet the flop more often: your opponent often misses.
+640	You almost always bet the flop: on dangerous boards, check more often.
+641	After the flop, bet and raise more, call less.
+642	You bet a lot: slow down with medium-strength hands.
+643	You often give up before showdown: call a bit more with your decent hands.
+644	You go to showdown too often: fold medium-strength hands more against big bets.
+645	You lose a lot of showdowns: call down less often with medium-strength hands.
+646	Excellent: you win most of your showdowns (you can probably call a bit more).
+647	 (⟦⟧ so far)
+648	<p class="note">Your stats will appear after about ten hands played against the bots⟦⟧.</p>
+649	▼ Too low
+650	▼ A bit low
+651	▲ Too high
+652	▲ A bit high
+653	<button type="button" class="rv-btn st-grid">🃏 See my hands on the grid</button>
+654	<p class="stdo ok">👍 You're in the range of good players: keep it up.</p>
+655	<details class="st ⟦⟧"><summary><div class="st1"><span class="stn">⟦⟧⟦⟧</span><span class="stp">⟦⟧</span></div>⏎  <div class="stg" aria-hidden="true"><i style="left:⟦⟧%;width:⟦⟧%"></i><u style="left:⟦⟧%"></u></div>⏎  <div class="st3"><span>You: <b>⟦⟧</b></span><span>Target: <b>⟦⟧ to ⟦⟧</b></span></div></summary>⏎  <p>⟦⟧</p>⟦⟧⟦⟧</details>
+656	<p class="stleg"><span class="g">● on target</span> <span class="o">● slightly off</span> <span class="r">● needs fixing</span></p><div class="sts">⟦⟧<p class="note">Based on your last ⟦⟧ hands with 3 or more players (heads-up is played much looser and isn't counted). Green band = the range of good players, dot = you. Tap a stat for the explanation and advice.</p></div>
+657	Blinds ⟦⟧/⟦⟧⟦⟧. Your position: ⟦⟧.
+658	You
+659	You
+660	Showdown. 
+661	Won
+662	Lost
+663	⟦⟧⟦⟧ ⟦⟧ ⟦⟧. ⟦⟧ for you: ⟦⟧⟦⟧.
+664	Review the hand
+665	You
+666	=
+667	Good decision
+668	Defensible
+669	Could be better
+670	=
+671	 · an expert: <em>⟦⟧</em>
+672	<button type="button" class="rv-btn rpl-calc" id="rpl-c">🧮 Calculate this moment</button>
+673	<div class="rp-card rpl"><div class="rpl-h"><div><small>Hand review</small><h2>Hand ⟦⟧ · ⟦⟧</h2></div><button class="x" id="rpl-x" aria-label="Close">✕</button></div>⏎  <div class="rpl-b"><div class="rpl-board">⟦⟧</div><div class="rpl-pot">Pot ⟦⟧</div></div>⏎  <div class="rpl-rows">⟦⟧</div>⏎  <div class="rpl-txt" aria-live="polite"><b>⟦⟧</b>⟦⟧</div>⏎  ⟦⟧<div class="rpl-nav"><button class="big b-dark" id="rpl-0" aria-label="Start">⏮</button><button class="big b-dark" id="rpl-p">◀ Previous</button><span>⟦⟧/⟦⟧</span><button class="big b-gold" id="rpl-n">Next ▶</button><button class="big b-dark" id="rpl-e" aria-label="End">⏭</button></div></div>
+674	=
+675	<p class="note">Your latest hands against the bots will appear here: you can replay them action by action with the coach's feedback.</p>
+676	Preflop
+677	Tight-aggressive
+678	You pick your hands and play them with authority. That's how good players play: few hands, but played by raising.
+679	You play a lot of hands and put on the pressure. Profitable in expert hands, but costly if your starting hands are too weak.
+680	Maniac
+681	very loose and very aggressive
+682	You raise almost everything. Opponents will end up calling you with good hands: tighten up your starting hands.
+683	Tight-passive
+684	You play few hands and prefer calling to betting. Cautious, but you're missing out on winnings: bet your good hands!
+685	Ultra-tight
+686	You only play very big hands. Opponents notice and fold as soon as you bet: open up a bit more, especially on the button.
+687	“calling station”
+688	You enter lots of pots by calling and often call all the way to the end. It's the most costly profile: play fewer hands, and raise the ones you play.
+689	Balanced
+690	Not too loose, not too tight, not too passive: your game is balanced. To become tight-aggressive, raise more often with the hands you decide to play.
+691	Cautious
+692	You play a reasonable number of hands, but mostly by calling. Take the initiative: raising instead of calling wins more pots.
+693	Loose
+694	You play a few too many hands, even if you play them with energy. Keep the aggression and tighten up your starting hands.
+695	start
+696	Tight-aggressive
+697	Tight-passive
+698	 The dotted line shows your path since you started: aim for the green zone.
+699	 Profile based on ⟦⟧ hands: it will get more accurate with your next games.
+700	 Based on your last ⟦⟧ hands with 3 or more players.
+701	<div class="sty"><div class="sty-h"><span class="sty-ic" aria-hidden="true">⟦⟧</span><div><small>Your player profile⟦⟧</small><b>⟦⟧</b> <em>⟦⟧</em></div></div>⏎ <p>⟦⟧</p>⏎ <svg class="sty-map" viewBox="0 0 ⟦⟧ ⟦⟧" role="img" aria-label="Style map: you are ⟦⟧"><rect x="12" y="12" width="⟦⟧" height="⟦⟧" rx="8" fill="#ffffff08"/>⏎ <line x1="⟦⟧" x2="⟦⟧" y1="12" y2="⟦⟧" stroke="#ffffff22" stroke-dasharray="3 4"/><line x1="12" x2="⟦⟧" y1="⟦⟧" y2="⟦⟧" stroke="#ffffff22" stroke-dasharray="3 4"/>⏎ <rect x="⟦⟧" y="⟦⟧" width="⟦⟧" height="⟦⟧" rx="5" fill="#5fcf8a33" stroke="#5fcf8a88"/>⏎  ⟦⟧<circle cx="⟦⟧" cy="⟦⟧" r="7" fill="var(--gold)" fill-opacity=".85" stroke="#1d1508" stroke-width="2"/>⟦⟧⟦⟧⟦⟧⟦⟧</svg>⏎ <p class="note">Horizontal: number of hands played (⟦⟧%). Vertical: aggression (raising and betting rather than calling). The green zone, tight-aggressive, is where good players aim to be.⟦⟧⟦⟧</p></div>
+702	your ⟦⟧ stats are on target
+703	your ⟦⟧ stat is on target
+704	you play a lot of hands (⟦⟧%)
+705	you play few hands (⟦⟧%), even in good positions
+706	you often call where betting would earn more
+707	after the flop, you call more than you bet
+708	you often go to showdown
+709	you lose a good share of your showdowns
+710	you rarely bet the flop after raising
+711	you call bets with hands that are too weak
+712	you fold in profitable spots
+713	with your good hands, you call instead of betting

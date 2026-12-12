@@ -1,0 +1,9 @@
+const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const c=await b.newContext({...devices['iPhone 13'],locale:process.argv[3]||'fr-FR'});await c.addInitScript(()=>{localStorage.setItem('hu-me',JSON.stringify({nick:'Julie',av:'a2',mode:'t',fmt:'m6',skill:'exp',coach:false,goldSeen:true}));});const p=await c.newPage();const e=[];p.on('pageerror',x=>e.push(x.message));await p.goto(process.argv[2]);await p.waitForTimeout(2000);await p.evaluate(()=>document.querySelectorAll('.sanews').forEach(x=>x.remove()));
+await p.evaluate(()=>document.querySelector('.h-solo').click());await p.waitForTimeout(300);await p.evaluate(()=>document.getElementById('bot').click());await p.waitForTimeout(1500);
+await p.evaluate(()=>{document.getElementById('gear').open=true;});await p.waitForTimeout(300);
+console.log('labels',await p.evaluate(()=>[...document.querySelectorAll('#gear label')].map(l=>l.textContent.trim()).filter(t=>/BB|Cote|odds/i.test(t))));
+await p.evaluate(()=>{const a=document.getElementById('o-bb');a.checked=true;a.onchange();const o=document.getElementById('o-odds');o.checked=true;o.onchange();document.getElementById('gear').open=false;});
+// play until facing a bet
+for(let i=0;i<60;i++){const r=await p.evaluate(()=>{try{const f=__mt().f;if(f.mMyTurn()){const L=f.mLegalFor(0);if(L.toCall>0)return 'face';f.mHuman('k');}}catch(e){}return '';});if(r==='face')break;await p.waitForTimeout(500);}
+await p.waitForTimeout(500);console.log('odds',await p.evaluate(()=>{const e=document.getElementById('podds');return e&&!e.hidden?e.innerText:'hidden';}),'stack',await p.evaluate(()=>document.querySelector('.st')&&[...document.querySelectorAll('.st')].map(x=>x.textContent).join('|')),'bets',await p.evaluate(()=>[...document.querySelectorAll('.mbet')].map(x=>x.textContent).join('|')));
+await p.screenshot({path:'t7/odds.png'});console.log(e);await b.close();})();

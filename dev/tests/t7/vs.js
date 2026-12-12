@@ -1,0 +1,18 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const errs=[];const c=await b.newContext({...devices['Galaxy S9+'],locale:'fr-FR',deviceScaleFactor:2});await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:'Joueur'}));localStorage.setItem('hu-seen-build','x');localStorage.setItem('hu-prog',JSON.stringify({xp:900,games:0,wins:0,itm:0,fmt:{},grades:[],tot:{dec:0,ok:0,mid:0,bad:0,folds:0,aiCalls:0},badges:{},streak:0}));});
+const p=await c.newPage();p.on('pageerror',e=>errs.push(e.message));await p.goto(process.argv[2]||'http://localhost:8766/index.html');await p.waitForTimeout(2500);
+const r=await p.evaluate(()=>{const o=[];const L=[];const run=(n,ctx)=>{const R=progRecord(ctx,L);o.push(n+': +'+R.xp+' XP ['+R.det.map(d=>d[0]+' '+d[1]).join(' ; ')+']');};
+ run('IA champions gagnée',{fmt:'m6',mode:'t',skill:'pro',N:6,win:true,itm:true,hands:40});
+ run('IA débutants perdue',{fmt:'m6',mode:'t',skill:'deb',N:6,win:false,itm:false,hands:30});
+ run('Amis 4 humains gagnée',{fmt:'club',club:true,mode:'t',N:4,win:true,hum:3,bots:0,hands:50});
+ run('Amis 2 humains perdue',{fmt:'club',club:true,mode:'t',N:3,win:false,hum:2,bots:0,hands:50});
+ run('Table ouverte robots débutants gagnée',{fmt:'club',club:true,sale:'s',mode:'t',N:6,win:true,hum:0,bots:5,bsk:'deb',hands:50});
+ run('Table ouverte cash humains +20BB',{fmt:'club',club:true,sale:'c',mode:'c',N:6,win:false,hum:2,bots:3,bsk:'mix',cashBB:20,hands:30});
+ run('MTT 20 humains place 3',{fmt:'club',club:true,mtt:true,mode:'t',N:20,place:3,win:false,itm:true,hum:19,bots:0,hands:80});
+ const P=JSON.parse(localStorage.getItem('hu-prog'));o.push('vs '+JSON.stringify(P.vs));o.push('md '+JSON.stringify(P.md));return o.join('\n');});
+console.log(r);
+await p.evaluate(()=>{document.querySelectorAll('.wn,#whatsnew').forEach(e=>e.remove());showView('ch-prog');try{progUI();}catch(e){}});await p.waitForTimeout(600);
+await p.evaluate(()=>{const e=document.querySelector('.vs-g');e&&e.scrollIntoView();window.scrollBy(0,-60);});await p.waitForTimeout(300);await p.screenshot({path:'t7/vs_prog.png'});
+await p.evaluate(()=>showView('ch-reg'));await p.waitForTimeout(600);await p.evaluate(()=>{const e=document.getElementById('pf-vs');e&&e.scrollIntoView();window.scrollBy(0,-200);});await p.waitForTimeout(300);await p.screenshot({path:'t7/vs_prof.png'});
+console.log('overflow',await p.evaluate(()=>[...document.querySelectorAll('.pf-vs *,.vs-g *,.vs-m *')].filter(e=>e.getBoundingClientRect().right>innerWidth+1).length));
+console.log('errs',errs);await b.close();})();

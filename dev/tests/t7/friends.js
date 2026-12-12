@@ -1,0 +1,26 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const errs=[],dlg=[];
+const mk=async(n,did,h)=>{const U0=process.argv[2]||'';const c=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:1,locale:U0.includes('b_es')?'es-ES':U0.includes('b_en')?'en-US':'fr-FR'});await c.addInitScript(([n,did])=>{window.SA_BROKERS=['ws://localhost:8883'];if(!localStorage.getItem('hu-me'))localStorage.setItem('hu-me',JSON.stringify({nick:n,av:n==='Julie'?'a2':'a4'}));if(!localStorage.getItem('hu-did'))localStorage.setItem('hu-did',did);},[n,did]);const p=await c.newPage();p.on('pageerror',e=>errs.push(n+' PE '+e.message));p.on('dialog',d=>{dlg.push(n+': '+d.message().slice(0,90));d.accept();});await p.goto((process.argv[2]||'http://localhost:8766/index.html')+(h||''));await p.waitForTimeout(2500);return p;};
+const H=await mk('Hugo','hugo'+(process.env.HK||'hugo')+'1234567890ab');
+console.log('hub tile:',await H.evaluate(()=>document.querySelector('.h-friends')?.innerText.replace(/\s+/g,' ')));
+const J=await mk('Julie','jul'+Math.random().toString(36).slice(2,7)+'1234567890ab','#ami-hugo'+(process.env.HK||'hugo'));await J.waitForTimeout(2500);
+console.log('J panel:',await J.evaluate(()=>document.getElementById('fr-msg')?.textContent),'| J list:',await J.evaluate(()=>JSON.stringify(JSON.parse(localStorage.getItem('hu-friends')))));
+await H.waitForTimeout(2500);
+console.log('H badge:',await H.evaluate(()=>document.querySelector('.fr-bd')?.textContent),'toast:',await H.evaluate(()=>document.getElementById('bktoast')?.textContent));
+await H.click('.h-friends');await H.waitForTimeout(400);await H.screenshot({path:'t7/fr_req.png'});
+await H.click('[data-acc]');await H.waitForTimeout(3000);
+console.log('H list:',await H.evaluate(()=>JSON.stringify(JSON.parse(localStorage.getItem('hu-friends')).map(f=>f.n+':'+f.st))),'J list:',await J.evaluate(()=>JSON.stringify(JSON.parse(localStorage.getItem('hu-friends')).map(f=>f.n+':'+f.st))));
+// Julie crée une table et invite Hugo
+await J.evaluate(()=>{const e=document.getElementById('exo');e&&e.classList.remove('on');});
+await J.click('[data-go="ch-amis"]');await J.click('#ccreate');await J.waitForTimeout(2500);
+console.log('wait btn:',await J.evaluate(()=>document.getElementById('fr-wb')?.innerText.replace(/\s+/g,' ')));
+await J.click('#fr-wb');await J.waitForTimeout(500);await J.screenshot({path:'t7/fr_inv.png'});
+console.log('J rows:',await J.evaluate(()=>[...document.querySelectorAll('.fr-r')].map(r=>r.innerText.replace(/\s+/g,' ')).join(' | ')));
+await J.click('[data-inv]');await H.waitForTimeout(3000);
+console.log('H banner:',await H.evaluate(()=>{const b=document.getElementById('frinv');return b&&!b.hidden?b.innerText.replace(/\s+/g,' '):'none';}));
+await H.screenshot({path:'t7/fr_banner.png'});
+await H.click('#frinv-y');await H.waitForTimeout(4000);
+console.log('H at table:',await H.evaluate(()=>__m.CL&&__m.CL.code),'J code',await J.evaluate(()=>__m.CL.code));
+await J.evaluate(()=>{frRender()});await J.waitForTimeout(300);
+console.log('J sees peers:',await J.evaluate(()=>__m.CL.r.peers().map(p=>p.presence.nick+'/'+p.presence.uid).join(',')));
+console.log('errs',errs,'dlg',dlg);await b.close();})();

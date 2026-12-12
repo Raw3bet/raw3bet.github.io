@@ -1,0 +1,8 @@
+d0	Mode Télé
+d1	La table en grand sur la télé, vos cartes sur votre téléphone.
+d2	<div class="pg-head"><div class="pg-lvl"><div class="pg-num">⟦⟧</div><div><small>Niveau</small><b>⟦⟧</b></div></div><div class="pg-xp"><div class="xpbar"><i style="width:⟦⟧%"></i></div><small>⟦⟧ / ⟦⟧ XP · ⟦⟧ XP au total</small></div></div>⏎ <div class="pg-stats"><div><b>⟦⟧</b><span>parties</span></div><div><b>⟦⟧</b><span>victoires</span></div><div><b>⟦⟧</b><span>note moyenne (5 dernières)</span></div><div><b>⟦⟧</b><span>bonnes décisions</span></div></div>⏎ ⟦⟧⟦⟧⏎ ⟦⟧⏎ <div class="pg-bh"><small>Écussons · ⟦⟧/⟦⟧</small></div><div class="pg-badges">⟦⟧</div><p class="note pg-bd" id="pg-bd" aria-live="polite">Touchez un écusson pour voir comment l'obtenir.</p><div class="pg-bh"><small>Votre style de jeu</small></div>⟦⟧<div class="pg-bh"><small>Vos statistiques de jeu</small></div>⟦⟧⟦⟧<div class="pg-bh"><small>Vos dernières mains</small></div>⟦⟧
+d3	Victoire entre amis 🏆
+d4	Partie entre amis
+d5	Partie
+d6	<div class="pg-bh"><small>📋 Mes bilans de partie</small></div><div class="pg-reps">⟦⟧</div>
+d7	<span class="lbs"><button type="button" class="chip lgb" id="lgb">💰 Les comptes</button><button type="button" class="chip lgb" id="lgtv">📺 Télé</button>⟦⟧⟦⟧</span>

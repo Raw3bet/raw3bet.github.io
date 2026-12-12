@@ -1,0 +1,357 @@
+714	vos relances tombent parfois au mauvais moment
+715	au quiz « ⟦⟧ », vous êtes à ⟦⟧ % de bonnes réponses
+716	vous avez fait ⟦⟧/10 au quiz « ⟦⟧ »
+717	c'est la base pour lire chaque coup
+718	savoir compter ses chances change tout au flop
+719	vous n'avez pas encore essayé ce thème
+720	vos notes progressent (de ⟦⟧ à ⟦⟧ en moyenne)
+721	votre dernière partie a eu ⟦⟧
+722	Bienvenue ! Commencez par un quiz, puis une partie contre les robots débutants : je vous dirai ensuite où concentrer vos efforts.
+723	Vous avez déjà joué 
+724	 mains : chaque partie vous fait progresser.
+725	Bon début !
+726	<p>👏 Bravo pour votre réussite au quiz « ⟦⟧ » ! Maintenant, mettez-le en pratique : jouez une partie contre les robots, je vous dirai si c'est acquis.</p>
+727	<button type="button" class="chip cch-grid">🃏 Voir ma grille</button>
+728	<li><b>⟦⟧ ⟦⟧</b> <span>Pourquoi : ⟦⟧.</span><button type="button" class="chip cch-go" data-th="⟦⟧">Faire ce quiz</button>⟦⟧</li>
+729	Jouez aussi une partie contre les robots (coach activé)
+730	Encore quelques parties contre les robots
+731	<p class="note">⟦⟧ : votre profil de joueur et mes conseils deviendront plus précis.</p>
+732	Pour passer un cap, je vous conseille :
+733	Pour progresser vite, je vous conseille :
+734	<p>Rien à signaler : continuez comme ça, et testez-vous contre des robots plus forts !</p>
+735	Chaque erreur repérée est un progrès : courage !
+736	Les meilleurs joueurs sont passés par là. Vous êtes sur la bonne voie.
+737	Un thème à la fois : la régularité fait la différence.
+738	<div class="cch" data-vox><div class="cch-h"><span aria-hidden="true">🧑‍🏫</span><b>Le mot du coach</b>⟦⟧</div><p>⟦⟧</p>⟦⟧⟦⟧⟦⟧<p class="cch-enc">⟦⟧</p></div>
+739	Quelle main gagne ?
+740	Lire le tableau et départager deux mains.
+741	Compter ses outs
+742	Combien de cartes améliorent votre tirage, et vos chances de toucher.
+743	La cote du pot
+744	Le pourcentage de chances qu'il vous faut pour payer une mise.
+745	Ouvrir selon sa position
+746	Quelles mains relancer en premier, de UTG au bouton.
+747	Tapis ou couché
+748	Avec peu de jetons en tournoi : faire tapis au bon moment.
+749	Payer un tapis ?
+750	Vos chances contre les mains de l'adversaire, face à la cote.
+751	Face à une mise
+752	Au flop et au turn : se coucher, payer ou relancer.
+753	Miser pour la valeur
+754	À la river : miser ou parler avec une main moyenne ou forte.
+755	Estimez vos chances
+756	Main contre main : devinez qui est favori et de combien, puis vérifiez au calculateur.
+757	UTG (premier de parole)
+758	milieu de table (MP)
+759	petite blinde (SB)
+760	Le tableau est complet. Quelle main remporte le pot ?
+761	<div class="ex-row"><span class="ex-l">Tableau</span>⟦⟧</div><div class="ex-duo"><div><span class="ex-l">Main A</span>⟦⟧</div><div><span class="ex-l">Main B</span>⟦⟧</div></div>
+762	Main A
+763	Main B
+764	Partage
+765	Main A : <b>⟦⟧</b>. Main B : <b>⟦⟧</b>. ⟦⟧
+766	On garde toujours les 5 meilleures cartes parmi les 7 (vos 2 + les 5 du tableau). À combinaison égale, ce sont les cartes restantes, les « kickers », qui départagent ; si les 5 cartes sont identiques, on partage.
+767	Vous avez un <b>⟦⟧</b>. Combien de cartes (outs) complètent votre tirage ?
+768	Turn
+769	Flop
+770	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧</div><div class="ex-row"><span class="ex-l">⟦⟧</span>⟦⟧</div>
+771	Tirage couleur : 13 cartes de la couleur, moins les 4 déjà visibles = 9 outs. 
+772	Quinte par les deux bouts : 4 cartes à chaque extrémité = 8 outs. 
+773	Double quinte ventrale : il manque une valeur à deux endroits, 4 + 4 = 8 outs. 
+774	Quinte ventrale : il manque une seule valeur, 4 cartes = 4 outs. 
+775	Certaines cartes servent aux deux tirages : on ne les compte qu'une fois. 
+776	Il reste une carte : ⟦⟧ × 2 ≈ ⟦⟧ %, exactement ⟦⟧.
+777	Avec deux cartes à venir : ⟦⟧ × 4 ≈ ⟦⟧ %, exactement ⟦⟧ ; pour la seule carte suivante : ⟦⟧ × 2 ≈ ⟦⟧ %.
+778	La règle du 2 et du 4 : multipliez vos outs par 4 au flop (pour voir deux cartes) et par 2 au turn (une seule carte) pour estimer vos chances en pourcentage.
+779	Moins de 30 %
+780	Plus de 70 %
+781	Vous menez avec ⟦⟧ contre ⟦⟧.
+782	Il mène avec ⟦⟧.
+783	 Vous avez un ⟦⟧ (⟦⟧ outs : ≈ ⟦⟧ % avec la règle du 4).
+784	 Mais il a un ⟦⟧ : c'est ce qui lui laisse des chances.
+785	Avant le flop, les écarts sont souvent plus faibles qu'on ne le croit : une paire contre deux cartes plus hautes, c'est environ 55 % contre 45 % ; une main dominée (même carte haute, kicker plus faible) n'a qu'environ 30 %.
+786	Au flop
+787	Avant le flop
+788	⟦⟧, vous êtes à tapis contre cette main. Quelles sont <b>vos</b> chances de gagner ?
+789	Vos chances exactes : <b>⟦⟧ %</b>. ⟦⟧
+790	Repères : paire contre deux cartes plus hautes ≈ 55/45 ; paire contre paire plus petite ≈ 80/20 ; main dominée ≈ 30 % ; tirage couleur au flop ≈ 35 %.
+791	Le pot contient <b>⟦⟧</b>. Votre adversaire mise <b>⟦⟧</b>. Quelles chances de gagner vous faut-il, au minimum, pour que payer soit rentable ?
+792	Vous payez ⟦⟧ pour un pot final de ⟦⟧ + ⟦⟧ + ⟦⟧ = ⟦⟧. Il faut donc ⟦⟧ ÷ ⟦⟧ = <b>⟦⟧ %</b> de chances.
+793	Chances nécessaires = ce que vous payez ÷ (pot + mise adverse + votre paiement). Une demi-pot demande 25 %, une mise pot 33 %.
+794	tirage quinte par les deux bouts
+795	tirage quinte ventral
+796	tirage couleur + quinte
+797	Au turn, vous avez un <b>⟦⟧</b> (⟦⟧ outs). Le pot est de <b>⟦⟧</b>, l'adversaire mise <b>⟦⟧</b> et il ne reste qu'une carte à venir. Payer ou se coucher ?
+798	Payer
+799	Se coucher
+800	Vos chances suffisent : payer est rentable à long terme.
+801	Vos chances sont insuffisantes : se coucher est la bonne décision, même si vous toucherez parfois.
+802	Vos chances : ⟦⟧ outs sur 46 cartes inconnues = <b>⟦⟧</b> (règle du 2 : ≈ ⟦⟧ %). Il en faut ⟦⟧ ÷ ⟦⟧ = <b>⟦⟧</b>. ⟦⟧
+803	Comparez toujours vos chances (outs × 2 au turn) aux chances nécessaires (cote du pot). Plus la mise est grosse, plus il faut de chances.
+804	à la
+805	Table de 6. Tout le monde s'est couché avant vous, vous êtes ⟦⟧ <b>⟦⟧</b>, ⟦⟧ joueur⟦⟧ parle⟦⟧ après vous. Que faites-vous ?
+806	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧<span class="ex-hn">⟦⟧</span></div>
+807	Relancer
+808	Se coucher
+809	À la
+810	Au
+811	la main est assez forte, on relance (environ 2,5 grosses blindes).
+812	elle est trop faible ici, on se couche.
+813	⟦⟧ fait partie du <b>top ⟦⟧ %</b> des mains de départ. ⟦⟧ ⟦⟧, un bon joueur ouvre environ le <b>top ⟦⟧ %</b> : ⟦⟧ Se contenter de suivre (« limper ») est presque toujours une erreur quand personne n'a joué : on relance ou on se couche.
+814	Plus il reste de joueurs à parler derrière vous, plus l'un d'eux risque d'avoir une grosse main : ouvrez serré en début de parole (≈ 17 % en UTG) et large au bouton (≈ 45 %).
+815	à la petite blinde, seul face à la grosse blinde
+816	avec ⟦⟧ joueurs encore à parler derrière vous
+817	Tournoi, il vous reste <b>⟦⟧ grosses blindes</b>. Tout le monde s'est couché, vous êtes ⟦⟧. Tapis ou couché ?
+818	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧<span class="ex-hn">⟦⟧</span></div>
+819	Tapis
+820	Se coucher
+821	en tête-à-tête
+822	 joueurs derrière
+823	trop faible, on se couche.
+824	Avec si peu de jetons, attendre coûte cher : les blindes vous mangent, il faut agir avec beaucoup de mains.
+825	Faire tapis vous fait gagner les blindes souvent sans combattre, et garde des chances quand on vous paie.
+826	⟦⟧ est dans le <b>top ⟦⟧ %</b>. À ⟦⟧ BB ⟦⟧, la stratégie optimale fait tapis avec environ le <b>top ⟦⟧ %</b> : ⟦⟧ ⟦⟧
+827	Sous 15 BB, on ne relance plus petit : c'est tapis ou couché. Moins vous avez de jetons et moins il y a de joueurs derrière, plus vous pouvez faire tapis large.
+828	Tête-à-tête, tapis de <b>⟦⟧ BB</b> chacun. Le bouton fait tapis, vous êtes de grosse blinde (1 BB déjà misée). Payer ou se coucher ?
+829	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧<span class="ex-hn">⟦⟧</span></div>
+830	Payer
+831	Se coucher
+832	Vous avez assez de chances : on paie.
+833	Pas assez de chances : on se couche, même avec une main qui paraît jolie.
+834	À ⟦⟧ BB, un bon joueur fait tapis avec le <b>top ⟦⟧ %</b> environ. Contre ces mains, ⟦⟧ gagne <b>⟦⟧</b> du temps. Vous payez ⟦⟧ BB pour un pot de ⟦⟧ BB : il faut <b>⟦⟧</b>. ⟦⟧
+835	Face à un tapis, ne vous demandez pas « ma main est-elle bonne ? » mais « quelles mains fait-il tapis, et quelles sont mes chances contre elles ? ». Plus ses tapis sont courts, plus ses mains sont larges.
+836	Au flop
+837	Au turn
+838	Vous avez payé une relance avant le flop. ⟦⟧, le pot est de <b>⟦⟧</b> et votre adversaire mise <b>⟦⟧</b>. Que faites-vous ?
+839	Flop
+840	Turn
+841	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧<span class="ex-hn">⟦⟧⟦⟧</span></div><div class="ex-row"><span class="ex-l">⟦⟧</span>⟦⟧</div>
+842	Se coucher
+843	Payer
+844	Relancer
+845	 (avec un ⟦⟧, ⟦⟧ outs)
+846	Pas assez : on se couche, sans regret.
+847	Assez pour payer, mais pas assez pour relancer : on paie.
+848	Vous êtes nettement devant : relancez pour faire payer les mains plus faibles et protéger votre main.
+849	Quand il mise ⟦⟧ % du pot, l'adversaire a surtout ses meilleures mains et ses tirages. Contre elles, vos chances sont de <b>⟦⟧</b>⟦⟧. La cote demande <b>⟦⟧</b>. ⟦⟧
+850	Se coucher si vos chances sont sous la cote du pot, payer si elles la dépassent, relancer quand vous êtes nettement favori (environ 65 % ou plus) contre ses mains de mise.
+851	River. Le pot est de <b>100</b>, votre adversaire parle (check). Vous êtes dernier à parler. Miser la moitié du pot, ou parler aussi ?
+852	<div class="ex-row"><span class="ex-l">Votre main</span>⟦⟧<span class="ex-hn">⟦⟧⟦⟧</span></div><div class="ex-row"><span class="ex-l">Tableau</span>⟦⟧</div>
+853	Vous restez favori quand il paie : c'est une mise de valeur rentable.
+854	Quand il paie, vous êtes souvent battu, et les mains plus faibles se coucheront : parlez et allez à l'abattage gratuitement.
+855	Contre toutes ses mains, vous gagnez ⟦⟧. Mais s'il paie une mise d'un demi-pot, il ne le fera qu'avec ses meilleures mains (environ 60 % de sa range) : contre celles-là, vous gagnez <b>⟦⟧</b>. ⟦⟧
+856	Une mise de valeur n'est rentable que si les mains qui paient sont, plus d'une fois sur deux, plus faibles que la vôtre. Avec une main moyenne, parler gagne souvent plus.
+857	<div class="ex-pot"><span>Pot <b>⟦⟧</b></span><span>Mise adverse <b>⟦⟧</b></span></div>
+858	Exercices
+859	grosse blinde : la mise obligatoire qui sert d'unité. « 20 BB » = 20 grosses blindes de tapis.
+860	Outs
+861	les cartes encore dans le paquet qui complètent votre main.
+862	Équité / chances
+863	votre pourcentage de chances de gagner le coup si toutes les cartes sont distribuées.
+864	Cote du pot
+865	ce que vous payez comparé à ce que vous pouvez gagner. Payer 10 pour un pot de 40 : il faut gagner au moins 20 % du temps.
+866	Range (éventail)
+867	l'ensemble des mains qu'un joueur peut avoir dans une situation, pas une seule main précise.
+868	les 20 % meilleures mains de départ sur les 169 possibles (paires hautes, As-Roi…).
+869	Position
+870	votre place par rapport au bouton. Parler en dernier (bouton) est un gros avantage.
+871	% des mains où vous mettez de l'argent volontairement avant le flop. Norme : 18 à 28 %.
+872	% des mains où vous relancez avant le flop. Norme : 14 à 22 %.
+873	relancer quelqu'un qui a déjà relancé.
+874	miser au flop après avoir été le dernier à relancer avant le flop.
+875	AF (agressivité)
+876	nombre de mises et relances divisé par le nombre de fois où vous payez. Au-dessus de 2 : agressif.
+877	% de mains allant jusqu'à l'abattage / % d'abattages gagnés.
+878	Contrôle du pot
+879	ne pas gonfler le pot avec une main moyenne : on checke plutôt que de miser.
+880	Relance de valeur
+881	miser parce que des mains moins bonnes que la vôtre vont payer.
+882	miser avec une main faible pour faire coucher / avec un tirage qui peut encore s'améliorer.
+883	Nash
+884	stratégie de tapis « inattaquable » calculée par ordinateur, pour les petits tapis (moins de 15 BB).
+885	en tournoi, la valeur de vos jetons en argent réel : perdre ses jetons coûte plus que gagner ne rapporte, donc on joue un peu plus serré.
+886	Il faut X %
+887	le minimum de chances de gagner pour que payer soit rentable. On le calcule avec la cote du pot : ce que vous payez ÷ le pot total une fois payé. Vos chances au-dessus : payez. En dessous : couchez-vous (sauf gros tirage ou bluff de l'adversaire).
+888	Nash
+889	Équité / chances
+890	Outs
+891	Il faut X %
+892	Cote du pot
+893	Range (éventail)
+894	Position
+895	<details class="lex"><summary>📖 Lexique : les mots du poker expliqués</summary><dl>⟦⟧</dl></details>
+896	<label class="ex-voxt">🔊 Lire les explications à voix haute<input type="checkbox" id="ex-vox"⟦⟧></label>
+897	Un peu de tout, avec plus de questions sur votre point faible : ⟦⟧.
+898	Un peu de tout, pour faire le tour des thèmes.
+899	<div class="rp-card exc"><div class="rpl-h"><div><small>Entraînement ciblé</small><h2>Exercices</h2></div><button class="x" id="ex-x" aria-label="Fermer">✕</button></div>⏎ <p class="note">Séries de ⟦⟧ questions, avec l'explication et le principe à retenir après chaque réponse. Les situations changent à chaque fois. ●○○ = facile, ●●● = avancé.</p>⏎ ⟦⟧⟦⟧⏎ <button type="button" class="ex-th ex-mix" data-th="mix"><span class="ex-ic" aria-hidden="true">🎲</span><span class="ex-tt"><b>Mélange</b><small>⟦⟧</small></span></button>⏎ <div class="ex-list">⟦⟧</div><button type="button" class="ex-th" id="ex-calc"><span class="ex-ic" aria-hidden="true">🧮</span><span class="ex-tt"><b>Calculateur</b><small>Testez vos mains : chances de gagner, outs, cote du pot, mains à jouer selon la place.</small></span></button>⟦⟧</div>
+900	Le coach vous lira les explications à voix haute.
+901	Bonne réponse !
+902	Exactement !
+903	Bien vu !
+904	Parfait !
+905	Pas tout à fait.
+906	<button type="button" class="rv-btn" id="ex-cc">🧮 Vérifier au calculateur</button>
+907	Voir mon résultat
+908	Question suivante
+909	<div class="ex-fb ⟦⟧" data-vox>⟦⟧<b>⟦⟧</b><p>⟦⟧</p><div class="ex-rule"><span>À retenir</span>⟦⟧</div>⟦⟧</div><button class="big b-gold" id="ex-n">⟦⟧</button>
+910	Sans faute, bravo !
+911	Très bien, le principe est acquis.
+912	Pas mal ! Relisez les explications des erreurs et recommencez.
+913	Ce thème demande encore du travail : refaites une série, les explications vont vous aider.
+914	Mélange
+915	<p class="note">À revoir : ⟦⟧.</p>
+916	<p class="note">Nouveau meilleur score sur ce thème !</p>
+917	Nouveaux écussons
+918	Nouvel écusson
+919	<div class="rp-card exc"><div class="rp-top"><div class="rp-grade" style="--p:⟦⟧;--gc:⟦⟧"><div><b>⟦⟧</b><small>/⟦⟧</small></div></div><div class="rp-h"><small>Exercices</small><h2>⟦⟧</h2><p>⟦⟧</p></div></div>⏎ ⟦⟧⏎ <div class="rp-sec rp-xp"><h3>Expérience <span class="rp-gain">+⟦⟧ XP</span></h3>⟦⟧</div>⏎ ⟦⟧⏎ <div class="rp-btns"><button class="big b-gold" id="ex-again">Nouvelle série</button><button class="big b-dark" id="ex-m">Autres thèmes</button></div></div>
+920	Joueur moyen
+921	un joueur moyen (25 % des mains)
+922	Joueur large
+923	un joueur qui joue beaucoup de mains (45 %)
+924	Main au hasard
+925	une main au hasard (trop optimiste en vraie partie)
+926	Joueur prudent
+927	un joueur prudent (10 % des meilleures mains)
+928	sa main exacte
+929	Début
+930	premier de parole
+931	Milieu
+932	milieu de table
+933	Cutoff
+934	cutoff (2 places avant le bouton)
+935	Bouton
+936	petite blinde (tout le monde s'est couché)
+937	Calculateur
+938	<div class="rp-card ccard"><div class="rpl-h"><div><small>Outil</small><h2>🧮 Calculateur</h2></div><button class="x" id="cc-x" aria-label="Fermer">✕</button></div>⏎ <div class="ctabs" role="tablist"><button role="tab" data-t="eq" aria-selected="⟦⟧">🎯 Mes chances</button><button role="tab" data-t="grid" aria-selected="⟦⟧">🃏 Quelles mains jouer ?</button></div>⏎ <div id="cc-body"></div></div>
+939	Ma carte 1
+940	Ma carte 2
+941	Tableau 
+942	Sa carte 1
+943	Sa carte 2
+944	<div class="crow"><div class="cgrp"><small>Ma main</small><div class="cslots">⟦⟧⟦⟧</div></div>⏎  <div class="cgrp"><small>Tableau ⟦⟧</small><div class="cslots bd">⟦⟧</div></div></div>⏎ <div class="cgrp"><small>Contre</small><div class="copp">⟦⟧</div>⏎  ⟦⟧</div>⏎ <div id="cc-pick"></div>⏎ <div class="ctools"><button type="button" class="chip" id="cc-rnd">🎲 Au hasard</button><button type="button" class="chip" id="cc-clr">Effacer</button></div>⏎ <div id="cc-res"></div>
+945	la 1re carte du flop
+946	la 2e carte du flop
+947	la 3e carte du flop
+948	<div class="cpick"><small>Choisissez ⟦⟧ : la hauteur</small><div class="cranks">⟦⟧</div></div>
+949	<div class="cpick"><small>Puis la couleur</small><div class="csuits">⟦⟧<button type="button" class="cback" id="cc-bk">↩</button></div></div>
+950	<p class="note cmsg">Touchez les cases pour choisir vos 2 cartes, puis le tableau si vous voulez (flop, turn, river).</p>
+951	<p class="note cmsg">Posez au moins 3 cartes au tableau (le flop), dans l'ordre.</p>
+952	<p class="note cmsg">Choisissez les 2 cartes de l'adversaire.</p>
+953	<div class="cbig"><div class="cwait">Calcul…</div></div>
+954	Vous êtes largement devant
+955	Vous êtes légèrement devant
+956	Vous êtes un peu derrière
+957	Vous êtes nettement derrière
+958	 au turn
+959	<div class="couts">⟦⟧</div><p class="note">Vous êtes devant. Ces cartes le feraient passer devant⟦⟧ : ⟦⟧ de risque à la prochaine carte.</p>
+960	<p class="note">Aucune carte ne le fait passer devant à la prochaine carte.</p>
+961	<div class="csec"><h3>Cartes dangereuses <small>⟦⟧ carte⟦⟧</small></h3>⟦⟧</div>
+962	<span>Turn ou river : <b>⟦⟧</b></span>
+963	 pour toucher au turn ou à la river (×2 pour une seule carte)
+964	 pour toucher à la river
+965	<div class="cpills"><span>Au ⟦⟧ : <b>⟦⟧</b></span>⟦⟧</div><details class="crule"><summary>Règle rapide de calcul de tête</summary><p>⟦⟧ outs × ⟦⟧ ≈ <b>⟦⟧ %</b>⟦⟧. Le calcul exact donne ⟦⟧.</p></details>
+966	Aucune carte ne vous fait passer devant à la prochaine carte.
+967	Aucune carte n'améliore vraiment votre main.
+968	<p class="note">Seules les cartes qui améliorent <b>votre</b> main comptent (pas celles qui aident tout le monde).</p>
+969	<div class="csec"><h3>Cartes qui vous aident <small>vos « outs » : ⟦⟧</small></h3>⟦⟧⟦⟧</div>
+970	, si on va jusqu'à la river
+971	<small>Vous avez : <b>⟦⟧</b>⟦⟧</small>
+972	<span class="t">Égalité ⟦⟧ %</span>
+973	Pot
+974	✘ SE COUCHER
+975	Attention : s'il reste une carte et qu'il remise, ce calcul ne suffit plus.
+976	<div class="cbig"><div class="cpct" style="color:⟦⟧">⟦⟧⟦⟧ %</div><div class="cvd"><b>⟦⟧</b><small>Vos chances de gagner contre ⟦⟧⟦⟧.</small>⟦⟧</div></div>⏎  <div class="cbar" aria-hidden="true"><i class="w" style="width:⟦⟧%"></i><i class="t" style="width:⟦⟧%"></i><i class="l" style="width:⟦⟧%"></i></div><div class="cbl"><span class="w">Gagne ⟦⟧ %</span>⟦⟧<span class="l">Perd ⟦⟧ %</span></div>⏎  ⟦⟧⏎  <div class="csec"><h3>Payer ou se coucher ?</h3><div class="cpo"><label>Pot <span class="cstep"><button type="button" data-k="pot" data-d="-10">−</button><b>⟦⟧</b><button type="button" data-k="pot" data-d="10">+</button></span></label><label>Mise à payer <span class="cstep"><button type="button" data-k="bet" data-d="-5">−</button><b>⟦⟧</b><button type="button" data-k="bet" data-d="5">+</button></span></label></div>⏎   <div class="cquick">⟦⟧</div>⏎   <div class="cscale"><div><small>Il vous faut</small><b>⟦⟧</b></div><div class="⟦⟧">⟦⟧</div><div><small>Vous avez</small><b>⟦⟧</b></div></div>⏎   <p class="note">Vous payez ⟦⟧ pour un pot final de ⟦⟧ : il faut gagner au moins ⟦⟧ du temps pour que payer rapporte. ⟦⟧</p></div>
+977	Attention : la main que vous avez jouée ici était hors de la grille.
+978	Attention : ⟦⟧ de vos ⟦⟧ mains jouées ici étaient hors de la grille.
+979	 Jouer moins de mains vous fera gagner plus.
+980	Vous êtes très prudent ici : ⟦⟧ mains à relancer ont été couchées. Osez !
+981	Bien : la plupart de vos mains jouées ici sont dans la grille.
+982	<p class="note">Pas encore de main jouée à cette place.</p>
+983	<div class="gleg"><span><i class="dot i"></i> jouée, dans la grille : bien (⟦⟧)</span><span><i class="dot o"></i> jouée hors grille : trop faible (⟦⟧)</span><span><i class="dot m"></i> couchée alors qu'il fallait relancer (⟦⟧)</span></div>⟦⟧
+984	<p class="note">Jouez quelques parties contre les robots : vos mains apparaîtront ici.</p>
+985	<p class="note">Quand personne n'a relancé avant vous, à une table de 6, voici les mains à <b>relancer</b> (en vert) selon votre place. Les autres : on se couche.</p>⏎ <div class="gpos">⟦⟧</div>⏎ <div class="gleg"><span><i class="sw on"></i> à relancer (⟦⟧ % des mains)</span><span><i class="sw"></i> se coucher</span></div>⏎ <div class="grid13">⟦⟧</div>⏎ <p class="note">En haut à droite : mains <b>assorties</b> (même couleur, « s »). En bas à gauche : <b>dépareillées</b> (« o »). Diagonale : les paires.</p>⏎ <label class="gmine"><input type="checkbox" id="cc-mine"⟦⟧> <span>Afficher <b>mes mains</b> jouées à cette place (parties contre les robots)</span></label>⏎ ⟦⟧⏎ <div id="cc-gi" class="note" aria-live="polite">Touchez une main pour voir à partir d'où la jouer.</div>
+986	À relancer à partir de : <b>⟦⟧</b> (⟦⟧).
+987	Trop faible pour relancer en premier : on se couche, quelle que soit la place.
+988	 Vous l'avez reçue ⟦⟧ fois à cette place.
+989	<b>⟦⟧</b> fait partie du top ⟦⟧ % des mains. ⟦⟧⟦⟧
+990	Joueur
+991	<p class="note">Chargement du classement…</p>
+992	<p class="note">Le classement n'est pas joignable pour le moment.</p>
+993	<p class="note">Le classement n'est pas disponible.</p>
+994	<p class="note">Personne au classement pour l'instant : terminez une partie ou une série d'exercices pour y apparaître.</p>
+995	Joueur
+996	Tête-à-tête
+997	Expresso
+998	Table de 10
+999	premier de parole (UTG)
+1000	milieu de table
+1001	Contrôle du pot : vos ⟦⟧ de chances sont bonnes, mais miser ne ferait payer que des mains meilleures.
+1002	Main trop faible pour miser : seuls les adversaires mieux placés paieraient (⟦⟧ de chances).
+1003	Mise de valeur (⟦⟧ % du pot) : contre les mains qui paient, vous gardez ⟦⟧ de chances.
+1004	, et vous avez ⟦⟧ outs si l'on paie
+1005	Mise de pression (⟦⟧ % du pot) : les adversaires se couchent environ ⟦⟧ du temps⟦⟧.
+1006	Semi-bluff : ⟦⟧ outs, la mise peut gagner tout de suite ou toucher plus tard.
+1007	Bluff : la mise fait coucher assez de mains meilleures (⟦⟧) pour être rentable.
+1008	 et, hors de position, on ne profite pas de toutes ses chances
+1009	Pas assez de chances : ⟦⟧ contre ses mains probables. La cote du pot demande ⟦⟧, mais face à une mise ses mains sont souvent plus fortes qu'estimé⟦⟧ : il faut en réalité environ ⟦⟧.
+1010	Pas assez de chances : ⟦⟧ contre ses mains probables, il en faut ⟦⟧.
+1011	 (avec un ⟦⟧)
+1012	On paie : ⟦⟧ de chances contre ses mains probables, il en faut environ ⟦⟧⟦⟧.
+1013	Décision limite : ⟦⟧ de chances pour environ ⟦⟧ requis⟦⟧. Payer et se coucher se valent presque.
+1014	On paie : ⟦⟧ de chances, et la cote du pot n'en demande que ⟦⟧⟦⟧. Attention, c'est serré : face à une mise, ses mains sont souvent plus fortes qu'estimé (il faudrait plutôt ⟦⟧).
+1015	On paie pour les gains possibles aux tours suivants⟦⟧ : ⟦⟧ de chances maintenant, la cote du pot en demande ⟦⟧.
+1016	Relance de valeur : même contre les mains qui continuent, vous gardez ⟦⟧ de chances.
+1017	Relance de pression : l'adversaire devrait se coucher environ ⟦⟧ du temps.
+1018	 (ICM : ⟦⟧ en jetons, mais perdre coûte plus cher que gagner ne rapporte)
+1019	Main monstre : tapis.
+1020	Équité ⟦⟧ contre les mains probables, il en faut ⟦⟧⟦⟧ pour payer.
+1021	Équité ⟦⟧ : insuffisant, il faut ⟦⟧⟦⟧.
+1022	Tout le monde a complété : on relance avec une bonne main.
+1023	On regarde le flop gratuitement.
+1024	Il reste seulement ⟦⟧ BB à payer : avec ⟦⟧ de chances pour ⟦⟧ nécessaires, on paie.
+1025	Même pour ⟦⟧ BB, ⟦⟧ de chances ne suffit pas (il faut ⟦⟧).
+1026	Personne derrière, il ne reste que ⟦⟧ BB à payer : avec ⟦⟧ de chances pour ⟦⟧ nécessaires, on paie.
+1027	⟦⟧ de chances, il en faut ⟦⟧ : on se couche.
+1028	À ⟦⟧ BB avec ⟦⟧ joueur⟦⟧ derrière, on fait tapis avec le top ⟦⟧ % : celle-ci en fait partie.
+1029	À ⟦⟧ BB avec ⟦⟧ joueur⟦⟧ derrière, on ne fait tapis qu'avec le top ⟦⟧ %.
+1030	Ouverture : ⟦⟧on relance le top ⟦⟧ % des mains.
+1031	Piège rare.
+1032	Trop faible pour ouvrir ⟦⟧ : on n'ouvre que le top ⟦⟧ %.
+1033	Tapis par-dessus les joueurs qui ont complété.
+1034	 joueurs ont
+1035	un joueur a
+1036	Relance d'isolement : ⟦⟧ seulement complété, on punit avec une bonne main.
+1037	On complète derrière : main jouable à plusieurs.
+1038	On regarde le flop gratuitement.
+1039	Main trop faible, même pour compléter.
+1040	Resteal : à ⟦⟧ BB, on fait tapis par-dessus la relance avec le top ⟦⟧ %.
+1041	Bonne cote : ⟦⟧ d'équité pour ⟦⟧ requis.
+1042	Trop faible pour payer ou faire tapis à ce tapis.
+1043	Main premium contre une ouverture à ⟦⟧ % : sur-relance (3-bet) pour la valeur.
+1044	3-bet bluff avec une main qui a du potentiel (as assorti ou connecteurs).
+1045	On paie avec une main jouable.
+1046	Sinon on se couche.
+1047	 de la grosse blinde
+1048	On paie : main dans le top ⟦⟧ % qu'on défend⟦⟧ face à une relance à ⟦⟧ BB.
+1049	Hors du top ⟦⟧ % qu'on peut défendre face à cette relance.
+1050	Main premium contre une ouverture à ⟦⟧ % : sur-relance (3-bet) pour la valeur.
+1051	3-bet bluff occasionnel en fin de parole.
+1052	On paie : main dans le top ⟦⟧ % qu'on défend face à cette relance.
+1053	 de la grosse blinde
+1054	On paie : main dans le top ⟦⟧ % qu'on défend⟦⟧ face à une relance à ⟦⟧ BB.
+1055	 (déjà payée par 
+1056	Hors du top ⟦⟧ % qu'on peut défendre face à cette relance⟦⟧.
+1057	Contre une 3-bet, on relance (4-bet) avec les meilleures mains.
+1058	4-bet bluff avec un as assorti : il bloque les meilleures mains adverses.
+1059	Sinon on se couche.
+1060	On paie la 3-bet avec une main jouable.
+1061	Main pas assez forte contre une sur-relance.
+1062	Contre une 3-bet, on relance avec les meilleures mains.
+1063	On paie la 3-bet avec une bonne main.
+1064	Main pas assez forte contre une sur-relance.
+1065	Main très forte (⟦⟧ à ⟦⟧ joueurs) : on mise gros pour la valeur.
+1066	Piège : on laisse miser.
+1067	Main forte (⟦⟧, la part équitable est ⟦⟧) : mise de valeur.
+1068	Contrôle du pot.
+1069	Petite mise de protection.
+1070	Main moyenne : on contrôle le pot.

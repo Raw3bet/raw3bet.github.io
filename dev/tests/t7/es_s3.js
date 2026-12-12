@@ -1,0 +1,2 @@
+(function(){const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;const bar=document.getElementById('sabar');if(st||!bar)return;bar.hidden=false;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ document.getElementById('sainst').onclick=async()=>{const I=window.saInstall;if(I){I.prompt();try{const r=await I.userChoice;if(r.outcome==='accepted')bar.hidden=true;}catch(e){}window.saInstall=null;}else{document.getElementById(ios?'saios':'saand').hidden=false;}};})();

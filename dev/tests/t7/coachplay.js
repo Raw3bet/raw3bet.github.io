@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:412,height:846},locale:'fr-FR'});
+await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('sa-seen','29990101000000');localStorage.setItem('hu-me',JSON.stringify({nick:'Test',nickSet:1,av:'a2',goldSeen:true}));});
+const p=await c.newPage();const errs=[];p.on('pageerror',x=>errs.push(x.message));await p.goto('http://localhost:8766/index.html');await p.waitForTimeout(2000);
+await p.evaluate(()=>{window.__mfast=1;__m.mStart('m6');});let dec=0;
+for(let k=0;k<400;k++){await p.waitForTimeout(60);const r=await p.evaluate(()=>{const MT=__m.MT;if(!MT||MT.over)return'over';if(!(MT.s&&MT.s.phase==='bet'&&MT.s.toAct===0))return'wait';const pol=__m.policyM(Object.assign(__m.mView(0),{coach:true}));const L=__m.mLegalFor(0);const o=pol&&pol.opts?pol.opts[0]:null;if(o&&o.a==='r'&&L.canRaise)mHuman('r',o.to);else if(L.toCall>0)mHuman(Math.random()<0.5?'c':'f');else mHuman('k');return'act';}).catch(e=>'E '+e.message);if(r==='act')dec++;if(r==='over')break;if(r.startsWith('E')){console.log(r);break;}}
+console.log('decisions',dec,'merr',await p.evaluate(()=>window.__merr||0),await p.evaluate(()=>window.__merrMsg||''),'errs',errs.slice(0,3));await b.close();})();

@@ -1,0 +1,355 @@
+1071	Te llevas la carta gratis.
+1072	, pero con 
+1073	 jugadores se apuesta con menos frecuencia
+1074	Apuesta de continuación: fuiste el que subió antes del flop⟦⟧.
+1075	Sin apuesta de continuación en esta mesa.
+1076	Farol ocasional en heads-up.
+1077	Mano débil: pasas.
+1078	Mano débil con ⟦⟧ jugadores: pasas.
+1079	Mano muy fuerte (⟦⟧): subes por valor.
+1080	Igualas para mantener sus faroles.
+1081	Igualas: ⟦⟧ de equity⟦⟧ para ⟦⟧ necesario.
+1082	No tienes suficiente equity: ⟦⟧ para ⟦⟧ necesario.
+1083	Jugador
+1084	⟦⟧ recarga su stack a 100 BB (+⟦⟧).
+1085	Mano anulada: ningún jugador ha mostrado sus cartas. Se devuelven las apuestas.
+1086	Tú
+1087	Tú
+1088	 (todos se retiran)
+1089	 · eliminado(s): 
+1090	<span>Ciegas <b>⟦⟧/⟦⟧</b></span><span>Mano <b>⟦⟧</b> · cash</span><span>Resultado <b>⟦⟧</b></span>
+1091	<span>Ciegas <b>⟦⟧/⟦⟧</b>⟦⟧</span><span>Mano <b>⟦⟧</b>⟦⟧</span><span>Subida en ⟦⟧</span><span class="lx">Jugadores <b>⟦⟧/⟦⟧</b></span><span class="lx">Premiados: ⟦⟧</span>
+1092	<span class="lx">Coach: <b>⟦⟧ %</b> de buenas decisiones</span>
+1093	 <button type="button" class="chip lgb" id="lgp">👥 Jugadores</button>
+1094	 <button type="button" class="chip lgb" id="lge">Terminar la partida</button>
+1095	<span class="lbs"><button type="button" class="chip lgb" id="lgb">💰 Las cuentas</button>⟦⟧⟦⟧</span>
+1096	<i class="sitout">ausente</i>
+1097	<div class="dealer" title="Botón">D</div>
+1098	=
+1099	=
+1100	Bote repartido
+1101	Ganas 
+1102	All-in e igualado: se destapan las cartas…
+1103	 · te toca jugar
+1104	Jugada enviada…
+1105	Estás eliminado · 
+1106	Estás mirando · 
+1107	 está pensando…
+1108	Te has retirado · 
+1109	 está pensando…
+1110	 está pensando…
+1111	Te toca elegir…
+1112	Esperando recompras / add-on…
+1113	Partida terminada
+1114	🔒 Reparto seguro de las cartas…
+1115	🔒 Showdown: los jugadores muestran sus cartas…
+1116	🔒 Se destapan las cartas…
+1117	Fin de la partida
+1118	Partida terminada
+1119	<button class="big b-gold" id="m-again" style="max-width:240px">Nueva partida</button>
+1120	<div class="ovl"><h2>⟦⟧</h2><p class="note"></p>⟦⟧⟦⟧<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px"><button class="big b-gold" id="m-rep" style="max-width:240px">📋 Mi resumen</button>⟦⟧<button class="big b-dark" id="m-menu" style="max-width:200px">Menú</button></div></div>
+1121	Partida detenida tras ⟦⟧ manos.
+1122	 gana el torneo
+1123	Torneo terminado
+1124	¡En los premios!
+1125	Eliminado
+1126	<h2>⟦⟧</h2><p></p><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="big b-gold" id="m-again" style="max-width:240px">Volver a jugar</button><button class="big b-dark" id="m-menu" style="max-width:200px">Menú</button></div>
+1127	Ganas la partida (⟦⟧) en ⟦⟧ manos, con el ⟦⟧ % del premio.
+1128	 % del premio
+1129	Terminas en el puesto ⟦⟧ de ⟦⟧⟦⟧, tras ⟦⟧ manos.
+1130	Nueva partida
+1131	Pasar
+1132	Igualar 
+1133	Pasar
+1134	Subir
+1135	Tú
+1136	🏆 Ganas
+1137	🤝 Bote repartido
+1138	Misma mano de 5 cartas: el bote se reparte.
+1139	=
+1140	<span class="rs-b">GANA</span>
+1141	Bote secundario 
+1142	Bote principal
+1143	<div class="hand⟦⟧"><div class="mini">⟦⟧</div><div><div class="who">⟦⟧: sus 5 mejores cartas</div><div class="ex">⟦⟧ = ⟦⟧</div></div></div>
+1144	<p class="note">Siempre se juega la mejor combinación de 5 cartas entre tus 2 cartas y las 5 de la mesa. Orden de las manos, de la más débil a la más fuerte:</p><div class="ladder">⟦⟧</div>
+1145	Todos se han retirado: el bote es tuyo.
+1146	 gana el bote: 
+1147	te has retirado.
+1148	todos se han retirado.
+1149	Mano inicial
+1150	<div class="rs-ps"><div class="rs-p"><span class="rs-n">⟦⟧ tenía</span><span class="rs-c">⟦⟧</span><span class="rs-h">⟦⟧</span><span class="rs-b ghost">mostrada</span></div></div>
+1151	=
+1152	<div class="rs-p vsh"><span class="rs-n">⟦⟧</span><span class="rs-c">⟦⟧</span><span class="rs-h">muestra sus cartas 👀</span></div>
+1153	<p class="note vshok">✓ Tus cartas se han mostrado a la mesa.</p>
+1154	<button type="button" class="chip vshb" id="m-show">👁 Mostrar mis cartas</button>
+1155	<p class="rs-why sm">Eliminado(s): ⟦⟧</p>
+1156	<p class="rs-tip">Toca una etiqueta para ver la explicación del coach.</p>
+1157	<details class="rs-more"><summary>Entender la mano</summary>⟦⟧</details>
+1158	✓ Tu stack se recargará a 100 BB en la próxima mano.
+1159	Tu stack está en ⟦⟧ BB. <button class="chip" data-top="1">Recargar a 100 BB (+⟦⟧ fichas)</button>
+1160	<p class="note nxt" style="flex:1;margin:auto 0">Siguiente mano en <b id="cd">⟦⟧</b> s…</p>
+1161	Ver la clasificación
+1162	Siguiente mano
+1163	Enviando…
+1164	✓ Tu stack se recargará a 100 BB en la próxima mano.
+1165	⟦⟧/⟦⟧ buenas decisiones
+1166	Analiza cada una de tus decisiones
+1167	<h3>Coach <button type="button" class="goldb" data-gold="1">📌 Reglas de oro</button><small>⟦⟧</small></h3>
+1168	Mano inicial: top 
+1169	 para la siguiente carta (se paga carta a carta: ×2)
+1170	 llegando hasta el river (×4)
+1171	<dl class="kv"><dt>Tu mano</dt><dd>⟦⟧</dd>⟦⟧⟦⟧</dl>
+1172	<dt>Frente a una apuesta</dt><dd>más bien necesitas <b>⟦⟧</b>: sus apuestas suelen ser más fuertes que la media⟦⟧</dd>
+1173	<dt>Con el ICM</dt><dd>necesitas <b>⟦⟧</b>: en un torneo, perder tu stack cuesta más de lo que aporta doblarlo</dd>
+1174	<dl class="kv" style="margin-top:6px"><dt>Cuotas del bote</dt><dd>pagar ⟦⟧ por un bote de ⟦⟧ → necesitas <span style="white-space:nowrap">⟦⟧</span></dd>⟦⟧⟦⟧</dl>
+1175	del rival
+1176	 <span class="note">(parte equitativa entre ⟦⟧: ⟦⟧)</span>
+1177	<div class="note" style="margin-top:8px">Tus probabilidades contra las manos probables ⟦⟧: <b style="color:var(--ink)">⟦⟧</b>⟦⟧</div><div class="meter"><i style="width:⟦⟧%"></i>⟦⟧</div>
+1178	, ajustada por el ICM
+1179	<div class="note">Stack corto: con ⟦⟧ BB, se va all-in con aproximadamente el top ⟦⟧ % de las manos (aproximación de Nash⟦⟧).</div>
+1180	<div class="note">Apertura recomendada en esta posición: top ⟦⟧ % de las manos.</div>
+1181	<div class="vd ok" data-vox>⟦⟧<b>Un experto jugaría: ⟦⟧</b>⟦⟧⟦⟧</div>
+1182	<button class="hint" id="hint">¿Qué haría un experto?</button>
+1183	<button type="button" class="lxw" data-lx="Necesitas X %">necesitas</button> <b>⟦⟧</b>
+1184	✓ Buena decisión
+1185	≈ Defendible
+1186	✗ Mejorable
+1187	 <small style="opacity:.7;font-weight:400">(tu última decisión, 
+1188	Experto: 
+1189	Consejo
+1190	⟦⟧ vuelve a su sitio.
+1191	Las mesas entre amigos funcionan en claude.ai, con la sesión iniciada.
+1192	⚠️ El anfitrión de la mesa se ha desconectado. Si no vuelve en unos veinte segundos, otro jugador se hará cargo de la mesa automáticamente. Tus fichas se conservan.
+1193	Mano anulada: el anfitrión ha recargado la página durante un reparto seguro. Se devuelven las apuestas.
+1194	 La mano en curso se anula y se devuelven las apuestas.
+1195	El anfitrión ha dejado la mesa: ⟦⟧ se hace cargo.⟦⟧
+1196	Te haces cargo de la mesa: el anfitrión se ha ido.
+1197	Reserva de tiempo
+1198	Tiempo para jugar
+1199	Jugador
+1200	Jugador
+1201	Jugador
+1202	Jugador
+1203	<div class="cpp bot"><span class="cav">🤖</span><b>Bot</b></div>
+1204	🌍 Mesa abierta: aparece en «Mesas abiertas» para todos los jugadores de la app, que pueden sentarse.
+1205	🔒 Mesa privada: solo pueden entrar quienes tengan el enlace o el código.
+1206	<div class="f">Fichas iniciales<div class="chips" id="cstk"></div></div>
+1207	 (y del add-on)
+1208	<div class="f money"><span>🔁 Precio de una recompra⟦⟧</span><div class="chips" id="crbp"></div><label class="mny">Otra cantidad <input type="text" id="crbpi" inputmode="decimal" placeholder="p. ej. 5" value="⟦⟧"> €</label></div>
+1209	Una entrada = <b>⟦⟧</b> = ⟦⟧ fichas. Cada recompra cuesta también ⟦⟧.
+1210	Entrada <b>⟦⟧</b> = ⟦⟧ fichas⟦⟧. Al final, la app calcula exactamente quién debe cuánto a quién.
+1211	<p class="note">Cash game: ciegas ⟦⟧/⟦⟧, entrada de ⟦⟧ fichas. Un jugador que se queda sin fichas recompra automáticamente; cada recompra se contabiliza.</p>
+1212	<div class="f">Recompras posibles durante<div class="chips" id="crbl"></div></div><div class="f">Add-on al final de las recompras<div class="chips" id="cao"></div></div>
+1213	<div class="f">Recompras (cuando te quedas sin fichas)<div class="chips" id="crb"></div></div>⟦⟧<p class="note">Torneo: stack inicial de ⟦⟧ fichas, ciegas que suben cada ⟦⟧ manos (sección Ajustes). Puestos premiados: ⟦⟧.</p>
+1214	Puedes empezar ya: los jugadores que lleguen se sentarán en la siguiente mano.
+1215	Empieza en cuanto lleguen tus amigos, o añade bots para jugar mientras esperas.
+1216	Esperando al menos a un amigo, o añade un bot.
+1217	Esperando a un 2.º jugador…
+1218	Empezar la partida (
+1219	<div class="linkbox"><input type="text" id="clink" readonly aria-label="Enlace de invitación" value="⟦⟧"><button class="chip" id="ccopy">Copiar</button></div>⏎  <p class="note">Envía este enlace a tus amigos (hasta 9 invitados, mesa de 10 como máximo). O simplemente dales el código: <b class="bigcode">⟦⟧</b></p>⏎  <div class="cpl">⟦⟧⟦⟧</div>⏎  <div class="f">¿Quién puede entrar?<div class="chips" id="copen"></div><small class="note">⟦⟧</small></div>⏎  <div class="f">Bots para completar la mesa<div class="chips" id="cbots"></div></div>⏎  <div class="f">Tipo de partida<div class="chips" id="cmode"></div></div>⏎  <div class="f">Tiempo para jugar<div class="chips" id="ctm"></div></div>⏎  <div class="f money"><span>💶 Precio de entrada por jugador</span><div class="chips" id="cprice"></div><label class="mny">Otra cantidad <input type="text" id="cpricei" inputmode="decimal" placeholder="p. ej. 7,50" value="⟦⟧"> €</label></div>⏎  ⟦⟧⏎  ⟦⟧⏎  <div class="mnysum">⟦⟧</div>⏎  ⟦⟧⏎  <p class="note">Tú repartes las cartas: tu dispositivo baraja y cifra las cartas de cada jugador, y solo cada uno ve las suyas en pantalla. Al final, el resumen muestra quién está en positivo y quién en negativo.</p>⏎  <p class="note"><b>Importante:</b> mantén esta página abierta y la pantalla encendida. Si cambias a otra app (para enviar el enlace), vuelve luego aquí: tus amigos solo pueden entrar cuando estás en la página.</p>⏎  ⟦⟧<button class="big b-gold" id="cstart" ⟦⟧>⟦⟧</button>
+1220	¿Quitar a 
+1221	¿Quitar a 
+1222	¿Quitar a 
+1223	 de la mesa?
+1224	🔒 Privada
+1225	Torneo
+1226	Cash game
+1227	Mismo precio
+1228	No
+1229	Ilimitadas
+1230	Sí
+1231	No
+1232	¡Copiado!
+1233	<button type="button" class="big b-gold" id="cseat" style="margin-bottom:10px">🪑 Ver mi mesa</button>
+1234	<b>Acceso de solo lectura.</b> Tu cuenta puede ver esta página, pero no jugar online. El creador debe invitarte por e-mail con el permiso «Editor» (menú Compartir); después, vuelve a abrir el enlace.
+1235	<b>No se puede conectar a la mesa.</b> Comprueba que has iniciado sesión en Claude y vuelve a abrir el enlace.
+1236	✅ Conectado a la mesa. Esperando a que el creador empiece la partida…
+1237	<b>El creador de la mesa no está en la página.</b> Debe mantener abierta la página del póker, con la pantalla encendida, en la pantalla «Envía el enlace a tus amigos». En cuanto vuelva, te conectarás automáticamente.
+1238	Conectando con la mesa…
+1239	<p class="note">⟦⟧</p><div class="cpl">⟦⟧</div><p class="note">El creador de la mesa reparte las cartas desde su dispositivo; tus cartas te llegan cifradas.</p>
+1240	Bot
+1241	Anfitrión
+1242	⟦⟧ jugadores en la mesa · listo para empezar
+1243	Esperando jugadores…
+1244	Conectando con la mesa…
+1245	el creador
+1246	Esperando a que ⟦⟧ empiece la partida
+1247	Tu mesa
+1248	Mesa
+1249	<span class="mtd ⟦⟧"></span><span class="mtx"><b>⟦⟧ ⟦⟧</b><small>⟦⟧</small></span><button type="button" class="chip rsm" id="mt-go">Ver la mesa</button>
+1250	Tu mesa
+1251	<small>anfitrión</small>
+1252	🌍 Mesa abierta a todos
+1253	🔒 Mesa privada
+1254	Tu mesa
+1255	Mesa de 
+1256	Empieza cuando quieras: quienes lleguen después se sentarán en la siguiente mano (cash game).
+1257	Invita a tus amigos o añade un bot para jugar mientras esperas.
+1258	Tus cartas llegarán cifradas: solo tú las verás.
+1259	▶ Empezar la partida (
+1260	Esperando a un 2.º jugador…
+1261	<button type="button" class="chip" id="ct-botm">🤖 − Bot</button>
+1262	<button type="button" class="big b-gold" id="ct-go" ⟦⟧>⟦⟧</button>⏎  <div class="ctr"><button type="button" class="chip" id="ct-inv">📤 Invitar</button><button type="button" class="chip" id="ct-bot" ⟦⟧>🤖 + Bot</button>⟦⟧<button type="button" class="chip" id="ct-set">⚙ Ajustes</button></div>
+1263	<div class="ctr"><button type="button" class="chip" id="ct-inv">📤 Invitar a un amigo</button></div>
+1264	Cerrar la mesa
+1265	Salir de la mesa
+1266	Mantén la app abierta: es tu teléfono el que reparte las cartas. Puedes moverte por la app; el banner «Tu mesa» te trae de vuelta aquí.
+1267	Puedes moverte por la app: el banner de abajo te trae de vuelta a la mesa.
+1268	¡Ven a jugar al póker conmigo en 3Bet-poker! 🃏 Mi mesa te espera (código ⟦⟧):
+1269	¿Cerrar tu mesa? Los jugadores sentados serán expulsados.
+1270	¿Salir de esta mesa?
+1271	Entre amigos
+1272	<p class="note">Ya hay una partida en curso en esta mesa: podrás jugar en la próxima partida que empiece su creador.</p>
+1273	Jugador
+1274	Jugador
+1275	⟦⟧ recompra (+⟦⟧).
+1276	⟦⟧ no recompra: eliminado (puesto ⟦⟧).
+1277	⟦⟧ toma el add-on (+⟦⟧).
+1278	¡Sin fichas!
+1279	 Recompras usadas: ⟦⟧/⟦⟧.
+1280	¿Quieres recomprar? Vuelves con <b>⟦⟧</b> fichas por una entrada de <b>⟦⟧</b> (dinero ficticio).⟦⟧
+1281	Fin del periodo de recompras. ¿Añadir <b>⟦⟧</b> fichas a tu stack por <b>⟦⟧</b> (dinero ficticio)?
+1282	Recomprar
+1283	Tomar el add-on
+1284	No, me retiro
+1285	No, gracias
+1286	<div class="of-card"><h3>⟦⟧</h3><p>⟦⟧</p><div class="of-b"><button class="big b-gold" id="of-y">⟦⟧</button><button class="big b-dark" id="of-n">⟦⟧</button></div><small>Respuesta automática «no» en ⟦⟧ s</small></div>
+1287	Entradas
+1288	Entradas
+1289	Fichas
+1290	<div class="lg"><p class="note">Dinero ficticio · entrada ⟦⟧⟦⟧⟦⟧</p>⏎ <table><thead><tr><th>Jugador</th><th>⟦⟧</th><th>Pagado</th><th>⟦⟧</th><th>Resultado</th></tr></thead><tbody>⟦⟧</tbody></table>
+1291	Quién debe cuánto a quién
+1292	Si paráramos ahora
+1293	<li><b>⟦⟧</b> da <b>⟦⟧</b> a <b>⟦⟧</b></li>
+1294	<h4>⟦⟧</h4><ul class="lg-st">⟦⟧</ul><p class="note">Es solo por diversión: es dinero ficticio.</p>
+1295	<p class="note">Las ganancias se conocerán al final del torneo.</p>
+1296	Las cuentas
+1297	<div class="rp-card"><div class="rpl-h"><div><small>Partida entre amigos</small><h2>Las cuentas</h2></div><button class="x" id="lg-x" aria-label="Cerrar">✕</button></div>⟦⟧⟦⟧</div>
+1298	¿Terminar la partida para todos y mostrar las cuentas?
+1299	⟦⟧ ha dejado la mesa.
+1300	Jugador
+1301	⟦⟧ (bot) deja su sitio.
+1302	⟦⟧ se sienta a la mesa.
+1303	¿Quitar a ⟦⟧ de la mesa?
+1304	 Sus fichas se cuentan en el resumen.
+1305	Jugadores de la mesa
+1306	<p class="note">Todavía no hay ningún invitado en la mesa.</p>
+1307	Mesa abierta: es visible en «Mesas abiertas». 
+1308	Los recién llegados (enlace o código) reciben sus cartas en la siguiente mano.
+1309	Esta partida ya no acepta nuevos jugadores.
+1310	<div class="rp-card"><div class="rpl-h"><div><small>Partida entre amigos</small><h2>Jugadores de la mesa</h2></div><button class="x" id="plx" aria-label="Cerrar">✕</button></div>⟦⟧<div class="pll"></div>⏎ <p class="note">⟦⟧</p>⏎ </div>
+1311	<p class="note"><b>Tu sitio se ha retomado desde otra pestaña u otro dispositivo.</b> Para jugar aquí, cierra la otra ventana y vuelve a abrir esta mesa con su código.</p>
+1312	<p class="note"><b>El creador de la mesa te ha quitado de la partida.</b></p>
+1313	✅ <b>Estás en la mesa.</b> El creador te sentará en la próxima mano: tus cartas llegarán en unos segundos.
+1314	Hay una partida en curso en esta mesa y ya no acepta nuevos jugadores (torneo empezado). Podrás jugar en la próxima partida.
+1315	Jugador
+1316	Tu mesa
+1317	Tu sitio
+1318	Partida en curso
+1319	🌍 Abierta: visible para todos los jugadores
+1320	🔒 Privada: solo la ves tú
+1321	Esperando el inicio
+1322	<p class="note">Conectando con la lista de mesas…</p>
+1323	=
+1324	No hay ninguna otra mesa abierta en este momento.
+1325	No hay ninguna mesa abierta en este momento.
+1326	=
+1327	<p class="note">No hay ninguna mesa abierta en este momento. Crea la tuya en «Crear una partida» eligiendo <b>Abierta</b>: todos los jugadores de la app podrán sentarse.</p>
+1328	Mesa de 
+1329	Jugador
+1330	Cash game
+1331	Torneo
+1332	Unirse
+1333	cartas duplicadas
+1334	⚠️ Atención: la mesa que muestra el creador no coincide con las claves de cifrado de los jugadores. El reparto parece amañado.
+1335	 no responde
+1336	Mano anulada⟦⟧ (reparto seguro). Se devuelven las apuestas.
+1337	antes del flop
+1338	💔 <b>¡Bad beat!</b> Tenías un <b>⟦⟧</b> de probabilidades de ganar. Tomaste la decisión correcta: a largo plazo, esta mano la ganas casi siempre.
+1339	💔 <b>Mala suerte…</b> Con un <b>⟦⟧</b> de probabilidades, ibas muy por delante. En el póker, una decisión no se juzga por una sola mano: esta era la correcta.
+1340	💔 <b>Bad beat.</b> Incluso los mejores jugadores del mundo pierden con la mejor mano. Tenías un <b>⟦⟧</b>: juega esta mano 100 veces y ganarás de sobra.
+1341	💔 <b>¡Ay!</b> Un <b>⟦⟧</b> de probabilidades y salió la carta que no debía. Respira: meter tus fichas con la mejor mano es exactamente lo que te hace ganar a largo plazo.
+1342	Perder con una pareja de ases le pasa a todo el mundo: gana unas 8 de cada 10 veces contra otra mano, así que… pierde 2 de cada 10.
+1343	Los ases siguen siendo la mejor mano inicial. Esta noche han perdido; mañana te harán ganar.
+1344	🪙 <b>Moneda al aire perdida.</b> Tenías un <b>⟦⟧</b>: era casi un 50/50, nadie era realmente favorito.
+1345	🪙 <b>Mano ajustada.</b> Con un <b>⟦⟧</b>, el resultado dependía sobre todo de la mesa. No hay nada que lamentar.
+1346	🍀 <b>¡Gracias, mesa!</b> Solo tenías un <b>⟦⟧</b> de probabilidades. Esta vez ha salido bien… no cuentes demasiado con ello 😉
+1347	🍀 <b>¡Golpe de suerte!</b> Solo un <b>⟦⟧</b> al principio. Disfrútalo, pero a largo plazo este tipo de jugadas cuesta fichas.
+1348	🍀 <b>¿La suerte del principiante?</b> Un <b>⟦⟧</b> de probabilidades y, sin embargo… Tu rival sí jugó bien.
+1349	💪 <b>La mejor mano ha aguantado.</b> Tenías un <b>⟦⟧</b>: por eso se apuesta con las buenas manos.
+1350	✅ <b>Bien jugado.</b> Favorito con un <b>⟦⟧</b>, cobras: así es como se gana a largo plazo.
+1351	🧘 Retirarse suele ser la mejor jugada del póker: los buenos jugadores tiran la mayoría de sus manos.
+1352	🧘 La paciencia tiene premio: esperar una buena mano ya es jugar bien.
+1353	🧘 Más vale un buen fold que un mal call.
+1354	🌧️ ¿Una racha de manos perdidas? Le pasa a todo el mundo. Mantén tu juego, la suerte cambia.
+1355	🌧️ Las rachas negativas forman parte del póker. Lo que importa es tomar buenas decisiones; lo demás llega solo.
+1356	☕ Pequeña mala racha: respira y no intentes recuperarlo todo en la próxima mano.
+1357	🎯 ¡Mano perfecta según el coach, enhorabuena!
+1358	🎯 El coach ha validado todas tus decisiones en esta mano. ¡Sigue así!
+1359	😎 Buena apuesta: todos se han retirado. En el póker también se gana sin enseñar las cartas.
+1360	😎 Bote ganado sin showdown: tu apuesta ha hecho el trabajo.
+1361	🎉 ¡Bonito bote!
+1362	🎉 ¡Y otro bote para ti!
+1363	🎉 ¡Bien jugado!
+1364	💔 ⟦⟧ bad beat⟦⟧
+1365	🍀 ⟦⟧ golpe⟦⟧ de suerte
+1366	<div class="lucky">Suerte de la partida: ⟦⟧⟦⟧⟦⟧</div>
+1367	<div class="awr"><span class="awi">🦈</span><span><b>El Gran Ganador</b> · ⟦⟧<small>la mayor ganancia de la noche</small></span></div>
+1368	El bote más grande
+1369	un bote de ⟦⟧ fichas
+1370	El Afortunado
+1371	⟦⟧ mano⟦⟧ ganada⟦⟧ yendo por detrás
+1372	Rey del bad beat
+1373	⟦⟧ mano⟦⟧ perdida⟦⟧ siendo favorito
+1374	El Faroleador
+1375	⟦⟧ bote⟦⟧ ganado⟦⟧ sin nada en la mano
+1376	El Muro
+1377	juega el ⟦⟧ % de las manos y nunca se retira
+1378	La Roca
+1379	solo juega el ⟦⟧ % de las manos: la paciencia personificada
+1380	<div class="aw"><h3>🏆 Los trofeos de la noche⟦⟧</h3>⟦⟧</div>
+1381	<div class="aw"><h3>🎬 La mano de la noche</h3><p class="note">Mano ⟦⟧ · bote de ⟦⟧ fichas · ⟦⟧</p><button class="big b-dark rv" data-rid="⟦⟧">Volver a ver esta mano</button></div>
+1382	Tú
+1383	Jugador
+1384	Juega menos manos, pero juégalas con fuerza: es el secreto n.º 1 de los ganadores.
+1385	Cuanto más cerca estás del botón (último en hablar), más manos puedes jugar.
+1386	Una pareja de ases gana alrededor del 85 % de las veces contra una mano aleatoria… y aun así a veces pierde. Es normal.
+1387	Las cuotas del bote: si pagas 10 para ganar 30, necesitas al menos un 25 % de probabilidades de ganar.
+1388	Cuenta tus outs: con un proyecto de color en el flop, ligas aproximadamente 1 de cada 3 veces antes del river.
+1389	La regla del 4 y el 2: en el flop, outs × 4 = tus probabilidades en %; en el turn, outs × 2.
+1390	Un buen farol cuenta una historia creíble: apuesta como si de verdad tuvieras la mano.
+1391	No le tires faroles a un jugador que lo paga todo: contra él, apuesta fuerte con tus buenas manos.
+1392	Retirarse no es perder: es ahorrar fichas para un momento mejor.
+1393	En un torneo, cuando te quedan menos de 10 ciegas grandes, es all-in o retirarse.
+1394	El tilt (jugar enfadado) cuesta más que cualquier bad beat. ¡Tómate un descanso!
+1395	Las cartas suited (del mismo palo) solo valen alrededor de un 2 o 3 % más que las demás.
+1396	¿Pareja pequeña en mano? Se convierte en trío en el flop aproximadamente 1 de cada 8 veces.
+1397	Observa a tus rivales: el que siempre apuesta fuerte suele ir de farol.
+1398	En el póker, una decisión se juzga a largo plazo, nunca por una sola mano.
+1399	Apostar por valor: cuando tienes la mejor mano, haz que te paguen las manos más débiles.
+1400	AK es una mano muy buena… que todavía no ha ligado nada mientras no caiga el flop.
+1401	El botón «D» rota en cada mano: la posición cambia, y tu estrategia también.
+1402	Una subida antes del flop muestra fuerza: sin una buena mano, a menudo es mejor retirarse.
+1403	Doyle Brunson ganó dos veces el campeonato del mundo con 10-2… pero no lo intentes en casa 😉
+1404	La palabra «flop» viene del ruido que hacen las tres cartas al caer juntas sobre el tapete.
+1405	Mesa con tres cartas del mismo palo: cuidado con los colores de los rivales.
+1406	Un trío con una pareja en mano (set) está mucho más escondido que un trío con una pareja en la mesa.
+1407	Cuando dudes entre igualar y subir… la subida mete más presión.
+1408	En cash game, recompra cuando quieras: no hay ninguna vergüenza en volver a poner fichas.
+1409	Los mejores jugadores también pierden sesiones enteras. Lo que importa es la tendencia a lo largo de los meses.
+1410	Haz los quiz «Cuotas del bote» y «Outs»: 10 minutos al día bastan para mejorar rápido.
+1411	El «check-raise»: dejas que el rival apueste y luego subes. Un arma muy potente con una mano fuerte.
+1412	Mano ganadora = la mejor combinación de 5 cartas entre tus 2 cartas y las 5 de la mesa.
+1413	Escalera: A-2-3-4-5 cuenta, pero Q-K-A-2-3 no (no se puede dar la vuelta).
+1414	<span class="tpi">💡</span><span class="tpx"><b>El consejo del día</b><span></span></span><button type="button" class="tpn" aria-label="Otro consejo">›</button>
+1415	El Vaquero
+1416	La Reina
+1417	El Grinder
+1418	La Rubia
+1419	El Padrino
+1420	La Matemática
+1421	El Tiburón
+1422	La Crupier
+1423	El Joven Lobo
+1424	La Pro
+1425	Bot experto

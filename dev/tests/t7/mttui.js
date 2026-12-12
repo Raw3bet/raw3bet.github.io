@@ -1,0 +1,10 @@
+const {chromium,devices}=require('playwright');
+(async()=>{const b=await chromium.launch();const errs=[];
+const mk=async(n,h)=>{const c=await b.newContext({...devices['Pixel 7'],deviceScaleFactor:1});await c.addInitScript(([n])=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('hu-me',JSON.stringify({nick:n,av:'a3'}));},[n]);const p=await c.newPage();p.on('pageerror',e=>errs.push(n+' PE '+e.message));p.on('dialog',d=>d.accept());await p.goto('http://localhost:8766/index.html'+(h||''));await p.waitForTimeout(1200);return p;};
+const A=await mk('Lea');await A.click('.h-mtt');await A.waitForTimeout(500);await A.fill('#mtn','Vendredi');await A.click('#mtmk');await A.waitForTimeout(2500);
+console.log('sheet on',await A.evaluate(()=>document.getElementById('mts')?.classList.contains('on')));await A.screenshot({path:'lobby.png'});
+const code=await A.evaluate(()=>location.hash);console.log(code);
+const B=await mk('Paul');await B.click('[data-go="ch-amis"]');await B.fill('#joincode',code.slice(3));await B.click('#join');await B.waitForTimeout(4000);
+console.log('B sheet',await B.evaluate(()=>document.getElementById('mts')?.innerText.slice(0,300)));
+console.log('A list',await A.evaluate(()=>document.getElementById('mts')?.innerText.match(/Inscrits[^\n]*\n[^]*?\n\n?/)?.[0]?.slice(0,200)));
+await B.screenshot({path:'blobby.png'});console.log(errs);await b.close();})();

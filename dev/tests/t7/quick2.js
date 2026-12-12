@@ -1,0 +1,15 @@
+const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const e=[];
+const URL=process.argv[2]||'http://localhost:8766/index.html';
+const c=await b.newContext({...devices['Galaxy S9+'],locale:process.env.LOC||'fr-FR'});
+await c.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('sa-seen','29990101000000');if(!localStorage.getItem('hu-me'))localStorage.setItem('hu-me',JSON.stringify({nick:'Léa',nickSet:1,av:'a2',goldSeen:true}));});
+const p=await c.newPage();p.on('pageerror',x=>e.push(x.message));p.on('dialog',d=>d.accept());await p.goto(URL);await p.waitForTimeout(2500);
+const bar=async()=>p.$eval('#hc-res .hq-t',x=>x.innerText.replace(/\s+/g,' ')).catch(()=>'none');
+console.log('défaut :',await bar(),'| pressé',await p.$eval('.hq-lv .on',x=>x.dataset.ql));
+await p.click('.hq-lv [data-ql="pro"]');await p.waitForTimeout(300);console.log('champion :',await bar());
+await p.screenshot({path:'t7/quick2.png',clip:{x:0,y:250,width:412,height:300}});
+await p.reload();await p.waitForTimeout(2500);console.log('après réouverture :',await bar());
+await p.click('.hq-lv [data-ql="mix"]');await p.waitForTimeout(300);console.log('mélange :',await bar());
+await p.click('#hc-res .hq-go');await p.waitForTimeout(5000);
+console.log('seats',await p.evaluate(()=>{try{return __m.MT.seats.map(x=>x.bot?x.sk:'H').join(',');}catch(err){return '-';}}));
+const w=await p.evaluate(()=>{const r=document.querySelector('.hq-lv');return r?[...r.children].map(x=>(false)?'CUT '+x.innerText:'').filter(Boolean):'gone';});console.log('coupé',w);
+console.log('errs',e);await b.close();})();

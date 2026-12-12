@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');const U=process.argv[2]||'http://localhost:8766/';(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,locale:process.argv[3]||'fr-FR'});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});p.on('dialog',d=>d.accept('Testeur'));
+await p.addInitScript(()=>{window.SA_BROKERS=['ws://localhost:8883'];localStorage.setItem('sa-seen','29990101000000');localStorage.setItem('hu-me',JSON.stringify(Object.assign({nick:'Nico',av:'a3',goldSeen:true},JSON.parse(localStorage.getItem('hu-me')||'{}'))));});
+await p.goto(U);await p.waitForTimeout(1500);
+await p.click('#hc-me');await p.waitForTimeout(500);
+await (await p.$('#pf-s-id')).scrollIntoViewIfNeeded();await p.evaluate(()=>document.getElementById('pf-s-id').scrollIntoView());await p.evaluate(()=>scrollBy(0,-70));await p.waitForTimeout(200);await p.screenshot({path:'t7/deco_id.png'});
+await p.evaluate(()=>document.getElementById('decors').scrollIntoView());await p.evaluate(()=>scrollBy(0,-150));await p.waitForTimeout(200);
+const bs=await p.$$('#decors .tsw');await bs[4].click();await p.waitForTimeout(400);
+console.log('decor',await p.evaluate(()=>JSON.parse(localStorage.getItem('hu-me')).decor), (await p.$$eval('#decors .tsw b',a=>a.map(x=>x.textContent))).join(','));
+await p.evaluate(()=>document.getElementById('decors').scrollIntoView());await p.evaluate(()=>scrollBy(0,-150));await p.waitForTimeout(200);
+await p.screenshot({path:'t7/deco_t.png'});console.log('pfup',await p.$$eval('#pf-up',a=>a.length));
+console.log('errs',errs);await b.close();})();

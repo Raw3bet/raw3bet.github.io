@@ -1,0 +1,388 @@
+[
+ {
+  "b": "20261212144457",
+  "d": "13 de diciembre (noche)",
+  "i": [
+   "🔐 Mis amigos: un código de seguridad de 4 emojis (como en WhatsApp) para comprobar que un amigo es realmente quien dice ser.",
+   "👋 Guía de descubrimiento en 4 pasos al abrir la app por primera vez.",
+   "📶 Partidas entre amigos: una luz verde o roja indica quién está conectado, y un mensaje «Esperando a…» cuando un jugador tarda.",
+   "🏆 Torneos: la clasificación en curso aparece junto a cada jugador y cada eliminación se anuncia en la mesa.",
+   "🧾 Cuentas entre amigos: total puesto en la mesa en cash game, lo que paga cada jugador en total (y a quién), lo que recibe cada uno, y cantidades que ya no se cortan en dos líneas.",
+   "🌍 Traducciones: pantallas de progreso, ejercicios y consejos del coach totalmente traducidos; nombres de formatos unificados (Expresso, Cara a cara, Hiper-turbo).",
+   "🐣 Para principiantes: en tu turno la mesa vuelve arriba para mostrar a los rivales; la barra de ayuda dice «Mano débil / media / buena» en vez de «top 83 %»; las Reglas explican el botón y la posición; cada formato de partida está explicado; textos más legibles con «Texto más grande».",
+   "🧑‍🏫 Coach más preciso antes del flop: ahora sigue la clasificación de manos del bot Campeón (T9s abre en cutoff, AK siempre resube, 88 va all-in desde la ciega pequeña hasta 40 BB, las manos suited pequeñas se defienden mejor con varios rivales).",
+   "🏷️ La app se llama ahora RAW3BET en todas partes, con el subtítulo «Póker con amigos» al instalar y compartir.",
+   "🎯 Mapa de estilo de juego renovado: 4 zonas de colores (Tiburón, Agresivo, Roca, Pagador), tu punto dorado «TÚ» y la zona de los ganadores, con un objetivo claro.",
+   "➕ «Añadir un amigo» más sencillo: un gran botón para enviar tu invitación, o tu código con un botón Copiar.",
+   "🔒 Seguridad reforzada: avatares trampa bloqueados, códigos de mesa de 5 cifras, controles de clubes y solicitudes de amistad.",
+   "🛠️ Desafío experto: por fin se ve el resultado; el contador del coach sigue correcto tras «Reanudar mi partida»; una partida perdida en pocas manos casi no da XP."
+  ]
+ },
+ {
+  "b": "20261212120103",
+  "d": "13 de diciembre",
+  "i": [
+   "🆚 Nuevo: «Contra quién ganas» en Mi progreso y el perfil — tus victorias contra bots y contra humanos, y tus resultados por modo (entrenamiento, mesas abiertas, amigos, torneos)",
+   "⭐ Bonus de XP contra jugadores reales (+10 XP por rival humano, hasta +40)",
+   "🤖 En mesas abiertas solo con bots, los XP siguen el nivel de los bots, como en el entrenamiento",
+   "🏆 Los torneos multimesa cuentan bien tu puesto y tus victorias",
+   "🎓 La tarjeta Entrenamiento recuerda que da XP"
+  ]
+ },
+ {
+  "b": "20261212115425",
+  "d": "12 de diciembre (noche)",
+  "i": [
+   "🔒 Seguridad: los mensajes de amigos y clubes van firmados, nadie puede hacerse pasar por un amigo ni alterar un club",
+   "🃏 Las cartas nunca se envían sin cifrar, ni siquiera con problemas de conexión",
+   "🟢 Estado «en línea» de los amigos más preciso",
+   "🎨 Inicio más claro: perfil dorado, Entrenamiento en azul, Mesas abiertas en rojo"
+  ]
+ },
+ {
+  "b": "20261212110918",
+  "d": "15 de diciembre",
+  "i": [
+   "🏠 Nuevo: ¡los clubes! Crea tu grupo de amigos («Los jueves»…) y empieza una noche del club con un toque: se invita a todos los miembros",
+   "🏆 Cada club tiene su clasificación del mes y desde el inicio, y el historial de las últimas noches, actualizado solo al final de cada partida",
+   "🔁 Revancha: al final de una partida entre amigos, cualquiera puede pedir la revancha y el anfitrión la lanza con un toque con los mismos jugadores",
+   "© Aviso de derechos y recordatorio de «dinero ficticio» al final del inicio"
+  ]
+ },
+ {
+  "b": "20261212105027",
+  "d": "14 de diciembre (madrugada)",
+  "i": [
+   "👥 Nuevo: ¡Mis amigos! Cada jugador tiene un código de amigo (ej. AB12-CD34). Envía tu enlace, escribe el código de un amigo o añade a un jugador conocido en una mesa",
+   "🟢 Mira quién está en línea y quién juega en una mesa, y únete con un toque",
+   "📨 En tu mesa entre amigos, el botón «Invitar a mis amigos» les envía una invitación: aparece arriba en su pantalla con un botón «Unirse»"
+  ]
+ },
+ {
+  "b": "20261212103156",
+  "d": "14 de diciembre (noche)",
+  "i": [
+   "🧑‍🏫 Coach corregido: en la ciega grande defiendes más amplio cuando otros ya han pagado; con 20-35 ciegas aconseja el all-in en vez de una resubida que te compromete; ya no completa la ciega pequeña con manos no suited débiles",
+   "🔥 Desafío experto: preguntas avanzadas de verdad (burbuja e ICM, bloqueadores, 4-bet o all-in, defensa mínima)",
+   "🌐 Partidas en línea más fiables: un anfitrión sin red pausa la partida en vez de seguir solo, un jugador que pierde la conexión tiene 12 segundos para volver, y una inscripción reembolsada muestra un mensaje",
+   "👓 Texto más grande: la mesa y la tabla de manos siguen legibles, botones más fáciles de tocar",
+   "🗣️ Inglés y español: muchas correcciones de traducción"
+  ]
+ },
+ {
+  "b": "20261212100637",
+  "d": "14 de diciembre (tarde)",
+  "i": [
+   "🎯 Tu estilo de jugador: cada balance de fin de partida muestra ahora el punto amarillo de esa partida (cerrado, abierto, pasivo, agresivo), también en mano a mano",
+   "📈 Mi progreso: tu perfil de jugador aparece arriba, con todo tu recorrido desde el principio hasta la zona verde del jugador ganador",
+   "🤖 El robot Campeón ahora observa a sus rivales durante la partida y lo aprovecha: le gana al Experto unas 10 ciegas grandes por cada 100 manos"
+  ]
+ },
+ {
+  "b": "20261212094333",
+  "d": "14 de diciembre",
+  "i": [
+   "🎯 Misiones del día más compactas: una sola línea en el inicio, con 3 círculos que se llenan. Tócala para ver el detalle",
+   "🧑‍🏫 Coach: «mano premium» solo se usa para las verdaderas manos premium (QQ+, AK), y la regla del 4 se corrige por encima de 8 outs"
+  ]
+ },
+ {
+  "b": "20261211200618",
+  "d": "13 de diciembre (noche)",
+  "i": [
+   "🎯 Misiones del día: la misión «14/20» cuenta la nota obtenida por ti mismo (sin abusar del Consejo), y solo cuentan las partidas de hoy. Una misión cumplida ahora lo indica claramente antes de recoger los XP",
+   "🔒 Seguridad: un apodo con trampa ya no puede inyectar código, y un jugador sin suficiente dinero ficticio ya no puede unirse a una mesa con bankroll",
+   "⭐ XP más justos: el nivel de los robots se fija al inicio de la partida, la Mezcla da menos a los jugadores avanzados y los quiz dan menos tras 5 series al día",
+   "🛠 Correcciones: menú Opciones en tabletas, línea de cotas del bote cortada, balance de las partidas entre amigos y muchos textos traducidos al inglés y al español"
+  ]
+ },
+ {
+  "b": "20261211165928",
+  "d": "13 de diciembre",
+  "i": [
+   "⭐ Entrenamiento contra la IA: los XP dependen ahora del nivel de los bots (novatos ×0,5, regulares ×1, expertos ×1,5, campeones ×2). Cuanto más progresas, menos dan los novatos: sube de nivel para seguir ganando XP",
+   "🏠 Se quita el botón «Partida rápida» del inicio (las mesas se unen desde Mesas abiertas)"
+  ]
+ },
+ {
+  "b": "20261211165349",
+  "d": "13 de diciembre",
+  "i": [
+   "⚡ Partida rápida: elige el nivel de los bots justo debajo (Novato, Regular, Experto, Campeón o Mezcla). La app recuerda tu elección",
+   "⚡ Partida rápida más compacta: el nivel de los bots se elige dentro de la tarjeta, con un gran botón ▶ para empezar"
+  ]
+ },
+ {
+  "b": "20261211164138",
+  "d": "13 de diciembre",
+  "i": [
+   "⚡ Nuevo botón «Partida rápida» en el inicio: un toque para sentarte en una mesa con bots adaptada a tu nivel y a tu bankroll (deja paso a «Reanudar mi partida» cuando hay una partida en curso)"
+  ]
+ },
+ {
+  "b": "20261211163725",
+  "d": "13 de diciembre",
+  "i": [
+   "▶ Nuevo botón «Reanudar mi partida» en el inicio: si la app se cerró durante una partida contra la IA o en una mesa entre amigos, vuelve con un toque (✕ para descartarla)"
+  ]
+ },
+ {
+  "b": "20261211163532",
+  "d": "13 de diciembre",
+  "i": [
+   "🎯 Misiones del día: toca una misión (o «▶ Ir») para ir directo al entrenamiento, a los quiz o a las mesas"
+  ]
+ },
+ {
+  "b": "20261211162828",
+  "d": "13 de diciembre",
+  "i": [
+   "🤖 Mesas abiertas: nuevos Sit & Go con bots en mano a mano, Expresso, 6 max y 10, para cada nivel de IA (novato, regular, experto, campeón o mezcla). La partida empieza 20 segundos después de inscribirte: otros jugadores pueden unirse, y los bots ocupan los asientos libres",
+   "🏠 Inicio más ligero: se quita el gran botón «Jugar ahora», bastan las secciones Entrenamiento y Mesas abiertas"
+  ]
+ },
+ {
+  "b": "20261211161658",
+  "d": "13 de diciembre",
+  "i": [
+   "🎯 Misiones del día en el inicio: 3 misiones cada día, XP para ganar y un bonus si las completas todas",
+   "🔥 Quiz: un «Desafío experto» se desbloquea tras un 10/10 (preguntas avanzadas, 25 segundos por respuesta, XP doble)",
+   "🗺️ Nueva tabla de manos para jugar según la posición (UTG, MP, CO, botón, ciega pequeña, cara a cara), con las mismas cifras que el coach",
+   "👋 El apodo se elige dentro de la app, en una ventana bonita",
+   "👤 Perfil: «Miembro desde» y el historial de tus últimas manos, para repetirlas con el coach"
+  ]
+ },
+ {
+  "b": "20261211160740",
+  "d": "13 de diciembre",
+  "i": [
+   "🤖 Mesas con bots: el nivel salta a la vista (color, rótulo «BOTS EXPERTOS», barra de fuerza) y se elige con un toque: Principiante, Regular, Experto, Campeón o Mezcla"
+  ]
+ },
+ {
+  "b": "20261211160404",
+  "d": "13 de diciembre",
+  "i": [
+   "🔴 Inicio: la sección «Mesas abiertas» se convierte en un gran escaparate «EN LÍNEA» con una mesa de póker, los tipos de partida y un botón «Jugar en línea»"
+  ]
+ },
+ {
+  "b": "20261211155631",
+  "d": "13 de diciembre",
+  "i": [
+   "📱 Mesas abiertas: filtros compactos y legibles en todos los móviles (Todo, Sit & Go, Cash, Bots y menús Tamaño, Velocidad, Precio, Orden)"
+  ]
+ },
+ {
+  "b": "20261211154837",
+  "d": "13 de diciembre",
+  "i": [
+   "🎨 Color del tapete: verdaderas mesas en miniatura, más grandes y bonitas, para elegir tu tapete de un vistazo",
+   "📷 Foto de perfil: un gran botón «¡Pon tu foto!» en Mi perfil"
+  ]
+ },
+ {
+  "b": "20261211154342",
+  "d": "13 de diciembre",
+  "i": [
+   "👤 Nuevo perfil de jugador: tu tarjeta (nivel, XP), tus estadísticas, tu bankroll, tus insignias y tus últimas partidas, y luego tus ajustes agrupados en «Identidad» y «Mesa y cartas»",
+   "✨ Novedades: si te perdiste varias actualizaciones, ahora las ves todas, con un resumen «Lo más importante» al principio"
+  ]
+ },
+ {
+  "b": "20261211153819",
+  "d": "13 de diciembre",
+  "i": [
+   "🤖 Mesas «Con robots»: elige el nivel de las IA (Mezcla, Principiante, Regular, Experto o Campeón 👑) con los nuevos filtros, en 6 max a NL2, NL5 y NL10",
+   "👤 Perfil más ligero: los ajustes de partida (modo, fichas, ciegas) se eligen donde se lanza la partida. «Tiempo para jugar» pasa a la pantalla Entrenamiento contra la IA"
+  ]
+ },
+ {
+  "b": "20261211152852",
+  "d": "13 de diciembre",
+  "i": [
+   "🤖 Mesas abiertas «Con bots» (cash game 6 max y 10, NL2 a NL10): la partida empieza enseguida contra IA de todos los niveles, sin coach. Cada jugador que llega ocupa el sitio de un bot; si un jugador se va, un bot vuelve a sentarse"
+  ]
+ },
+ {
+  "b": "20261211152131",
+  "d": "13 de diciembre",
+  "i": [
+   "📐 Opciones en la mesa: «Pot odds bajo mis botones» muestra lo que hay que pagar, lo que se puede ganar y el % de probabilidad necesario",
+   "🔢 «Stacks y bote en ciegas grandes (BB)» ahora se aplica también a las apuestas delante de los jugadores, en todas las mesas"
+  ]
+ },
+ {
+  "b": "20261211151248",
+  "d": "13 de diciembre",
+  "i": [
+   "⚡ Torneos contra la IA: elige la velocidad (hiper-turbo 3 manos, turbo 5, normal 10, lento 20) y el stack inicial (hasta 5.000) en la misma página",
+   "⭐ Inicio: tus puntos de experiencia (XP) y tu progreso hacia el siguiente nivel aparecen bajo tu bankroll"
+  ]
+ },
+ {
+  "b": "20261211150839",
+  "d": "13 de diciembre",
+  "i": [
+   "🔌 Partidas en línea más fiables: si un jugador pierde la conexión, la mesa ya no se bloquea (la mano se anula en 5 segundos en vez de 25) y recupera su sitio al volver",
+   "🧑‍🏫 Nota del coach más justa: los all-in y pagos grandes mal jugados pesan mucho más, y cada error grave resta 1 punto",
+   "🎓 Inicio: «Entrenamiento contra la IA» destaca el coach, la nota y tu progreso",
+   "💾 Tu bankroll se incluye en la copia de seguridad (código de recuperación)",
+   "💶 El coach aconseja subir un solo límite cada vez"
+  ]
+ },
+ {
+  "b": "20261211133952",
+  "d": "12 de diciembre (cont.)",
+  "i": [
+   "🏠 Nueva pantalla de inicio: tu bankroll y el idioma arriba, una tarjeta de jugador con «Jugar ahora»",
+   "🗂️ Secciones ordenadas en 3 grupos: Jugar, Aprender y progresar, Comunidad",
+   "🌍 Esta ventana de novedades está en francés, inglés y español: toca FR / EN / ES arriba"
+  ]
+ },
+ {
+  "b": "20261211125708",
+  "d": "12 de diciembre (madrugada)",
+  "i": [
+   "💶 Partidas entre amigos y mesas abiertas: opción «Con el bankroll». La entrada y las recompras salen de tu bankroll y las ganancias vuelven a él al final",
+   "🔁 Cash game con el bankroll: cuando pierdes tu stack, aparece un botón «Recomprar» en la mesa",
+   "🙋 Mesas abiertas: solo jugadores humanos, sin bots. Sit & Go hasta 10 €",
+   "🃏 Lista de mesas más compacta y legible"
+  ]
+ },
+ {
+  "b": "20261211124645",
+  "d": "12 de diciembre (noche)",
+  "i": [
+   "💶 El bankroll pasa a euros ficticios: 200 € al empezar, 50 € gratis al día por debajo de 100 €",
+   "🃏 Mesas abiertas: una sala de verdad con Sit & Go permanentes (cara a cara, 6 max, 10) en súper turbo, turbo o regular, de gratis a 10 €, y mesas de cash game de NL2 a NL20",
+   "🔎 Filtros y orden: por tipo, tamaño de mesa, velocidad y precio",
+   "🤖 Contra los bots: Sit & Go con entrada (de 1 € a 20 €) y premios pagados a tu bankroll"
+  ]
+ },
+ {
+  "b": "20261211112123",
+  "d": "12 de diciembre",
+  "i": [
+   "💰 Bankroll: 20.000 fichas ficticias que te acompañan de una partida a otra, en cash game contra los bots",
+   "🎁 5.000 fichas gratis al día cuando tu bankroll baja de 10.000",
+   "🪜 6 mesas, de Principiante (10/20) a Diamante (500/1.000), y el coach te aconseja la adecuada",
+   "💡 Resumen: una nota «sin ayuda», calculada solo con las decisiones tomadas sin el Consejo"
+  ]
+ },
+ {
+  "b": "20261211104756",
+  "d": "11 de diciembre (noche)",
+  "i": [
+   "👑 Bot Campeón reforzado: ahora gana claramente al Experto (medido en decenas de miles de manos)",
+   "📊 Estadísticas y estilo también en mano a mano, con referencias adaptadas",
+   "👁 Cartas ocultas: tocar el coach difuminado lo muestra, y «Consejo» funciona al primer toque",
+   "🔠 «Texto más grande» ya no desplaza la mesa",
+   "🃏 Quiz: la segunda pareja ya no se llama «kicker»"
+  ]
+ },
+ {
+  "b": "20261211094223",
+  "d": "11 de diciembre",
+  "i": [
+   "🧑‍🏫 Coach más justo: ya no cuenta como error una jugada que él mismo propone, y el resumen ya no se contradice",
+   "🤝 Partidas con amigos: las cuentas finales ya no quedan tapadas, y la partida cuenta en «Mi progreso» para todos",
+   "🤖 Los bots y los puestos pagados elegidos funcionan en las partidas con amigos",
+   "📖 Reglas: cartas bien alineadas y explicación del kicker y del reparto",
+   "📊 Sin nota sobre 20 en una partida demasiado corta; las partidas abandonadas tras 10 manos cuentan",
+   "🌍 Inglés y español: ya no quedan textos en francés"
+  ]
+ },
+ {
+  "b": "20261210210223",
+  "d": "10 de diciembre",
+  "i": [
+   "✕ La ventana de novedades tiene un botón «Cerrar» siempre visible",
+   "📲 Botón «Instalar la app» en el inicio",
+   "🧹 Inicio más ligero: solo se muestran las secciones, sin una página larga que desplazar"
+  ]
+ },
+ {
+  "b": "20261208171936",
+  "d": "8 de diciembre (noche)",
+  "i": [
+   "🪑 Entre amigos: elige tu sitio tocando una silla libre en la mesa",
+   "📐 Estructuras listas (hiper-turbo, turbo, estándar, deep stack, noche con recompras) o la tuya: stack, duración de niveles en minutos o manos, antes, niveles, puestos pagados",
+   "🎚 Cash game: ciegas y entrada a elegir; mesa dibujada para el número de plazas elegido (2 a 10)",
+   "👁 Cartas ocultas: toca tus cartas para verlas 4 segundos",
+   "☕ El Exprés ahora se juega solo en torneo"
+  ]
+ },
+ {
+  "b": "20261208170752",
+  "d": "8 de diciembre (tarde)",
+  "i": [
+   "⚙️ Opciones en la mesa: un gran botón «Cerrar» siempre visible (tocar fuera también cierra)",
+   "🎙 Voz más fiable: se oye bien tu voz; nuevo modo 🌍 Traducción (el teléfono escribe, traduce y lee el mensaje en el idioma de cada uno)",
+   "📶 Partidas en línea más fluidas: la pantalla sigue encendida durante la partida, reconexión más rápida, acciones reenviadas al instante"
+  ]
+ },
+ {
+  "b": "20261208091145",
+  "d": "8 de diciembre",
+  "i": [
+   "📖 Nueva página «Reglas del póquer»: cómo va una mano y el orden de las jugadas",
+   "🔎 Opción «Texto más grande» en tu perfil",
+   "🤖 Torneos: elige el nivel de los bots, premios redondeados justos, estructuras más clásicas",
+   "🏆 Torneos multimesa: de 2 a 60 jugadores, ciegas que suben con el tiempo, mesas equilibradas automáticamente, puestos pagados",
+   "📐 6 estructuras listas (hiper turbo, turbo, estándar, deep stack, recompras, sit & go) o la tuya propia",
+   "🥇 Clasificación de los 100 mejores jugadores, y tu nivel ⭐ visible en la mesa (si quieres)",
+   "💾 Tu progreso se conserva en cada actualización, con un código para recuperarlo en otro teléfono"
+  ]
+ },
+ {
+  "b": "20261207200136",
+  "d": "7 de diciembre",
+  "i": [
+   "🌍 La app habla francés, inglés y español: elige tu idioma en la pantalla de inicio",
+   "📺 Modo TV: la mesa en grande en la tele, cada uno tiene sus cartas en su teléfono",
+   "💬 Subtítulos traducidos: lo que dices al micro aparece en el idioma de cada jugador",
+   "🗣 Voz traducida (opcional) y frases rápidas en el idioma de cada uno"
+  ]
+ },
+ {
+  "b": "20261207193539",
+  "d": "7 de diciembre",
+  "i": [
+   "🎙 Walkie-talkie en las partidas entre amigos: mantén pulsado «Hablar» y toda la mesa te oye",
+   "🔇 Silencia a un jugador que te moleste, o a todos, con un toque",
+   "📋 Tus resúmenes de partida se guardan en tu perfil (Mi progreso)",
+   "Partidas entre amigos: sin consejos del coach durante la partida, el resumen llega al final",
+   "Corrección: la pantalla de espera se cierra para tus amigos cuando empieza la partida"
+  ]
+ },
+ {
+  "b": "20261207190000",
+  "d": "7 de diciembre",
+  "i": [
+   "🔄 Actualizaciones visibles: barra de progreso al abrir la app y lista de novedades",
+   "💶 Partidas entre amigos: precio de entrada y de recompra a tu elección (cualquier importe), cuentas detalladas de «quién debe cuánto a quién»",
+   "🎓 El coach explica cada error al final de la mano con una regla «Para recordar», y las palabras técnicas se explican con un toque",
+   "📌 Las 5 reglas de oro del principiante"
+  ]
+ },
+ {
+  "b": "20261207160000",
+  "d": "7 de diciembre",
+  "i": [
+   "⛶ Pantalla completa en horizontal",
+   "🃏 Final de mano rediseñado: las cartas comunitarias siguen visibles",
+   "🔊 El coach lee sus consejos en voz alta al final de la mano",
+   "👤 Nombres de los jugadores siempre legibles"
+  ]
+ },
+ {
+  "b": "20261207120000",
+  "d": "7 de diciembre",
+  "i": [
+   "🪑 Crea tu mesa y siéntate enseguida, banner «Tu mesa» en toda la app",
+   "👁 Enseñar tus cartas después de una mano",
+   "📤 Botón Compartir con un amigo"
+  ]
+ }
+]

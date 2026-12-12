@@ -1,0 +1,8 @@
+{"d0":["TV mode"],
+"d1":["The table big on the TV, your cards on your phone."],
+"d2":["<div class=\"pg-head\"><div class=\"pg-lvl\"><div class=\"pg-num\">","</div><div><small>Level</small><b>","</b></div></div><div class=\"pg-xp\"><div class=\"xpbar\"><i style=\"width:","%\"></i></div><small>"," / "," XP · "," XP in total</small></div></div>\n <div class=\"pg-stats\"><div><b>","</b><span>games</span></div><div><b>","</b><span>wins</span></div><div><b>","</b><span>average grade (last 5)</span></div><div><b>","</b><span>good decisions</span></div></div>\n ","","\n ","\n <div class=\"pg-bh\"><small>Badges · ","/","</small></div><div class=\"pg-badges\">","</div><p class=\"note pg-bd\" id=\"pg-bd\" aria-live=\"polite\">Tap a badge to see how to earn it.</p><div class=\"pg-bh\"><small>Your playing style</small></div>","<div class=\"pg-bh\"><small>Your game statistics</small></div>","","<div class=\"pg-bh\"><small>Your latest hands</small></div>",""],
+"d3":["Win with friends 🏆"],
+"d4":["Game with friends"],
+"d5":["Game"],
+"d6":["<div class=\"pg-bh\"><small>📋 My game reports</small></div><div class=\"pg-reps\">","</div>"],
+"d7":["<span class=\"lbs\"><button type=\"button\" class=\"chip lgb\" id=\"lgb\">💰 Balances</button><button type=\"button\" class=\"chip lgb\" id=\"lgtv\">📺 TV</button>","","</span>"]}

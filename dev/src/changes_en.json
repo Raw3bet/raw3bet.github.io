@@ -1,0 +1,388 @@
+[
+ {
+  "b": "20261212144457",
+  "d": "December 13 (evening)",
+  "i": [
+   "🔐 My friends: a 4-emoji safety code (like on WhatsApp) to check that a friend really is the right person.",
+   "👋 A 4-step discovery guide the first time you open the app.",
+   "📶 Friends' games: a green or red light shows who is connected, and a “Waiting for…” message when a player is slow.",
+   "🏆 Tournaments: the current ranking appears next to each player, and every elimination is announced on the table.",
+   "🧾 Friends' game results: total put on the table in cash games, what each player pays in total (and to whom), what each one receives, and amounts no longer split over two lines.",
+   "🌍 Translations: progress screens, exercises and coach tips are now fully in English and Spanish; format names made consistent in Spanish.",
+   "🐣 For beginners: on your turn the table scrolls back to show the opponents; the help bar says “Weak / average / good hand” instead of “top 83%”; the Rules explain the button and position; every game format is explained; easier reading with “Bigger text”.",
+   "🧑‍🏫 Better preflop coach: it now follows the Champion bot's hand ranking (T9s opens from the cutoff, AK always 3-bets, 88 shoves from the small blind up to 40 BB, small suited hands defend better multiway).",
+   "🏷️ The app is now called RAW3BET everywhere, with the subtitle “Poker with friends” when installing and sharing.",
+   "🎯 Playing-style map redesigned: 4 colored zones (Shark, Aggressive, Rock, Caller), your gold “YOU” dot and the winners' zone, with a clear goal to get there.",
+   "➕ Simpler “Add a friend”: one big button to send your invite, or your code with a Copy button.",
+   "🔒 Stronger security: booby-trapped avatars blocked, 5-digit table codes, checks on clubs and friend requests.",
+   "🛠️ Expert challenge: the result now shows; the coach counter stays right after “Resume my game”; a game lost in a few hands barely gives XP."
+  ]
+ },
+ {
+  "b": "20261212120103",
+  "d": "December 13",
+  "i": [
+   "🆚 New: “Who you beat” in My progress and the profile — your wins against bots and against humans, and your results by mode (training, open tables, friends, tournaments)",
+   "⭐ XP bonus against real players (+10 XP per human opponent, up to +40)",
+   "🤖 At open tables with only bots, XP follows the bots' level, like in training",
+   "🏆 Multi-table tournaments now count your place and wins correctly",
+   "🎓 The Training card reminds you that it earns XP"
+  ]
+ },
+ {
+  "b": "20261212115425",
+  "d": "December 12 (evening)",
+  "i": [
+   "🔒 Security: friend and club messages are signed, nobody can pretend to be your friend or tamper with a club",
+   "🃏 Cards are never sent unencrypted, even with connection trouble",
+   "🟢 More accurate “online” status for friends",
+   "🎨 Clearer home page: gold profile, blue Training, red Open tables"
+  ]
+ },
+ {
+  "b": "20261212110918",
+  "d": "December 15",
+  "i": [
+   "🏠 New: clubs! Create your group of friends (“Thursday crew”…) and start a club night with one tap: every member is invited",
+   "🏆 Each club has its monthly and all-time leaderboard, and the history of recent nights, updated automatically at the end of each game",
+   "🔁 Rematch: at the end of a friends game, anyone can ask for a rematch, and the host starts it with one tap with the same players",
+   "© Rights notice and “play money” reminder at the bottom of the home page"
+  ]
+ },
+ {
+  "b": "20261212105027",
+  "d": "December 14 (night)",
+  "i": [
+   "👥 New: My friends! Each player has a friend code (e.g. AB12-CD34). Send your link, enter a friend's code, or add a player you met at a table",
+   "🟢 See who is online and who is playing at a table, and join them with one tap",
+   "📨 At your friends table, the “Invite my friends” button sends them an invitation: it appears at the top of their screen with a “Join” button"
+  ]
+ },
+ {
+  "b": "20261212103156",
+  "d": "December 14 (evening)",
+  "i": [
+   "🧑‍🏫 Coach fixed: in the big blind you defend wider when others have already called; at 20-35 big blinds it advises shoving rather than a 3-bet that commits you; it no longer completes the small blind with weak offsuit hands",
+   "🔥 Expert challenge: real advanced questions (bubble and ICM, blockers, 4-bet or shove, minimum defense)",
+   "🌐 More reliable online games: a host without network pauses the game instead of carrying on alone, a player who loses connection gets 12 seconds to come back, and a refunded registration shows a message",
+   "👓 Larger text: the table and the hands grid stay readable, buttons are easier to tap",
+   "🗣️ English and Spanish: many translation fixes"
+  ]
+ },
+ {
+  "b": "20261212100637",
+  "d": "December 14 (afternoon)",
+  "i": [
+   "🎯 Your player style: every end-of-game report now shows the yellow dot for that game (tight, loose, passive, aggressive), heads-up included",
+   "📈 My progress: your player profile is shown at the top, with your whole path from your first games to the winning player's green zone",
+   "🤖 The Champion robot now watches its opponents during the game and exploits them: it beats the Expert by about 10 big blinds per 100 hands"
+  ]
+ },
+ {
+  "b": "20261212094333",
+  "d": "December 14",
+  "i": [
+   "🎯 More compact daily missions: a single line on the home page, with 3 progress dots. Tap it to see the details",
+   "🧑‍🏫 Coach: \"premium hand\" now only means real premium hands (QQ+, AK), and the rule of 4 is corrected above 8 outs"
+  ]
+ },
+ {
+  "b": "20261211200618",
+  "d": "December 13 (evening)",
+  "i": [
+   "🎯 Daily missions: the \"14/20\" mission counts the grade earned on your own (without too many Hints), and only today's games count. A completed mission now says so clearly before you collect the XP",
+   "🔒 Security: a booby-trapped nickname can no longer inject code, and a player without enough play money can no longer join a bankroll table",
+   "⭐ Fairer XP: the robot level is locked at the start of the game, Mixed robots give less to advanced players, and quizzes give less after 5 runs a day",
+   "🛠 Fixes: Options menu on tablets, cut-off pot odds line, friend-game reports, and many texts translated into English and Spanish"
+  ]
+ },
+ {
+  "b": "20261211165928",
+  "d": "December 13",
+  "i": [
+   "⭐ Training vs the AI: XP now depends on the bots' level (beginners ×0.5, regulars ×1, experts ×1.5, champions ×2). The more you progress, the less beginners pay: move up to keep earning XP",
+   "🏠 The “Quick game” button is removed from the home page (join tables from Open tables)"
+  ]
+ },
+ {
+  "b": "20261211165349",
+  "d": "December 13",
+  "i": [
+   "⚡ Quick game: pick the bot level right below it (Beginner, Regular, Expert, Champion or Mixed). The app remembers your choice",
+   "⚡ More compact Quick game: the bot level picker is built into the card, with a big ▶ button to start"
+  ]
+ },
+ {
+  "b": "20261211164138",
+  "d": "December 13",
+  "i": [
+   "⚡ New “Quick game” button on the home page: one tap to sit at a bot table matched to your level and bankroll (it gives way to “Resume my game” when a game is in progress)"
+  ]
+ },
+ {
+  "b": "20261211163725",
+  "d": "December 13",
+  "i": [
+   "▶ New “Resume my game” button on the home page: if the app closed during a game against the AI or at a friends' table, get back in one tap (✕ to discard it)"
+  ]
+ },
+ {
+  "b": "20261211163532",
+  "d": "December 13",
+  "i": [
+   "🎯 Today's missions: tap a mission (or “▶ Go”) to go straight to training, quizzes or tables"
+  ]
+ },
+ {
+  "b": "20261211162828",
+  "d": "December 13",
+  "i": [
+   "🤖 Open tables: new Sit & Go with bots in heads-up, Expresso, 6-max and 10, for every AI level (beginner, regular, expert, champion or mixed). The game starts 20 seconds after you register: other players can join you, and bots take the empty seats",
+   "🏠 Lighter home page: the big “Play now” button is gone, the Training and Open tables tiles are enough"
+  ]
+ },
+ {
+  "b": "20261211161658",
+  "d": "December 13",
+  "i": [
+   "🎯 Daily missions on the home screen: 3 missions every day, XP to earn and a bonus if you finish them all",
+   "🔥 Quizzes: an “Expert challenge” unlocks after a 10/10 (advanced questions, 25 seconds per answer, double XP)",
+   "🗺️ New grid of hands to play by position (UTG, MP, CO, button, small blind, heads-up), with the same numbers as the coach",
+   "👋 You now choose your nickname inside the app, in a nice window",
+   "👤 Profile: “Member since” and the history of your recent hands, to replay with the coach"
+  ]
+ },
+ {
+  "b": "20261211160740",
+  "d": "December 13",
+  "i": [
+   "🤖 Bot tables: the level stands out (color, “EXPERT BOTS” banner, strength bar) and is chosen with one tap: Beginner, Regular, Expert, Champion or Mixed"
+  ]
+ },
+ {
+  "b": "20261211160404",
+  "d": "December 13",
+  "i": [
+   "🔴 Home: the “Open tables” tile becomes a big “ONLINE” showcase with a poker table, the game types and a “Play online” button"
+  ]
+ },
+ {
+  "b": "20261211155631",
+  "d": "December 13",
+  "i": [
+   "📱 Open tables: compact, readable filters on every phone (All, Sit & Go, Cash, Bots, then Size, Speed, Price, Sort menus)"
+  ]
+ },
+ {
+  "b": "20261211154837",
+  "d": "December 13",
+  "i": [
+   "🎨 Table color: real table previews, bigger and nicer, to pick your felt at a glance",
+   "📷 Profile photo: a big “Add your photo!” button in My profile"
+  ]
+ },
+ {
+  "b": "20261211154342",
+  "d": "December 13",
+  "i": [
+   "👤 New player profile: your card (level, XP), your stats, your bankroll, your badges and your recent games, then your settings grouped into “Identity” and “Table and cards”",
+   "✨ What's new: if you missed several updates, you now see them all, with a “Highlights” summary at the top"
+  ]
+ },
+ {
+  "b": "20261211153819",
+  "d": "December 13",
+  "i": [
+   "🤖 “With bots” tables: choose the AI level (Mixed, Beginner, Regular, Expert or Champion 👑) with the new filters, 6-max at NL2, NL5 and NL10",
+   "👤 Lighter profile: game settings (mode, stack, blinds) are chosen where you start the game. “Time to act” moved to the AI training screen"
+  ]
+ },
+ {
+  "b": "20261211152852",
+  "d": "December 13",
+  "i": [
+   "🤖 “With bots” open tables (6-max and 10-max cash games, NL2 to NL10): the game starts right away against AI of all levels, no coach. Each player who arrives takes a bot's seat; if a player leaves, a bot sits back down"
+  ]
+ },
+ {
+  "b": "20261211152131",
+  "d": "December 13",
+  "i": [
+   "📐 Table options: “Pot odds under my buttons” shows what you must call, what you can win and the equity you need",
+   "🔢 “Stacks and pot in big blinds (BB)” now also applies to the bets in front of players, at every table"
+  ]
+ },
+ {
+  "b": "20261211151248",
+  "d": "December 13",
+  "i": [
+   "⚡ Tournaments vs AI: choose the speed (hyper-turbo 3 hands, turbo 5, regular 10, slow 20) and the starting stack (up to 5,000) right on the page",
+   "⭐ Home: your experience points (XP) and your progress to the next level now show under your bankroll"
+  ]
+ },
+ {
+  "b": "20261211150839",
+  "d": "December 13",
+  "i": [
+   "🔌 More reliable online games: if a player loses connection, the table no longer freezes (the hand is cancelled in 5 seconds instead of 25) and they get their seat back when they return",
+   "🧑‍🏫 Fairer coach grade: misplayed all-ins and big calls weigh much more, and each big mistake costs 1 point",
+   "🎓 Home: “Training vs AI” highlights the coach, the grade and your progress",
+   "💾 Your bankroll is now included in the backup (recovery code)",
+   "💶 The coach suggests moving up one limit at a time"
+  ]
+ },
+ {
+  "b": "20261211133952",
+  "d": "December 12 (cont.)",
+  "i": [
+   "🏠 New home screen: your bankroll and language at the top, a player card with “Play now”",
+   "🗂️ Sections sorted into 3 groups: Play, Learn and improve, Community",
+   "🌍 This “What’s new” window is available in French, English and Spanish: tap FR / EN / ES at the top"
+  ]
+ },
+ {
+  "b": "20261211125708",
+  "d": "December 12 (night)",
+  "i": [
+   "💶 Friends' games and open tables: “With the bankroll” option. Entry and rebuys come out of your bankroll, winnings go back into it at the end",
+   "🔁 Cash games with the bankroll: when you lose your stack, a “Rebuy” button appears at the table",
+   "🙋 Open tables: human players only, no bots. Sit & Gos up to €10",
+   "🃏 More compact, easier-to-read table list"
+  ]
+ },
+ {
+  "b": "20261211124645",
+  "d": "December 12 (evening)",
+  "i": [
+   "💶 The bankroll is now in play-money euros: €200 to start, €50 free every day below €100",
+   "🃏 Open tables: a real lobby with permanent Sit & Gos (heads-up, 6-max, 10) in super turbo, turbo or regular, from free to €10, and cash tables from NL2 to NL20",
+   "🔎 Filters and sorting: by type, table size, speed and price",
+   "🤖 Against the bots: Sit & Gos with a buy-in (€1 to €20) and prizes paid to your bankroll"
+  ]
+ },
+ {
+  "b": "20261211112123",
+  "d": "December 12",
+  "i": [
+   "💰 Bankroll: 20,000 play chips that follow you from game to game, in cash games against the bots",
+   "🎁 5,000 free chips a day when your bankroll drops below 10,000",
+   "🪜 6 tables, from Beginner (10/20) to Diamond (500/1,000), and the coach suggests the right one",
+   "💡 Summary: a “no help” grade, based only on decisions made without the Hint"
+  ]
+ },
+ {
+  "b": "20261211104756",
+  "d": "December 11 (evening)",
+  "i": [
+   "👑 Stronger Champion bot: it now clearly beats the Expert (measured over tens of thousands of hands)",
+   "📊 Stats and playing style in heads-up too, with suitable benchmarks",
+   "👁 Hidden cards: tapping the blurred coach reveals it, and “Hint” works on the first tap",
+   "🔠 “Larger text” no longer shifts the table",
+   "🃏 Quiz: the second pair is no longer called a “kicker”"
+  ]
+ },
+ {
+  "b": "20261211094223",
+  "d": "December 11",
+  "i": [
+   "🧑‍🏫 Fairer coach: a move it suggests itself is no longer marked as a mistake, and the summary no longer contradicts itself",
+   "🤝 Games with friends: the final results are no longer hidden, and the game counts in “My progress” for everyone",
+   "🤖 Bots and the chosen paid places now work in games with friends",
+   "📖 Rules: cards properly aligned, plus an explanation of kickers and split pots",
+   "📊 No grade out of 20 for a game that is too short; games left after 10 hands now count",
+   "🌍 English and Spanish: no more text left in French"
+  ]
+ },
+ {
+  "b": "20261210210223",
+  "d": "December 10",
+  "i": [
+   "✕ The “What's new” window has an always-visible “Close” button",
+   "📲 “Install the app” button on the home screen",
+   "🧹 Lighter home screen: only the sections are shown, no more long page to scroll"
+  ]
+ },
+ {
+  "b": "20261208171936",
+  "d": "December 8 (night)",
+  "i": [
+   "🪑 With friends: choose your seat by tapping a free chair at the table",
+   "📐 Ready-made structures (hyper-turbo, turbo, standard, deep stack, party with rebuys) or your own: stack, level length in minutes or hands, antes, levels, paid places",
+   "🎚 Cash game: choose blinds and buy-in; table drawn for the number of seats chosen (2 to 10)",
+   "👁 Hidden cards: tap your cards to see them for 4 seconds",
+   "☕ Express is now played as a tournament only"
+  ]
+ },
+ {
+  "b": "20261208170752",
+  "d": "December 8 (evening)",
+  "i": [
+   "⚙️ Table options: a big “Close” button always visible (tapping outside closes too)",
+   "🎙 More reliable voice chat: your voice is heard; new 🌍 Translation mode (your phone writes, translates and reads the message in each player's language)",
+   "📶 Smoother online games: the screen stays on during the game, faster reconnection, actions resent right away"
+  ]
+ },
+ {
+  "b": "20261208091145",
+  "d": "December 8",
+  "i": [
+   "📖 New “Poker rules” page: how a hand goes and the hand rankings",
+   "🔎 “Larger text” option in your profile",
+   "🤖 Tournaments: choose the bot level, fair rounded prizes, more standard structures",
+   "🏆 Multi-table tournaments: 2 to 60 players, blinds that rise over time, automatic table balancing, paid places",
+   "📐 6 ready-made structures (hyper turbo, turbo, standard, deep stack, rebuy, sit & go) or your own",
+   "🥇 Leaderboard of the top 100 players, and your level ⭐ shown at the table (if you want)",
+   "💾 Your progress is kept through every update, with a code to restore it on another phone"
+  ]
+ },
+ {
+  "b": "20261207200136",
+  "d": "December 7",
+  "i": [
+   "🌍 The app now speaks French, English and Spanish: pick your language on the home screen",
+   "📺 TV mode: the table big on the TV, everyone keeps their cards on their phone",
+   "💬 Translated subtitles: what you say into the mic appears in each player's language",
+   "🗣 Translated voice (optional) and quick messages shown in everyone's language"
+  ]
+ },
+ {
+  "b": "20261207193539",
+  "d": "December 7",
+  "i": [
+   "🎙 Walkie-talkie in games with friends: hold “Talk” and the whole table hears you",
+   "🔇 Mute a player who bothers you, or everyone, in one tap",
+   "📋 Your game reports are saved in your profile (My progress)",
+   "Games with friends: no coach advice during the game, the report comes at the end",
+   "Fix: the waiting screen now closes for your friends when the game starts"
+  ]
+ },
+ {
+  "b": "20261207190000",
+  "d": "December 7",
+  "i": [
+   "🔄 Visible updates: progress bar when the app opens and a list of what's new",
+   "💶 Games with friends: entry and rebuy price of your choice (any amount), detailed “who owes whom” balances",
+   "🎓 The coach explains every mistake at the end of the hand with a “Remember” rule, and technical words explain themselves with a tap",
+   "📌 The beginner's 5 golden rules"
+  ]
+ },
+ {
+  "b": "20261207160000",
+  "d": "December 7",
+  "i": [
+   "⛶ Landscape full screen",
+   "🃏 Redesigned end of hand: the board stays visible",
+   "🔊 The coach reads its advice aloud at the end of the hand",
+   "👤 Player names always readable"
+  ]
+ },
+ {
+  "b": "20261207120000",
+  "d": "December 7",
+  "i": [
+   "🪑 Create your table and sit down right away, “Your table” banner everywhere",
+   "👁 Show your cards after a hand",
+   "📤 Share with a friend button"
+  ]
+ }
+]
