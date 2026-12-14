@@ -1,0 +1,24 @@
+# Configuration Cloudflare du serveur RAW3BET (version compressée ; sources privées).
+# Placée à la racine pour que Cloudflare la trouve avec les réglages par défaut.
+name = "raw3bet-server"
+main = "srv/worker.js"
+compatibility_date = "2026-11-01"
+
+[[durable_objects.bindings]]
+name = "TABLE"
+class_name = "Table"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Table"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "raw3bet"
+database_id = "521d6b14-257d-47dc-bfa7-a98f8394d5d3"
+
+# Page de présentation (dossier site/) servie sur raw3bet.com une fois le domaine relié.
+# Les chemins /api/... restent traités par le serveur.
+[assets]
+directory = "site"
+run_worker_first = ["/api/*"]
