@@ -1,0 +1,37 @@
+{
+ "name": "RAW3BET – Póker con amigos",
+ "short_name": "RAW3BET",
+ "description": "Texas Hold'em con amigos y contra bots, con un coach. Fichas ficticias.",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0b0d10",
+ "theme_color": "#0b0d10",
+ "id": "/",
+ "categories": [
+  "games"
+ ],
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
