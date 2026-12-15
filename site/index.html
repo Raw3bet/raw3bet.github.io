@@ -382,6 +382,7 @@ body.hasmoi .hero{min-height:auto}
 #go.ctas{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
 #go.ctas .btn{white-space:normal!important;min-width:0!important;text-align:center;line-height:1.2}
 @media(max-width:330px){#go.ctas{grid-template-columns:minmax(0,1fr)!important}}
+.hsnd{cursor:pointer;position:absolute;left:10px;bottom:12px;background:linear-gradient(#f6d27a,#d9a93c);color:#1b1408;border:0;border-radius:20px;padding:6px 12px;font:800 12.5px system-ui;box-shadow:0 2px 10px #0008;animation:hsndp 1.8s ease-in-out infinite}.hsnd .s-on{display:none}.hsnd.on{animation:none;background:#000b;color:#f6d27a;border:1px solid #f6d27a88}.hsnd.on .s-on{display:inline}.hsnd.on .s-off{display:none}@media (max-width:560px){.hplay{font-size:0;padding:4px 10px;line-height:1}.hplay::first-letter{font-size:16px}}@keyframes hsndp{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}@media (prefers-reduced-motion:reduce){.hsnd{animation:none}}
 </style>
 </head>
 <body>
@@ -415,7 +416,7 @@ body.hasmoi .hero{min-height:auto}
    <p class="nopub">🚫 <b>Zéro pub.</b> Pas de vidéo qui coupe votre partie, pas de bannière : vous jouez tranquille, du début à la fin.</p>
   </div>
   <div class="hph" style="position:relative">
-   <div class="phone"><div class="scr"><video id="hvid" class="hvid" src="vid/demo_fr.mp4" poster="img/table.jpg" autoplay muted loop playsinline preload="auto" aria-label="Démo RAW3BET"></video><button type="button" class="hplay" id="hfs">⛶ Plein écran</button></div>
+   <div class="phone"><div class="scr"><video id="hvid" class="hvid" src="vid/demo_fr.mp4" poster="img/table.jpg" autoplay muted loop playsinline preload="auto" aria-label="Démo RAW3BET"></video><button type="button" class="hplay" id="hfs">⛶ Plein écran</button><button type="button" class="hsnd" id="hsnd" aria-pressed="false"><span class="s-off" data-t3='{"fr": "🔇 Activer le son", "en": "🔇 Turn sound on", "es": "🔇 Activar el sonido"}'>🔇 Activer le son</span><span class="s-on" data-t3='{"fr": "🔊 Couper le son", "en": "🔊 Mute", "es": "🔊 Silenciar"}'>🔊 Couper le son</span></button></div>
     <div class="fcard f1">A<i>♠</i></div><div class="fcard r f2">K<i>♥</i></div>
    </div>
    <div class="chip3d" aria-hidden="true"></div>
@@ -631,6 +632,7 @@ function setLang(l){if(!TR[l])l='fr';document.documentElement.lang=l;NODES.forEa
 {let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('r3-lang');}catch(e){}
  if(!l){const n=(navigator.languages||[navigator.language||'fr']).map(x=>String(x).slice(0,2).toLowerCase());l=n.find(x=>TR[x])||'en';}setLang(l);}
 {const v=document.getElementById('dvid');if(v&&'IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause();}),{threshold:.4}).observe(v);}
+{const s=document.getElementById('hsnd'),v=document.getElementById('hvid');if(s&&v){const up=()=>{s.classList.toggle('on',!v.muted);s.setAttribute('aria-pressed',String(!v.muted));};s.onclick=()=>{if(v.muted){v.muted=false;v.currentTime=0;v.volume=1;}else v.muted=true;v.play().catch(()=>{});up();};v.addEventListener('volumechange',up);up();}}
 {const b=document.getElementById('hfs'),v=document.getElementById('hvid');if(b&&v)b.onclick=()=>{v.controls=true;v.muted=false;v.currentTime=0;v.play().catch(()=>{});const f=v.requestFullscreen||v.webkitEnterFullscreen||v.webkitRequestFullscreen;if(f)try{f.call(v);}catch(e){}};if(v)v.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement){v.controls=false;v.muted=true;}});}const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
 document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el);});
