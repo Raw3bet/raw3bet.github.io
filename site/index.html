@@ -377,6 +377,11 @@ body.hasmoi .hero{min-height:auto}
 @keyframes nptShine{0%{background-position:100% 0}100%{background-position:-150% 0}}
 @keyframes nptPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 @media(prefers-reduced-motion:reduce){.npt,.npt i,.npt u{animation:none}}
+
+/* boutons du haut : jamais plus larges que l'écran (15/12) */
+#go.ctas{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+#go.ctas .btn{white-space:normal!important;min-width:0!important;text-align:center;line-height:1.2}
+@media(max-width:330px){#go.ctas{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
