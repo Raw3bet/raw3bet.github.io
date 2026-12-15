@@ -332,13 +332,28 @@ body.hasmoi .hero{min-height:auto}
 @media(max-width:900px){section#moi{padding:74px 10px 0!important}.moi-g .moi-x2,.moi-lg{display:none}.moi-h{gap:8px}.moi-w{font-size:26px}.moi-h h2{font-size:19px}.moi-h small{display:none}.moi-p{font-size:11.5px;padding:2px 8px}.moi-s{display:block;margin:3px 0 0;font-size:11.5px}
 .moi-g div{padding:5px 4px}.moi-g i{font-size:16px}.moi-a{grid-template-columns:1fr auto}.moi-a .btn{min-height:46px;padding:0 12px;font-size:16px}#moi-sh{font-size:0!important;width:52px}#moi-sh::before{content:'📤';font-size:20px}
 .moi-code{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.moi-n{margin-top:6px}}
+
+.lgs{position:relative;display:block;padding:0;background:none;border:0}
+.lgs button{display:none;align-items:center;gap:6px;min-width:0;min-height:40px;padding:0 10px;border-radius:12px;background:#ffffff10;border:1px solid #ffffff26;color:var(--soft);font:700 14px Barlow,sans-serif}
+.lgs button.on{display:flex;background:#ffffff10;color:var(--soft)}
+.lgs button .fl{font-size:22px;line-height:1}.lgs button .ln{display:none}
+.lgs button.on::after{content:'▾';font-size:12px;opacity:.8}
+.lgs.open{display:flex;flex-direction:column;position:absolute;right:0;top:0;z-index:60;background:#15130f;border:1px solid #d9a93c;border-radius:14px;padding:4px;gap:2px;box-shadow:0 10px 30px #000c}
+.navr{position:relative}
+.lgs.open button{display:flex;border:0;background:none;width:100%;justify-content:flex-start}.lgs.open button .ln{display:inline}.lgs.open button.on{background:#d9a93c33;color:#fff}.lgs.open button.on::after{content:'✓';margin-left:auto}
+.moi-h{text-decoration:none;color:inherit;position:relative}.moi-go{margin-left:auto;width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(#f6d27a,#d9a93c);color:#1b1408;font-size:20px;box-shadow:0 0 0 0 #f6d27aaa;animation:moiP 1.8s infinite}
+.moi-play{animation:moiP 1.8s infinite}
+@keyframes moiP{0%{box-shadow:0 0 0 0 #f6d27a99}70%{box-shadow:0 0 0 14px #f6d27a00}100%{box-shadow:0 0 0 0 #f6d27a00}}
+@media(prefers-reduced-motion:reduce){.moi-go,.moi-play{animation:none}}
+@media(max-width:900px){.ticker div{font-size:15px!important;padding:6px 0!important;gap:16px!important}.ticker span::after{margin-left:16px!important}}
+@media(max-width:900px){.moi-g{grid-template-columns:repeat(auto-fit,minmax(78px,1fr))!important}}
 </style>
 </head>
 <body>
 
 <nav class="nav" id="nav">
  <a class="brand" href="#top"><img src="img/logo.png" alt="Logo RAW3BET"><span>RAW<b>3</b>BET</span></a>
- <div class="navr"><a class="navin" href="https://raw3bet.github.io/" data-t3='{"fr": "Déjà inscrit ? <b>Entrer ▶</b>", "en": "Already a member? <b>Enter ▶</b>", "es": "¿Ya registrado? <b>Entrar ▶</b>"}'>Déjà inscrit ? <b>Entrer ▶</b></a><div class="lgs" role="group" aria-label="Langue"><button type="button" data-lg="fr">FR</button><button type="button" data-lg="en">EN</button><button type="button" data-lg="es">ES</button></div><a class="btn btn-gold" href="https://raw3bet.github.io/">▶ Jouer gratuitement</a></div>
+ <div class="navr"><a class="navin" href="https://raw3bet.github.io/" data-t3='{"fr": "Déjà inscrit ? <b>Entrer ▶</b>", "en": "Already a member? <b>Enter ▶</b>", "es": "¿Ya registrado? <b>Entrar ▶</b>"}'>Déjà inscrit ? <b>Entrer ▶</b></a><div class="lgs" role="group" aria-label="Langue / Language / Idioma"><button type="button" data-lg="fr"><span class="fl">🇫🇷</span><span class="ln">Français</span></button><button type="button" data-lg="en"><span class="fl">🇬🇧</span><span class="ln">English</span></button><button type="button" data-lg="es"><span class="fl">🇪🇸</span><span class="ln">Español</span></button></div><a class="btn btn-gold" href="https://raw3bet.github.io/">▶ Jouer gratuitement</a></div>
 </nav>
 <section id="moi" class="moi" hidden></section>
 
@@ -551,10 +566,10 @@ function moiRender(l){const el=document.getElementById('moi');if(!el)return;if(!
  const prem=d.pr?(d.beta?T('⭐ Premium offert pendant la bêta','⭐ Premium free during the beta','⭐ Premium gratis durante la beta'):T(`⭐ Premium · encore ${d.pd} j`,`⭐ Premium · ${d.pd} days left`,`⭐ Premium · quedan ${d.pd} días`)):T('Version gratuite','Free version','Versión gratuita');
  const st=[[ '🏅',T('Rang','Rank','Rango'),`${d.r}${d.t?' · '+E(d.t):''}`],['⚡','XP',N(d.xp)],['🃏',T('Parties','Games','Partidas'),N(d.g)],d.a!=null?['📝',T('Moyenne','Average','Media'),String(d.a).replace('.',l==='en'?'.':',')+' /20']:null,d.bk!=null?['💰',T('Bankroll','Bankroll','Bankroll'),N(d.bk)+T(' € fictifs',' play € ',' € ficticios')]:null,d.pk!=null?['📈',T('Record','Best','Récord'),N(d.pk)+T(' € fictifs',' play € ',' € ficticios')]:null,d.s?[d.s.ic,T('Votre style','Your style','Tu estilo'),E(d.s.n)]:null,d.pl?['🎓',T('Niveau poker','Poker level','Nivel de póker'),E(d.pl)]:null].filter(Boolean);
  const upd=new Date(d.u||Date.now()).toLocaleDateString(l==='en'?'en-GB':l==='es'?'es-ES':'fr-FR',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'});
- {const ni=document.querySelector('.navin');if(ni)ni.innerHTML='👋 '+nk+' · <b>'+T('Entrer ▶','Enter ▶','Entrar ▶')+'</b>';}el.hidden=false;el.innerHTML=`<div class="moi-c"><div class="moi-h"><span class="moi-w">👋</span><div><small>${T('Mon espace','My space','Mi espacio')} <b>RAW<u>3</u>BET</b></small><h2>${T('Bon retour','Welcome back','Bienvenido de nuevo')}, ${nk} !</h2><span class="moi-p${d.pr?' on':''}">${prem}</span>${d.d?` <span class="moi-s">📅 ${T('Membre depuis','Member since','Miembro desde')} ${E(d.d)}</span>`:''}</div></div>
+ {const ni=document.querySelector('.navin');if(ni)ni.innerHTML='👋 '+nk+' · <b>'+T('Entrer ▶','Enter ▶','Entrar ▶')+'</b>';}el.hidden=false;el.innerHTML=`<div class="moi-c"><a class="moi-h" href="${APP[l]}"><span class="moi-w">👋</span><div><small>${T('Mon espace','My space','Mi espacio')} <b>RAW<u>3</u>BET</b></small><h2>${T('Bon retour','Welcome back','Bienvenido de nuevo')}, ${nk} !</h2><span class="moi-p${d.pr?' on':''}">${prem}</span>${d.d?` <span class="moi-s">📅 ${T('Membre depuis','Member since','Miembro desde')} ${E(d.d)}</span>`:''}</div><span class="moi-go">▶</span></a>
  <div class="moi-g">${st.map(x=>`<div${/📈|🎓|🃏/.test(x[0])?' class="moi-x2"':''}><i>${x[0]}</i><small>${x[1]}</small><b>${x[2]}</b></div>`).join('')}</div>
  ${d.c?`<div class="moi-code">${T('Mon code ami','My friend code','Mi código de amigo')} : <b>${E(d.c)}</b> <button type="button" id="moi-cp">📋 ${T('Copier','Copy','Copiar')}</button></div>`:''}
- <div class="moi-a"><a class="btn btn-gold" href="${APP[l]}">▶ ${T('Reprendre ma partie','Resume my game','Retomar mi partida')}</a><button type="button" class="btn btn-ghost" id="moi-sh">📤 ${T('Partager ma carte','Share my card','Compartir mi tarjeta')}</button></div>
+ <div class="moi-a"><a class="btn btn-gold moi-play" href="${APP[l]}">▶ ${T('Reprendre ma partie','Resume my game','Retomar mi partida')}</a><button type="button" class="btn btn-ghost" id="moi-sh">📤 ${T('Partager ma carte','Share my card','Compartir mi tarjeta')}</button></div>
  <p class="moi-n"><span class="moi-lk">🔒</span> ${T('Visible seulement sur ce téléphone','Only visible on this phone','Solo visible en este teléfono')} · ${T('mise à jour','updated','actualizado')} ${upd}. <span class="moi-lg">${T('Ces infos ne sont jamais envoyées à nos serveurs. Pour actualiser : appli → Profil → 🌐 Mon espace web.','This info is never sent to our servers. To refresh: app → Profile → 🌐 My web space.','Estos datos nunca se envían a nuestros servidores. Para actualizar: app → Perfil → 🌐 Mi espacio web.')}</span> <button type="button" id="moi-x">${T('Ce n\'est pas moi','Not me','No soy yo')}</button></p></div>`;
  const cp=document.getElementById('moi-cp');if(cp)cp.onclick=()=>{try{navigator.clipboard.writeText(d.c);cp.textContent='✓';}catch(e){}};
  document.getElementById('moi-x').onclick=()=>{try{localStorage.removeItem('r3-moi');}catch(e){}MOI=null;moiRender(l);};
@@ -564,7 +579,7 @@ function setLang(l){if(!TR[l])l='fr';document.documentElement.lang=l;NODES.forEa
  document.querySelectorAll('a[href^="https://raw3bet.github.io/"]').forEach(a=>a.href=APP[l]+INV);
  const ib=document.getElementById('invb');if(ib)ib.textContent=({fr:'🤝 Un ami vous invite à jouer ! Touchez « Jouer gratuitement » : vous serez ajoutés comme amis.',en:'🤝 A friend invites you to play! Tap “Play for free”: you will be added as friends.',es:'🤝 ¡Un amigo te invita a jugar! Toca «Jugar gratis»: seréis amigos automáticamente.'})[l];
  document.querySelectorAll('.lgs button').forEach(b=>b.classList.toggle('on',b.dataset.lg===l));document.querySelectorAll('[data-t3]').forEach(e=>{try{e.innerHTML=JSON.parse(e.dataset.t3)[l]||e.innerHTML;}catch(x){}});{const ni=document.querySelector('.navin');if(ni)ni.href='https://raw3bet.github.io/'+(l==='fr'?'':l+'/');}try{localStorage.setItem('r3-lang',l);}catch(e){}try{moiRender(l);}catch(e){}{const hv=document.getElementById('hvid');if(hv&&!hv.src.endsWith('demo_'+l+'.mp4')){hv.src='vid/demo_'+l+'.mp4';hv.play().catch(()=>{});}}const dv=document.getElementById('dvid');if(dv&&!dv.src.endsWith('demo_'+l+'.mp4')){dv.src='vid/demo_'+l+'.mp4';dv.poster='vid/demo_'+l+'.jpg';}}
-document.querySelectorAll('.lgs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lg));
+{const lg=document.querySelector('.lgs');document.querySelectorAll('.lgs button').forEach(b=>b.onclick=e=>{e.stopPropagation();if(!lg.classList.contains('open')){lg.classList.add('open');return;}lg.classList.remove('open');setLang(b.dataset.lg);});document.addEventListener('click',()=>lg.classList.remove('open'));}
 {let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('r3-lang');}catch(e){}
  if(!l){const n=(navigator.languages||[navigator.language||'fr']).map(x=>String(x).slice(0,2).toLowerCase());l=n.find(x=>TR[x])||'en';}setLang(l);}
 {const v=document.getElementById('dvid');if(v&&'IntersectionObserver' in window)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause();}),{threshold:.4}).observe(v);}
