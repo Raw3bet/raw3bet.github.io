@@ -285,6 +285,7 @@ footer p{margin:6px 0}
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:6px 0 18px}.plan{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:16px 8px 14px;border-radius:16px;border:1px solid #e8c15a55;background:#ffffff08}.plan b{font:400 30px/1 Bangers,Impact,sans-serif;letter-spacing:1px;color:#f6d27a}.plan .pl-n{font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:13px}.plan .pl-d{font-size:12.5px;opacity:.8;line-height:1.3}.plan.best{border:2px solid #f6d27a;background:#e8c15a1c}.plan .pl-t{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(#f6d27a,#d9a93c);color:#1b1408;font-weight:800;font-size:11px;padding:3px 9px;border-radius:99px}
 @media(max-width:560px){.plans{grid-template-columns:1fr}.plan{flex-direction:row;flex-wrap:wrap;justify-content:center;column-gap:10px;padding:14px 10px}.plan .pl-d{flex-basis:100%}}
 .cmp{margin:22px 0 10px}.cmp h3{text-align:center;margin:0 0 12px}.cmp table{width:100%;border-collapse:collapse;font-size:14.5px}.cmp th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;opacity:.8;padding:8px 6px;text-align:center}.cmp th:first-child{text-align:left}.cmp td{padding:9px 6px;border-top:1px solid #ffffff14;text-align:center;line-height:1.3}.cmp td:first-child{text-align:left}.cmp td.pc{color:#f6d27a;font-weight:700}.cmp tr:nth-child(n+6) td:first-child{font-weight:600}
+.scr .hvid{width:100%;height:100%;object-fit:contain;background:#0d0e10;display:block}.hplay{position:absolute;right:10px;bottom:12px;background:#000b;color:#f6d27a;border:1px solid #f6d27a88;border-radius:20px;padding:5px 11px;font:700 12px system-ui;text-decoration:none}
 </style>
 </head>
 <body>
@@ -318,7 +319,7 @@ footer p{margin:6px 0}
    <p class="nopub">🚫 <b>Zéro pub.</b> Pas de vidéo qui coupe votre partie, pas de bannière : vous jouez tranquille, du début à la fin.</p>
   </div>
   <div style="position:relative">
-   <div class="phone"><div class="scr"><img src="img/table.jpg" alt="Une table de poker RAW3BET avec le coach"></div>
+   <div class="phone"><div class="scr"><video id="hvid" class="hvid" src="vid/demo_fr.mp4" poster="img/table.jpg" autoplay muted loop playsinline preload="auto" aria-label="Démo RAW3BET"></video><a class="hplay" href="#demo">▶ Démo</a></div>
     <div class="fcard f1">A<i>♠</i></div><div class="fcard r f2">K<i>♥</i></div>
    </div>
    <div class="chip3d" aria-hidden="true"></div>
@@ -517,7 +518,7 @@ function moiRender(l){const el=document.getElementById('moi');if(!el)return;if(!
 function setLang(l){if(!TR[l])l='fr';document.documentElement.lang=l;NODES.forEach(x=>{x.e.innerHTML=TR[l][x.i];});
  document.querySelectorAll('a[href^="https://raw3bet.github.io/"]').forEach(a=>a.href=APP[l]+INV);
  const ib=document.getElementById('invb');if(ib)ib.textContent=({fr:'🤝 Un ami vous invite à jouer ! Touchez « Jouer gratuitement » : vous serez ajoutés comme amis.',en:'🤝 A friend invites you to play! Tap “Play for free”: you will be added as friends.',es:'🤝 ¡Un amigo te invita a jugar! Toca «Jugar gratis»: seréis amigos automáticamente.'})[l];
- document.querySelectorAll('.lgs button').forEach(b=>b.classList.toggle('on',b.dataset.lg===l));try{localStorage.setItem('r3-lang',l);}catch(e){}try{moiRender(l);}catch(e){}const dv=document.getElementById('dvid');if(dv&&!dv.src.endsWith('demo_'+l+'.mp4')){dv.src='vid/demo_'+l+'.mp4';dv.poster='vid/demo_'+l+'.jpg';}}
+ document.querySelectorAll('.lgs button').forEach(b=>b.classList.toggle('on',b.dataset.lg===l));try{localStorage.setItem('r3-lang',l);}catch(e){}try{moiRender(l);}catch(e){}{const hv=document.getElementById('hvid');if(hv&&!hv.src.endsWith('demo_'+l+'.mp4')){hv.src='vid/demo_'+l+'.mp4';hv.play().catch(()=>{});}}const dv=document.getElementById('dvid');if(dv&&!dv.src.endsWith('demo_'+l+'.mp4')){dv.src='vid/demo_'+l+'.mp4';dv.poster='vid/demo_'+l+'.jpg';}}
 document.querySelectorAll('.lgs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lg));
 {let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('r3-lang');}catch(e){}
  if(!l){const n=(navigator.languages||[navigator.language||'fr']).map(x=>String(x).slice(0,2).toLowerCase());l=n.find(x=>TR[x])||'en';}setLang(l);}
