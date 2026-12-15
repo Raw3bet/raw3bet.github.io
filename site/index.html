@@ -320,13 +320,17 @@ body>section.final{padding-top:56px!important;padding-bottom:56px!important}
 .ticker{margin:4px 0!important}
 }
 @media(max-width:900px){.wrap .chips,.wrap .nopub{display:none!important}.ctas{grid-template-columns:1fr 1fr 1fr!important}.ctas .btn{font-size:12.5px!important;padding:8px 4px!important;gap:4px!important;flex-direction:column;line-height:1.15}}
+.navin{display:inline-flex;align-items:center;gap:4px;text-decoration:none;color:#eee;font:600 13px/1.1 Barlow,sans-serif;padding:7px 10px;border-radius:12px;border:1px solid #f6d27a88;background:#f6d27a14;white-space:nowrap}.navin b{color:#f6d27a}
+.navr{display:flex;align-items:center;gap:8px}
+@media(max-width:560px){.brand span{display:none}.navin{font-size:12px;padding:6px 8px}}
+@media(max-width:350px){.navin{flex-direction:column;align-items:flex-start;gap:0}}
 </style>
 </head>
 <body>
 
 <nav class="nav" id="nav">
  <a class="brand" href="#top"><img src="img/logo.png" alt="Logo RAW3BET"><span>RAW<b>3</b>BET</span></a>
- <div class="navr"><div class="lgs" role="group" aria-label="Langue"><button type="button" data-lg="fr">FR</button><button type="button" data-lg="en">EN</button><button type="button" data-lg="es">ES</button></div><a class="btn btn-gold" href="https://raw3bet.github.io/">▶ Jouer gratuitement</a></div>
+ <div class="navr"><a class="navin" href="https://raw3bet.github.io/" data-t3='{"fr": "Déjà inscrit ? <b>Entrer ▶</b>", "en": "Already a member? <b>Enter ▶</b>", "es": "¿Ya registrado? <b>Entrar ▶</b>"}'>Déjà inscrit ? <b>Entrer ▶</b></a><div class="lgs" role="group" aria-label="Langue"><button type="button" data-lg="fr">FR</button><button type="button" data-lg="en">EN</button><button type="button" data-lg="es">ES</button></div><a class="btn btn-gold" href="https://raw3bet.github.io/">▶ Jouer gratuitement</a></div>
 </nav>
 <section id="moi" class="moi" hidden></section>
 
@@ -551,7 +555,7 @@ function moiRender(l){const el=document.getElementById('moi');if(!el)return;if(!
 function setLang(l){if(!TR[l])l='fr';document.documentElement.lang=l;NODES.forEach(x=>{x.e.innerHTML=TR[l][x.i];});
  document.querySelectorAll('a[href^="https://raw3bet.github.io/"]').forEach(a=>a.href=APP[l]+INV);
  const ib=document.getElementById('invb');if(ib)ib.textContent=({fr:'🤝 Un ami vous invite à jouer ! Touchez « Jouer gratuitement » : vous serez ajoutés comme amis.',en:'🤝 A friend invites you to play! Tap “Play for free”: you will be added as friends.',es:'🤝 ¡Un amigo te invita a jugar! Toca «Jugar gratis»: seréis amigos automáticamente.'})[l];
- document.querySelectorAll('.lgs button').forEach(b=>b.classList.toggle('on',b.dataset.lg===l));try{localStorage.setItem('r3-lang',l);}catch(e){}try{moiRender(l);}catch(e){}{const hv=document.getElementById('hvid');if(hv&&!hv.src.endsWith('demo_'+l+'.mp4')){hv.src='vid/demo_'+l+'.mp4';hv.play().catch(()=>{});}}const dv=document.getElementById('dvid');if(dv&&!dv.src.endsWith('demo_'+l+'.mp4')){dv.src='vid/demo_'+l+'.mp4';dv.poster='vid/demo_'+l+'.jpg';}}
+ document.querySelectorAll('.lgs button').forEach(b=>b.classList.toggle('on',b.dataset.lg===l));document.querySelectorAll('[data-t3]').forEach(e=>{try{e.innerHTML=JSON.parse(e.dataset.t3)[l]||e.innerHTML;}catch(x){}});{const ni=document.querySelector('.navin');if(ni)ni.href='https://raw3bet.github.io/'+(l==='fr'?'':l+'/');}try{localStorage.setItem('r3-lang',l);}catch(e){}try{moiRender(l);}catch(e){}{const hv=document.getElementById('hvid');if(hv&&!hv.src.endsWith('demo_'+l+'.mp4')){hv.src='vid/demo_'+l+'.mp4';hv.play().catch(()=>{});}}const dv=document.getElementById('dvid');if(dv&&!dv.src.endsWith('demo_'+l+'.mp4')){dv.src='vid/demo_'+l+'.mp4';dv.poster='vid/demo_'+l+'.jpg';}}
 document.querySelectorAll('.lgs button').forEach(b=>b.onclick=()=>setLang(b.dataset.lg));
 {let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('r3-lang');}catch(e){}
  if(!l){const n=(navigator.languages||[navigator.language||'fr']).map(x=>String(x).slice(0,2).toLowerCase());l=n.find(x=>TR[x])||'en';}setLang(l);}
