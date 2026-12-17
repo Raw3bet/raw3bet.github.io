@@ -1,0 +1,89 @@
+name: "🆘 Revenir à une version précédente"
+on:
+  workflow_dispatch:
+    inputs:
+      choix:
+        description: "Que faire ?"
+        required: true
+        default: "1 version en arrière"
+        type: choice
+        options:
+          - "1 version en arrière"
+          - "2 versions en arrière"
+          - "3 versions en arrière"
+          - "Remettre la version la plus récente"
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: revenir
+  cancel-in-progress: false
+jobs:
+  revenir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Trouver la version à remettre
+        id: cible
+        env:
+          CHOIX: ${{ inputs.choix }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          def git(*a):
+              return subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
+          pub = {}
+          for h in git('log', '--first-parent', '--format=%H', '--', 'version.json').split():
+              try:
+                  j = json.loads(git('show', h + ':version.json'))
+              except Exception:
+                  continue
+              b = str(j.get('b', ''))
+              if b and not j.get('rb'):
+                  pub.setdefault(b, h)
+          cur = str(json.load(open('version.json')).get('b', ''))
+          builds = sorted(pub, reverse=True)
+          choix = os.environ['CHOIX']
+          out = open(os.environ['GITHUB_OUTPUT'], 'a')
+          summ = open(os.environ['GITHUB_STEP_SUMMARY'], 'a')
+          if choix.startswith('Remettre'):
+              t = builds[0] if builds else ''
+          else:
+              n = int(choix.split()[0])
+              older = [b for b in builds if b < cur]
+              t = older[n - 1] if len(older) >= n else ''
+          if not t or t == cur:
+              summ.write('ℹ️ Rien à faire : le site est déjà sur cette version.\n')
+              out.write('rien=1\n')
+              sys.exit(0)
+          d = f'{t[6:8]}/{t[4:6]}/{t[0:4]} à {t[8:10]}:{t[10:12]} (heure UTC)'
+          out.write(f'rien=0\ncommit={pub[t]}\nrb={1 if t < cur else 0}\ndate={d}\n')
+          print('version choisie', t, pub[t])
+          PY
+      - name: Remettre cette version en ligne
+        if: steps.cible.outputs.rien == '0'
+        env:
+          COMMIT: ${{ steps.cible.outputs.commit }}
+          RB: ${{ steps.cible.outputs.rb }}
+          QUAND: ${{ steps.cible.outputs.date }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "Raw3bet"
+          git config user.email "raw3bet@users.noreply.github.com"
+          git restore --source="$COMMIT" --staged --worktree -- . ':(exclude).github'
+          if [ "$RB" = "1" ]; then
+            python3 - <<'PY'
+          import json, glob
+          for f in glob.glob('version.json') + glob.glob('*/version.json'):
+              j = json.load(open(f)); j['rb'] = 1
+              json.dump(j, open(f, 'w'))
+          PY
+          fi
+          git add -A
+          git commit -q -m "Mise à jour de l'application"
+          git push origin HEAD:main
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" >/dev/null 2>&1 || true
+          echo "✅ Le site est revenu à la version du $QUAND." >> "$GITHUB_STEP_SUMMARY"
+          echo "Les téléphones se mettent à jour tout seuls à la prochaine ouverture, jamais pendant une partie. Le serveur suit aussi (1 à 2 minutes)." >> "$GITHUB_STEP_SUMMARY"
