@@ -61,7 +61,8 @@ h2 em{font-style:normal;color:var(--gold)}
 .mega .fw{position:relative;background-image:linear-gradient(0deg,#d3101e 0%,#ff4a1a 28%,#ff8c1a 52%,#ffd23a 74%,#fff6c4 100%);background-size:100% 200%;animation:fire 1.4s ease-in-out infinite alternate;filter:drop-shadow(2.5px 0 0 #000) drop-shadow(-2.5px 0 0 #000) drop-shadow(0 2.5px 0 #000) drop-shadow(0 -2.5px 0 #000) drop-shadow(5px 5px 0 #7a1a00) drop-shadow(0 0 14px #ff6a00aa)}
 .mega .three{background-image:linear-gradient(180deg,#fff3b8 0%,#ffd45a 35%,#f0a81e 70%,#a86a06 100%);filter:drop-shadow(2.5px 0 0 #000) drop-shadow(-2.5px 0 0 #000) drop-shadow(0 2.5px 0 #000) drop-shadow(0 -2.5px 0 #000) drop-shadow(5px 5px 0 var(--red)) drop-shadow(4px 4px 0 #000)}
 .mega .bet{background-image:linear-gradient(180deg,#ffffff 0%,#ffe9a8 30%,#ffb43a 62%,#ff5a2a 85%,#c4122a 100%);filter:drop-shadow(2.5px 0 0 #000) drop-shadow(-2.5px 0 0 #000) drop-shadow(0 2.5px 0 #000) drop-shadow(0 -2.5px 0 #000) drop-shadow(5px 5px 0 var(--red)) drop-shadow(4px 4px 0 #000)}
-.mega{position:relative}
+.mega{position:relative;white-space:nowrap}
+.nav{flex-wrap:wrap;row-gap:6px}.navr{flex-wrap:wrap;min-width:0;row-gap:6px}
 /* les lettres penchées dépassent de leur boîte : on agrandit la zone peinte (background-clip:text) sans déplacer les lettres */
 .mega>span:not(.fwrap),.mega .fw{padding:.06em .16em .1em;margin:-.06em -.16em -.1em}.mega .fwrap{position:relative;display:inline-block}
 .mega .fw{font-size:1.14em;line-height:.8;vertical-align:-.04em}
@@ -692,7 +693,7 @@ document.getElementById('inst').onclick=()=>{const h=document.getElementById('ho
 </script>
 <script>
 /* le titre tient toujours dans l'écran, même avec une grande taille de texte */
-(function(){const fit=()=>{const m=document.querySelector('.mega');if(!m)return;m.style.fontSize='';const W=document.documentElement.clientWidth;for(let i=0;i<30;i++){const r=m.getBoundingClientRect();let R=r.right,Lf=r.left;m.querySelectorAll('span').forEach(s=>{const q=s.getBoundingClientRect();R=Math.max(R,q.right);Lf=Math.min(Lf,q.left);});if(R<=W-14&&Lf>=10)break;const fs=parseFloat(getComputedStyle(m).fontSize);m.style.fontSize=(fs*0.94)+'px';}};
+(function(){const fit=()=>{const m=document.querySelector('.mega');if(!m)return;m.style.fontSize='';const W=document.documentElement.clientWidth;let fs0=parseFloat(getComputedStyle(m).fontSize);for(let i=0;i<30;i++){const r=m.getBoundingClientRect();let R=r.right,Lf=r.left;m.querySelectorAll('span').forEach(s=>{const q=s.getBoundingClientRect();R=Math.max(R,q.right);Lf=Math.min(Lf,q.left);});if(R<=W-14&&Lf>=10)break;fs0*=0.94;m.style.fontSize=fs0+'px';}};
 addEventListener('load',fit);addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);setTimeout(fit,900);})();
 
 // 📤 Partager : un menu avec toutes les façons d'envoyer la page (WhatsApp, Messenger, SMS, e-mail…)
