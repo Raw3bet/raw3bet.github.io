@@ -1,0 +1,41 @@
+{
+ "name": "RAW3BET – Poker with friends",
+ "short_name": "RAW3BET",
+ "description": "Texas Hold'em with friends and against bots, with a coach. Play-money chips.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#0b0d10",
+ "theme_color": "#0b0d10",
+ "id": "/",
+ "categories": [
+  "games"
+ ],
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0b0d10"><title>RAW3BET</title>
+<style>html,body{margin:0;height:100%;background:#0b0d10;color:#e8edf2;font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.b{max-width:440px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px 22px;box-sizing:border-box}.lg{font:900 30px/1 system-ui,sans-serif;letter-spacing:2px;color:#f0c45c;margin-bottom:18px}h1{font-size:22px;margin:0 0 10px}p{margin:0 0 18px;color:#c9d2da}.sp{width:44px;height:44px;border:4px solid #2a3340;border-top-color:#f0c45c;border-radius:50%;animation:r 1s linear infinite;margin:6px auto 18px}@keyframes r{to{transform:rotate(360deg)}}button{display:block;width:100%;margin:8px 0;padding:14px 16px;border-radius:14px;border:0;font:700 16px system-ui,sans-serif;cursor:pointer}.g{background:linear-gradient(#f6d27a,#d9a93c);color:#1b1408}.n{background:#1c232c;color:#e8edf2;border:1px solid #2f3a47}</style></head>
+<body><div class="b"><div class="lg">RAW3BET</div><h1 id="t"></h1><p id="p"></p><div class="sp" id="sp"></div><div id="bt" style="width:100%"></div></div>
+<script>
+// Nouvelle adresse (raw3bet.com/app/) : on déballe les données venues de l'ancienne adresse.
+// Règle d'or : on n'écrase JAMAIS une progression plus avancée déjà présente ici.
+(function(){
+var L=localStorage,hp=new URLSearchParams((location.hash||'#').slice(1)),id=hp.get('id')||'',k=hp.get('k')||'',rel=hp.get('r')||'',o=hp.get('o')||'';
+if(!/^((en|es)\/)?(index\.html)?([?#][^\s]*)?$/.test(rel))rel='';
+if(!/^https:\/\/raw3bet\.github\.io\/$/.test(o)&&!(location.hostname==='127.0.0.1'&&/^http:\/\/localhost:\d+\/$/.test(o)))o='https://raw3bet.github.io/';
+try{history.replaceState(null,'',location.pathname);}catch(e){}
+var lg=/^es\//.test(rel)?'es':/^en\//.test(rel)?'en':'fr',T={
+fr:{t:'Bienvenue à la nouvelle adresse 🏠',p:'On range vos affaires : progression, réglages, compte… Un instant.',f:'Vos données n\'ont pas pu être récupérées. Rien n\'est perdu : elles sont toujours à l\'ancienne adresse.',r:'🔄 Réessayer',o:'📦 Les reprendre à l\'ancienne adresse',c:'Continuer sans elles'},
+en:{t:'Welcome to the new address 🏠',p:'Unpacking your things: progress, settings, account… One moment.',f:'Your data could not be retrieved. Nothing is lost: it is still at the old address.',r:'🔄 Try again',o:'📦 Fetch it from the old address',c:'Continue without it'},
+es:{t:'Bienvenido a la nueva dirección 🏠',p:'Colocamos tus cosas: progreso, ajustes, cuenta… Un momento.',f:'No se han podido recuperar tus datos. No se pierde nada: siguen en la dirección anterior.',r:'🔄 Reintentar',o:'📦 Recuperarlos de la dirección anterior',c:'Seguir sin ellos'}}[lg];
+document.documentElement.lang=lg;var $=function(i){return document.getElementById(i);};$('t').textContent=T.t;$('p').textContent=T.p;
+var SRV=(L.getItem('hu-srv')||'https://raw3bet-server.raw3bet.workers.dev').replace(/\/$/,'');
+function go(){location.replace('./'+rel);}
+function fail(){$('sp').style.display='none';$('p').textContent=T.f;$('bt').innerHTML='<button class="g" id="b1"></button><button class="n" id="b2"></button><button class="n" id="b3"></button>';$('b1').textContent=T.r;$('b2').textContent=T.o;$('b3').textContent=T.c;
+ $('b1').onclick=function(){location.replace(location.pathname+'#id='+id+'&k='+k+'&r='+encodeURIComponent(rel)+'&o='+encodeURIComponent(o));location.reload();};
+ $('b2').onclick=function(){location.href=o+(lg==='fr'?'':lg+'/')+'?remig=1';};$('b3').onclick=go;}
+function ub(s){s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+function xpOf(v){try{var p=JSON.parse(v||'null');return p&&typeof p.xp==='number'?p.xp:0;}catch(e){return 0;}}
+async function run(){
+ if(!/^[0-9a-f]{32}$/.test(id)||!k){if(L.getItem('hu-me'))return go();throw new Error('nolink');}
+ var r=await fetch(SRV+'/api/mig?id='+id,{cache:'no-store'});if(!r.ok)throw new Error('gone');
+ var pk=ub(await r.text());var z=pk[0],iv=pk.subarray(1,13),ct=pk.subarray(13);
+ var ck=await crypto.subtle.importKey('raw',ub(k),'AES-GCM',false,['decrypt']);
+ var data=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:iv},ck,ct));
+ if(z===1)data=new Uint8Array(await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+ var d=JSON.parse(new TextDecoder().decode(data));if(!d||d.v!==1||!d.ls)throw new Error('bad');
+ // déjà une progression ici ? on garde la plus avancée ; sinon on recopie tout
+ var full=!L.getItem('hu-me')||xpOf(d.ls['hu-prog'])>=xpOf(L.getItem('hu-prog')),n=0,miss=0;
+ for(var key in d.ls){if(!Object.prototype.hasOwnProperty.call(d.ls,key)||typeof d.ls[key]!=='string')continue;if(/^(hu-boot|hu-safe|hu-move-on|hu-moved-to|hu-move-to-test|hu-mig-done|hu-mig-wel)$/.test(key))continue;if(!full&&L.getItem(key)!=null)continue;try{L.setItem(key,d.ls[key]);n++;}catch(e){miss++;}}
+ L.setItem('hu-mig-done',JSON.stringify({t:Date.now(),n:n,miss:miss,full:full,from:d.t||0}));
+ try{fetch(SRV+'/api/mig/done',{method:'POST',body:JSON.stringify({id:id}),keepalive:true});}catch(e){}
+ go();}
+run().catch(fail);
+})();
+</script></body></html>

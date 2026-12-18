@@ -23,6 +23,7 @@ database_id = "521d6b14-257d-47dc-bfa7-a98f8394d5d3"
 # Les chemins /api/... restent traités par le serveur.
 [assets]
 directory = "site"
+binding = "ASSETS"
 run_worker_first = ["/api/*"]
 
 # tâches planifiées : résumé du matin (7 h 40, heure de Paris en hiver) et passage horaire
