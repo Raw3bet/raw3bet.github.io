@@ -29,3 +29,7 @@ run_worker_first = ["/api/*"]
 # tâches planifiées : résumé du matin (7 h 40, heure de Paris en hiver) et passage horaire
 [triggers]
 crons = ["41 6 * * *", "17 * * * *"]
+
+# traduction automatique des messages de l'équipe (Workers AI)
+[ai]
+binding = "AI"
