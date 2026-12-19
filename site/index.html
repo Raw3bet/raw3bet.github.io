@@ -17,7 +17,7 @@
 /* 19/12 : galerie « L'appli aujourd'hui » */
 .nwg{padding-top:50px}.nwg .gc{cursor:zoom-in}.nwg .gc .scr{padding-top:0}
 .nwdots{display:flex;justify-content:center;gap:8px;margin:0 0 22px}.nwdots button{width:9px;height:9px;border-radius:50%;border:0;padding:0;background:#ffffff40;cursor:pointer}.nwdots button.on{background:var(--gold);width:22px;border-radius:6px}
-.nwlb{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:16px}.nwlb[hidden]{display:none}
+.nwlb{position:fixed;inset:0;z-index:2147483000;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:16px}.nwlb[hidden]{display:none}
 .nwlb img{max-height:82vh;max-width:92vw;border-radius:22px;box-shadow:0 10px 50px #000}.nwlb p{color:#fff;margin:12px 0 0;font-size:15px;text-align:center;max-width:520px}
 .nwlb button{position:absolute;border:1px solid #ffffff55;background:#0008;color:#fff;border-radius:50%;width:48px;height:48px;font-size:26px;cursor:pointer}.nwx{top:14px;right:14px}.nwp{left:10px;top:50%}.nwn{right:10px;top:50%}
 .nwm{order:2;grid-column:1/-1;width:100vw;margin:10px calc(50% - 50vw) 0;padding-top:14px!important}.nwm .wrap h2{font-size:34px}
@@ -738,7 +738,7 @@ document.querySelectorAll('.shr').forEach(b=>b.onclick=()=>{const l=document.doc
 </script>
 
 <script>/* 19/12 : galerie « L'appli aujourd'hui » : points, agrandir, glisser */
-setTimeout(function(){try{var t=document.getElementById('nwt'),D=document.getElementById('nwd'),L=document.getElementById('nwlb');if(!t||!D||!L)return;var F=[].slice.call(t.querySelectorAll('.gc')),B=[].slice.call(D.children),cur=0;
+setTimeout(function(){try{var t=document.getElementById('nwt'),D=document.getElementById('nwd'),L=document.getElementById('nwlb');try{document.body.appendChild(L);}catch(e){}if(!t||!D||!L)return;var F=[].slice.call(t.querySelectorAll('.gc')),B=[].slice.call(D.children),cur=0;
 function dot(){var r=t.getBoundingClientRect(),c=r.left+r.width/2,k=0,m=1e9;F.forEach(function(f,i){var q=f.getBoundingClientRect(),d=Math.abs(q.left+q.width/2-c);if(d<m){m=d;k=i;}});B.forEach(function(b,i){b.classList.toggle('on',i===k);});}
 t.addEventListener('scroll',function(){clearTimeout(t._h);t._h=setTimeout(dot,80);},{passive:true});dot();
 B.forEach(function(b,i){b.onclick=function(){F[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'});};});
