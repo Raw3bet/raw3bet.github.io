@@ -20,11 +20,11 @@ database_name = "raw3bet"
 database_id = "521d6b14-257d-47dc-bfa7-a98f8394d5d3"
 
 # Page de présentation (dossier site/) servie sur raw3bet.com une fois le domaine relié.
-# Les chemins /api/... restent traités par le serveur.
+# Les chemins /api/... restent traités par le serveur, ainsi que les liens courts /i/<code> (invitation) et /a/<identifiant> (lien d'ami).
 [assets]
 directory = "site"
 binding = "ASSETS"
-run_worker_first = ["/api/*"]
+run_worker_first = ["/api/*", "/i/*", "/a/*"]
 
 # tâches planifiées : résumé du matin (7 h 40, heure de Paris en hiver) et passage horaire
 [triggers]
