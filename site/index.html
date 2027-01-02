@@ -439,6 +439,10 @@ body:not(.hasmoi) #invb{bottom:104px!important}}
 .hv3 .v3c{margin-top:14px}
 @media(max-width:900px){.hv3{padding-top:66px!important;min-height:0!important}.hv3 .mega{margin-top:14px!important;font-size:min(14vw,64px)!important}.hv3 .boom,.hv3 .tag{display:none!important}.hv3 .title{margin:0!important;padding-top:0!important}.hv3 .mega .fl{opacity:.0}}
 @media(min-width:901px){.hv3 .v30w{grid-area:1/2/3/3;height:min(78vh,620px)}}
+/* 2/1/2027 : logo animé du créateur (3 qui bat, W en feu, pique dans le R) : petite vidéo à fond noir, « screen » efface le noir ; image fixe si animations réduites ou vidéo refusée */
+.lg3d{display:block;position:relative;left:50%;transform:translateX(-50%);width:min(calc(100% + 16px),430px);aspect-ratio:720/448;margin:0;mix-blend-mode:screen;pointer-events:none;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 14%,#000 88%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent) intersect,linear-gradient(transparent,#000 14%,#000 88%,transparent)}.lg3d img,.lg3d video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.lg3d video{opacity:0}.lg3d.on video{opacity:1}.lg3d.on img{opacity:0}
+@media(max-width:900px){.lg3d{margin:-26px 0 -14px}}
+@media(min-width:901px){.lg3d{left:0;transform:none;margin:0 auto;width:min(46vw,600px)}}
 </style>
 </head>
 <body>
@@ -454,7 +458,7 @@ body:not(.hasmoi) #invb{bottom:104px!important}}
  <div class="v3w">
   <div class="v3t"><div class="title">
     <img class="logo" src="img/logo.png" alt="Logo RAW3BET">
-    <span class="mega" aria-label="RAW3BET"><span class="ra">RA</span><span class="fwrap"><i class="fl" aria-hidden="true"><svg viewBox="0 0 200 300" preserveAspectRatio="none"><defs><radialGradient id="fgo" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ff6a12"/><stop offset=".55" stop-color="#ff2a18"/><stop offset="1" stop-color="#b00a1a"/></radialGradient><radialGradient id="fgm" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ffd23a"/><stop offset=".55" stop-color="#ff8a12"/><stop offset="1" stop-color="#ff4a12"/></radialGradient><radialGradient id="fgi" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#fff2a0"/><stop offset="1" stop-color="#ffcf3a"/></radialGradient></defs><path class="lo" fill="url(#fgo)" d="M20 300C0 240 15 200 30 170C32 195 42 205 50 200C40 160 55 110 80 80C78 120 95 135 100 150C105 120 100 70 120 20C130 70 150 95 150 130C160 115 162 100 160 85C185 120 200 170 190 230C185 270 175 290 170 300Z"/><path class="lm" fill="url(#fgm)" d="M40 300C25 250 38 215 50 195C52 215 60 222 66 218C60 185 72 150 92 125C92 155 104 168 108 180C114 155 112 120 126 85C134 125 150 145 150 175C158 165 160 155 158 145C175 175 182 215 175 250C172 275 165 292 160 300Z"/><path class="li" fill="url(#fgi)" d="M70 300C60 270 70 245 82 230C84 245 90 250 94 246C92 225 102 205 114 190C114 212 126 225 128 240C134 230 136 220 134 212C148 235 150 265 140 300Z"/></svg><b class="em e1"></b><b class="em e2"></b><b class="em e3"></b><b class="em e4"></b></i><span class="fw">W</span></span><span class="three">3</span><span class="bet">BET</span></span>
+    <span class="lg3d" role="img" aria-label="RAW3BET"><img src="img/logo-raw3bet.webp" width="720" height="448" alt="" fetchpriority="high"><video id="lg3v" src="vid/logo-raw3bet.mp4" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video></span>
     <a class="boom" href="#go">JOUEZ MALIN !</a></div>
    <p class="tag">Votre club de poker privé,<br><span>avec un coach dans la poche.</span></p></div>
   <div class="v30w"><video id="v30" poster="vid/v30_fr.jpg" muted loop playsinline preload="none" aria-label="RAW3BET en 30 secondes"></video><button type="button" id="v30s" aria-pressed="false">🔇</button></div>
@@ -624,7 +628,8 @@ document.querySelectorAll('.shr').forEach(b=>b.onclick=()=>{const l=document.doc
  d.querySelector('.shc').onclick=async ev=>{try{await navigator.clipboard.writeText(m+' '+u);ev.currentTarget.innerHTML='<span>✅</span>'+W[4];}catch(x){prompt(W[2],u);}};
  const so=d.querySelector('.sho');if(so)so.onclick=async()=>{try{await navigator.share({title:'RAW3BET',text:m,url:u});cl();}catch(x){}};});
 
-{const s=document.getElementById('stk'),g=document.getElementById('go'),ft=document.querySelector('footer');if(s&&'IntersectionObserver' in window){const v=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>{e.isIntersecting?v.add(e.target):v.delete(e.target);});s.classList.toggle('off',v.size>0);},{threshold:.35});if(g)io.observe(g);const fn=document.getElementById('fin');if(fn)io.observe(fn);}}
+{const v=document.getElementById('lg3v'),b=v&&v.parentNode;let calme=false;try{calme=matchMedia('(prefers-reduced-motion:reduce)').matches;}catch(e){}if(v&&calme)v.remove();else if(v){v.addEventListener('playing',()=>b.classList.add('on'));const go=()=>{const p=v.play();if(p&&p.catch)p.catch(()=>{});};if('IntersectionObserver' in window)new IntersectionObserver(e=>e[e.length-1].isIntersecting?go():v.pause()).observe(b);else go();}}
+{const s=document.getElementById('stk'),g=document.querySelector('#go .btn-gold')||document.getElementById('go'),ft=document.querySelector('footer');if(s&&'IntersectionObserver' in window){const v=new Set();const io=new IntersectionObserver(es=>{es.forEach(e=>{/* 2/1/2027 : le bouton du bas s'en va dès que la moitié de celui de la page est visible (avant, les deux se chevauchaient) */e.isIntersecting&&e.intersectionRatio>=(e.target===g?.5:.35)?v.add(e.target):v.delete(e.target);});s.classList.toggle('off',v.size>0);},{threshold:[0,.35,.5]});if(g)io.observe(g);const fn=document.getElementById('fin');if(fn)io.observe(fn);}}
 </script>
 
 <script>/* 19/12 : galerie « L'appli aujourd'hui » : points, agrandir, glisser */
